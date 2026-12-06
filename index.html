@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jardín 909</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+/* Presentación del Proyecto Final de Tesis (Diseño Gráfico, UM) sobre el Jardín N° 909.
+   Marca: Brandboard 2026. Títulos: IvySoft Variable → Nunito (Google Fonts). Textos: Nunito Sans. */
+:root{
+  --blue:#185d9f; --blue-d:#124a80; --celeste:#81c9ef; --amarillo:#f3af3d; --amarillo-d:#e49a1d;
+  --lila:#d5aaf0; --coral:#ffa190; --verde:#7ad0be; --arena:#f7f1e7;
+  --lila-d:#8f77bf; --verde-d:#569184; --celeste-d:#67a1bf;
+  --t-celeste:#e2f2fb; --t-lila:#f1e5fa; --t-verde:#dff4ef; --t-coral:#ffe7e2; --t-amarillo:#fdecd0;
+  --ink:#1d2b3a; --muted:#56606b;
+  --r-lg:22px; --r-md:18px; --shadow:0 6px 24px rgba(24,93,159,.07);
+  --font:"Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --display:"Nunito","Nunito Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--celeste);font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+.accent{color:var(--blue)}
+:focus-visible{outline:2px solid var(--amarillo-d);outline-offset:3px;border-radius:8px}
+section{position:relative}
+.board{position:relative;padding:92px 20px 0;min-height:100vh}
+.board::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:url(assets/trama-tile-white.svg) 0 0/260px auto repeat;opacity:.1}
+.board__label{position:absolute;z-index:1;left:20px;right:20px;text-align:center;top:52px;color:var(--blue);font:800 14px var(--display);letter-spacing:.08em}
+.board__label small{font:700 12px var(--font);letter-spacing:0;opacity:.8;margin-left:10px}
+.board__lines{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.board__lines svg{position:absolute;width:140px;height:auto;opacity:.9}
+.board__lines path{stroke:#fff}
+.surface{position:relative;z-index:1;max-width:1220px;margin:0 auto;background:var(--arena);border-radius:30px 30px 0 0;overflow:hidden;isolation:isolate}
+.wrap{max-width:1000px;margin:0 auto;padding:0 40px;position:relative}
+.sec{padding:20px 0 80px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:800 12px var(--display);color:var(--blue);background:#fff;border-radius:999px;padding:6px 14px 6px 8px;margin-bottom:30px;box-shadow:var(--shadow)}
+.eyebrow b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--amarillo);color:#2a2010;font-size:11px}
+.h2{font:800 clamp(26px,3vw,38px)/1.15 var(--display);color:var(--ink);text-wrap:balance}
+.h2 + .lead{margin-top:20px}
+.lead{font-size:15px;line-height:1.6;color:#3b4652;max-width:640px}
+.head{margin-bottom:25px}
+.subhead{font:800 16px var(--display);color:var(--blue);margin:44px 0 16px;display:flex;align-items:center;gap:10px}
+.subhead::after{content:"";flex:1;border-top:1.5px dashed var(--celeste)}
+.btn{--bg:var(--blue);--fg:#fff;--dash:rgba(255,255,255,.7);display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 30px;border-radius:999px;border:0;cursor:pointer;
+  font:800 12px/1 var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--fg);background:var(--bg);outline:1.5px dashed var(--dash);outline-offset:-6px;transition:background .2s,transform .2s,box-shadow .2s}
+.btn:hover{--bg:var(--blue-d);transform:translateY(-1px);box-shadow:0 8px 18px rgba(24,93,159,.25)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="board">
+  <span class="board__label">PROYECTO FINAL DE TESIS <small>Diseño Gráfico · Universidad de Morón · 2026</small></span>
+
+  <main class="surface" id="top">
+<style>
+.header{padding-top:22px;position:relative;z-index:20}
+.nav{display:flex;align-items:center;gap:14px}
+.logo{flex:none;display:flex;align-items:center;height:48px}
+.logo img{height:48px;width:auto}
+.nav__bar{flex:1;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;border-radius:999px;padding:0 30px;min-height:42px;box-shadow:var(--shadow)}
+.nav__links{flex:1;display:flex;justify-content:space-between;gap:12px;font-size:13.5px;color:#5d6670}
+.nav__links a{white-space:nowrap;padding:10px 0;transition:color .2s}
+.nav__links a:hover,.nav__links a:focus-visible{color:var(--blue)}
+.nav__meta{display:flex;gap:6px;align-items:center;font-size:12.5px;color:#3d4752;white-space:nowrap;border-left:1.5px solid #e6edf3;padding-left:24px;align-self:stretch}
+.nav .btn{flex:none;min-height:42px;padding:0 24px;font-size:12px;text-transform:none;letter-spacing:.01em}
+.burger{display:none;flex:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:var(--shadow);cursor:pointer;place-items:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:.25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.nav.is-open .burger span{background:transparent}
+.nav.is-open .burger span::before{top:0;transform:rotate(45deg)}
+.nav.is-open .burger span::after{top:0;transform:rotate(-45deg)}
+.mobile-menu{display:none}
+@media (max-width:1120px){.nav__meta{display:none}}
+@media (max-width:900px){
+  .nav__bar,.nav>.btn{display:none}.nav{justify-content:space-between}.burger{display:grid}
+  .mobile-menu{display:block;position:absolute;left:22px;right:22px;top:80px;background:#fff;border-radius:20px;box-shadow:0 18px 40px rgba(24,93,159,.18);padding:10px 20px 20px;opacity:0;transform:translateY(-8px);visibility:hidden;transition:.25s}
+  .nav.is-open + .mobile-menu{opacity:1;transform:none;visibility:visible}
+  .mobile-menu a{display:block;padding:13px 0;border-bottom:1px solid #f0ece4;font-size:16px}
+  .mobile-menu .btn{width:100%;margin-top:16px;border:0}
+}
+</style>
+    <header class="header">
+      <div class="wrap">
+        <nav class="nav" id="nav" aria-label="Navegación principal">
+          <div class="nav__bar">
+            <div class="nav__links">
+              <a href="#tema">Tema</a>
+              <a href="#marco">Marco teórico</a>
+              <a href="#diagnostico">Diagnóstico</a>
+              <a href="#marca">Marca</a>
+              <a href="#senaletica">Señalética</a>
+              <a href="#redes">Redes</a>
+              <a href="#web">Web</a>
+            </div>
+            <div class="nav__meta"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.9V17h2V9z" fill="#f3af3d"/><path d="M5 13.2v4L12 21l7-3.8v-4L12 17z" fill="#185d9f"/></svg>Universidad de Morón · ESAyD</div>
+          </div>
+          <a href="#equipo" class="btn">Equipo</a>
+          <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú"><span></span></button>
+        </nav>
+        <div class="mobile-menu" id="mobile-menu">
+          <a href="#tema">Tema central</a><a href="#marco">Marco teórico</a><a href="#diagnostico">Diagnóstico</a><a href="#marca">Rediseño de marca</a><a href="#senaletica">Señalética</a><a href="#redes">Redes sociales</a><a href="#web">Página web</a>
+          <a href="#equipo" class="btn">Equipo</a>
+        </div>
+      </div>
+    </header>
+
+<style>
+.hero{padding:18px 0 60px}
+.hero__blob{position:absolute;z-index:-1;border-radius:50%;background:var(--t-celeste)}
+.hero__frame{position:relative;container-type:inline-size;aspect-ratio:1432/780;border-radius:var(--r-lg);overflow:hidden;background:#e9e9e6}
+.hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.hero__notch{position:absolute;left:-1px;top:-1px;width:58%;background:var(--arena);border-bottom-right-radius:3.2cqw;padding:.4cqw 2.4cqw 2.2cqw 0}
+.hero__notch::after,.hero__go::before{content:"";position:absolute;width:3cqw;height:3cqw;background:radial-gradient(circle at 100% 100%,transparent 70%,var(--arena) 71%)}
+.hero__notch::after{left:0;bottom:-3cqw}
+.hero h1{font:800 4.3cqw/1.1 var(--display);color:var(--ink)}
+.hero__sub{font:700 min(20px,2.18cqw)/1.35 var(--display);color:var(--ink);margin-top:1.2cqw;white-space:nowrap}
+.hero__card{position:absolute;right:1.4%;top:2.4%;width:34%;height:var(--case-h,auto);display:flex;flex-direction:column;justify-content:center;background:#fff;color:var(--ink);border-radius:2.2cqw;padding:.9cqw 2.2cqw;box-shadow:0 4px 12px rgba(0,0,0,.14)}
+.case__tag{display:inline-flex;align-items:center;gap:.7cqw;background:rgba(129,201,239,.2);color:var(--blue);font:900 1.1cqw/1 var(--display);letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:.75cqw 1.4cqw;margin-bottom:.9cqw;align-self:flex-start}
+.case__name{font:900 2.15cqw/1.15 var(--display);white-space:nowrap}
+.case__alias{font:800 1.9cqw/1.15 var(--display);color:var(--blue);margin-top:.2cqw}
+.case__place{display:flex;align-items:center;gap:.6cqw;font:600 1.3cqw/1.3 var(--font);color:var(--muted);margin-top:.8cqw;padding-top:.8cqw;border-top:1px solid #e6edf3}
+.hero__pills{position:absolute;left:1.6%;bottom:2.6%;display:flex;gap:1.4cqw}
+.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:1.2cqw;background:#fff;border-radius:1.6cqw;height:7.6cqw;padding:0 1.9cqw 0 1.2cqw;font-size:1.45cqw;font-weight:700;color:#333;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.pill i{width:4.4cqw;height:4.4cqw;border-radius:50%;display:grid;place-items:center;flex:none;font-style:normal}
+.pill i img{width:62%;height:62%;object-fit:contain}
+.hero__go{white-space:nowrap;position:absolute;right:-1px;bottom:-1px;width:22%;height:15%;background:var(--arena);border-top-left-radius:2.6cqw;display:flex;align-items:center;justify-content:flex-end;gap:1.4cqw;padding-right:1.2cqw;font-size:1.55cqw;font-weight:700;color:#333}
+.hero__go::before{right:0;top:-3cqw}
+.hero__go::after{content:"";position:absolute;left:-3cqw;bottom:0;width:3cqw;height:3cqw;background:radial-gradient(circle at 0 0,transparent 70%,var(--arena) 71%)}
+.round{flex:none;display:grid;place-items:center;border-radius:50%;background:var(--blue);color:#fff;box-shadow:0 0 0 .45em rgba(129,201,239,.45);transition:transform .2s}
+.hero__go .round{width:5cqw;height:5cqw}
+.hero__go .round:hover{transform:translateY(2px)}
+.hero__go .round:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hero__mobile{display:none}
+@media (max-width:640px){
+  .hero{padding-bottom:70px}
+  .hero__frame{display:none}
+  .hero__mobile{display:block}
+  .hero__mobile .h1{font:800 clamp(28px,8.4vw,40px)/1.1 var(--display);margin:16px 0 12px}
+  .hero__mobile .sub{font:700 20px/1.35 var(--display);color:var(--ink);margin-bottom:18px}
+  .mframe{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden}
+  .mframe>img{width:100%;height:100%;object-fit:cover;object-position:60% 70%}
+  .mcard{background:#fff;color:var(--ink);border-radius:18px;padding:18px 20px;margin-top:10px;box-shadow:0 4px 12px rgba(0,0,0,.14)}
+  .mcard .case__tag{font-size:11px;padding:6px 12px;gap:7px;margin-bottom:10px}
+  .mcard   .mcard .case__name{font-size:22px}
+  .mcard .case__alias{font-size:19px}
+  .mcard .case__place{font-size:13px;gap:6px;margin-top:10px;padding-top:10px}
+  .mpills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .mpills .pill{height:44px;font-size:13px;gap:8px;border-radius:14px;padding:0 14px 0 8px}
+  .mpills .pill i{width:30px;height:30px}
+}
+</style>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero__frame">
+          <img class="hero__img" src="assets/hero.jpg" alt="Render de la gráfica ambiental propuesta para el interior de la sala celeste">
+          <div class="hero__notch">
+            <h1 id="hero-title">Comunicación<br><span class="accent">Institucional educativa</span></h1>
+            <p class="hero__sub">Sobrecarga visual y organización de la información<br>en el entorno escolar</p>
+          </div>
+          <div class="hero__card">
+            <span class="case__tag">Caso de estudio</span>
+            <p class="case__name">Jardín de Infantes N.º&nbsp;909</p>
+            <p class="case__alias">Malvinas Argentinas</p>
+            <p class="case__place"><svg width="1em" height="1.15em" viewBox="0 0 12 14" aria-hidden="true"><path d="M6 13s4.5-4.2 4.5-7.5a4.5 4.5 0 10-9 0C1.5 8.8 6 13 6 13z" fill="#f3af3d"/></svg>Distrito de Morón, Buenos Aires</p>
+          </div>
+          <div class="hero__go">Nuestro proyecto <a class="round" href="#tema" aria-label="Ir a nuestro proyecto"><svg width="40%" height="40%" viewBox="0 0 12 12" fill="none"><path d="M6 1v9M3 7l3 3 3-3" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></a></div>
+        </div>
+        <div class="hero__mobile">
+          <div class="h1" role="heading" aria-level="1">Comunicación<br><span class="accent">Institucional educativa</span></div>
+          <p class="sub">Sobrecarga visual y organización de la información<br>en el entorno escolar</p>
+          <div class="mframe"><img src="assets/hero.jpg" alt=""></div>
+          <div class="mcard"><span class="case__tag">Caso de estudio</span>
+            <p class="case__name">Jardín de Infantes<br>N.º&nbsp;909</p>
+            <p class="case__alias">Malvinas Argentinas</p>
+            <p class="case__place"><svg width="1em" height="1.15em" viewBox="0 0 12 14" aria-hidden="true"><path d="M6 13s4.5-4.2 4.5-7.5a4.5 4.5 0 10-9 0C1.5 8.8 6 13 6 13z" fill="#f3af3d"/></svg>Distrito de Morón, Buenos Aires</p></div>
+        </div>
+      </div>
+    </section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tab-card{position:relative;border-radius:var(--r-md);padding:86px 26px 28px;display:flex;flex-direction:column}
+.tab-card__tab{position:absolute;left:-1px;top:-1px;background:var(--arena);color:var(--ink);padding:6px 24px 12px 10px;border-bottom-right-radius:18px;font:800 13px/1.35 var(--display);text-transform:uppercase;letter-spacing:.03em;max-width:80%}
+.tab-card__tab small{display:block;font:700 12px var(--font);text-transform:none;letter-spacing:0;color:var(--c)}
+.tab-card__tab::before,.tab-card__tab::after{content:"";position:absolute;width:18px;height:18px;background:radial-gradient(circle at 100% 100%,transparent 70%,var(--arena) 71%)}
+.tab-card__tab::before{right:-18px;top:0}
+.tab-card__tab::after{left:0;bottom:-18px}
+.badge{position:absolute;right:20px;top:16px;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;font:800 14px var(--display);color:var(--c);box-shadow:0 0 0 5px rgba(255,255,255,.45)}
+.tab-card p{font-size:14px;line-height:1.6;color:#3d4752}
+.tab-card p b{color:var(--ink)}
+.tab-card .shape{width:64px;height:64px;margin-bottom:18px}
+/* hover marino: la carpeta flota, sube una ola desde abajo y el ícono se mece */
+.tab-card,.water{overflow:hidden}
+.tab-card::after,.water::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34px;background:var(--c);opacity:0;transform:translateY(100%);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 34'%3E%3Cpath d='M0 14c15 0 15-9 30-9s15 9 30 9 15-9 30-9 15 9 30 9v20H0z'/%3E%3C/svg%3E") 0 0/120px 34px repeat-x;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 34'%3E%3Cpath d='M0 14c15 0 15-9 30-9s15 9 30 9 15-9 30-9 15 9 30 9v20H0z'/%3E%3C/svg%3E") 0 0/120px 34px repeat-x;
+  transition:transform 1.2s cubic-bezier(.2,.8,.2,1),opacity 1.2s;pointer-events:none}
+@property --amp{syntax:"<number>";inherits:true;initial-value:0}
+.tab-card,.water{--amp:0;transition:--amp 1.4s ease;animation:tcFloat 2.8s ease-in-out infinite}
+.tab-card:hover,.water:hover{--amp:1;transition-duration:.8s}
+.tab-card::after,.water::after{animation:tcWave 2.4s linear infinite}
+.tab-card:hover::after,.water:hover::after{opacity:.16;transform:none}
+.tab-card .shape,.tab-card>img,.water>img{animation:tcBob 2.6s ease-in-out infinite}
+#referencia .water:hover::after,#marca .water:hover::after{opacity:.25}
+/* el pingüino nada en las olas: se hunde un poco y se mece al ritmo del agua, con salpicaduras */
+#referencia .tall>.pg{position:relative;z-index:1;transform-origin:50% 100%;translate:0 0;transition:translate 1.3s cubic-bezier(.45,0,.25,1)}
+#referencia .tall>.pg{animation:pgSwim 2.4s ease-in-out infinite}
+#referencia .tall:hover>.pg{translate:0 18px}
+.pg .wing{transform-box:fill-box;transform-origin:100% 0;transition:transform .4s}
+#referencia .tall .pg .wing{animation:pgFlap .7s ease-in-out infinite alternate}
+@keyframes pgFlap{from{transform:rotate(0deg)}to{transform:rotate(calc(3.5deg * var(--amp)))}}
+@keyframes pgSwim{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(calc(3px * var(--amp))) rotate(calc(-2.5deg * var(--amp)))}50%{transform:translateY(calc(-1px * var(--amp))) rotate(0)}75%{transform:translateY(calc(4px * var(--amp))) rotate(calc(2.5deg * var(--amp)))}}
+#referencia .tall::after{z-index:2}
+#referencia .tall:hover::after{opacity:.55}
+.drop{position:absolute;z-index:3;bottom:24px;width:6px;height:6px;border-radius:50%;background:#81c9ef;opacity:0;pointer-events:none}
+.drop.d1{left:34%}.drop.d2{left:63%;width:5px;height:5px}.drop.d3{left:48%;width:4px;height:4px}
+#referencia .tall .drop{animation:pgDrop 2.4s ease-out infinite}
+#referencia .tall .d2{animation-delay:1.2s}
+#referencia .tall .d3{animation-delay:.6s}
+@keyframes pgDrop{0%{opacity:0;transform:translate(0,0)}15%{opacity:calc(.9 * var(--amp))}45%{opacity:calc(.8 * var(--amp));transform:translate(-6px,-22px)}70%,100%{opacity:0;transform:translate(-10px,0)}}
+.brand .water,.brand .water>img,.brand .water img,.gfx .water,.card--white.water{animation:none!important}.card--white.water{transform:none!important;translate:none!important;rotate:none!important}
+.gfx .water:hover::after{opacity:.25}
+@keyframes tcFloat{0%,100%{transform:translateY(calc(-3px * var(--amp))) rotate(0)}30%{transform:translateY(calc(-9px * var(--amp))) rotate(calc(-.5deg * var(--amp)))}70%{transform:translateY(calc(-5px * var(--amp))) rotate(calc(.5deg * var(--amp)))}}
+@keyframes tcWave{to{-webkit-mask-position:120px 0;mask-position:120px 0}}
+@keyframes tcBob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(calc(-4px * var(--amp))) rotate(calc(-4deg * var(--amp)))}}
+.c-lila{background:var(--t-lila);--c:var(--lila-d)}
+.c-verde{background:var(--t-verde);--c:var(--verde-d)}
+.c-celeste{background:var(--t-celeste);--c:var(--celeste-d)}
+.c-coral{background:var(--t-coral);--c:#d86a55}
+.c-amarillo{background:var(--t-amarillo);--c:#b97609}
+.connector{display:flex;justify-content:center;margin:-6px 0 16px}
+.focus{font-size:15px;line-height:1.6;color:#3b4652;margin:0 0 25px;max-width:760px}
+.focus b{color:var(--blue)}
+@media (max-width:900px){.tgrid{grid-template-columns:1fr 1fr}.tgrid>:last-child:nth-child(odd){grid-column:span 2}}
+@media (max-width:640px){.tgrid{grid-template-columns:1fr}.tgrid>:last-child:nth-child(odd){grid-column:auto}}
+</style>
+    <section class="sec" id="tema" aria-labelledby="tema-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>1</b>Definición del tema</span>
+          <h2 class="h2" id="tema-title">Definición y articulación<br><span class="accent">del tema central</span></h2>
+        </div>
+        <p class="focus">Análisis de los recursos gráficos, la identidad visual y los canales comunicacionales en el ámbito del Nivel Inicial, situado en el <b>Jardín de Infantes N.º 909 Malvinas Argentinas</b>.</p>
+        <div class="tgrid">
+          <article class="tab-card" style="background:rgba(129,201,239,.2);--c:#67a1bf">
+            <div class="tab-card__tab">Comunicación<br>institucional</div><span class="badge">01</span>
+            <svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="34" height="24" rx="6" fill="#81c9ef"/><path d="M14 38v10l10-10z" fill="#81c9ef"/><rect x="26" y="26" width="32" height="22" rx="6" fill="#185d9f"/><path d="M50 48v8l-8-8z" fill="#185d9f"/></svg>
+            <p>Canales, flujo de información e interacción entre la escuela y la comunidad.</p>
+          </article>
+          <article class="tab-card" style="background:rgba(213,170,240,.2);--c:#8f77bf">
+            <div class="tab-card__tab">La sobrecarga visual<small>como fenómeno comunicacional</small></div><span class="badge">02</span>
+            <svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 8h18L4 26z" fill="#ffa190"/><rect x="28" y="4" width="14" height="14" rx="3" fill="#d5aaf0" transform="rotate(20 35 11)"/><circle cx="54" cy="14" r="7" fill="#f3af3d"/><path d="M8 40l12-8 6 14z" fill="#7ad0be"/><rect x="30" y="30" width="12" height="20" rx="3" fill="#81c9ef" transform="rotate(-25 36 40)"/><path d="M48 36h12v12z" fill="#185d9f"/><circle cx="20" cy="56" r="5" fill="#d5aaf0"/><path d="M38 54l10 6-12 2z" fill="#ffa190"/></svg>
+            <p>Impacto del exceso de estímulos en la atención y saturación informativa.</p>
+          </article>
+          <article class="tab-card" style="background:rgba(122,208,190,.2);--c:#569184">
+            <div class="tab-card__tab">El Diseño Gráfico<small>como mediador</small></div><span class="badge">03</span>
+            <svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="24" height="10" rx="3" fill="#569184"/><rect x="6" y="24" width="38" height="10" rx="3" fill="#7ad0be"/><rect x="6" y="40" width="52" height="10" rx="3" fill="#185d9f"/></svg>
+            <p>Herramienta estratégica para ordenar los mensajes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<style>
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{border-radius:var(--r-md);padding:30px 28px 28px;position:relative;overflow:hidden}
+.card--white{background:#fff;box-shadow:var(--shadow)}
+.card--teal{background:var(--verde-d);color:#fff}
+.card--celeste{background:var(--t-celeste)}
+.num{font:900 13px var(--display);color:var(--amarillo-d);display:block;margin-bottom:10px}
+.card h3{font:800 15px/1.3 var(--display);letter-spacing:.03em;text-transform:uppercase;margin-bottom:12px;color:var(--blue)}
+.card--teal h3,.card--teal .num{color:#fff}
+.card p,.card li{font-size:14px;line-height:1.6;color:var(--muted)}
+.card--teal p{color:rgba(255,255,255,.93)}
+.card .tag{display:inline-block;font:700 12px var(--font);color:var(--blue);background:var(--t-celeste);border-radius:999px;padding:5px 12px;margin:0 0 12px}
+.card--teal .tag{background:rgba(255,255,255,.18);color:#fff}
+.card li{padding-left:16px;position:relative;margin-bottom:6px}
+.card li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:2px;background:var(--amarillo);transform:rotate(45deg)}
+.bgrid .tall{grid-row:span 2;display:flex;flex-direction:column}
+.bgrid .tall img,.bgrid .tall .pg{display:block;width:52%;margin:auto auto 0;padding-top:20px;overflow:visible}
+.bgrid .wide{grid-column:span 2}
+.dims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.dims div{background:var(--t-celeste);border-radius:14px;padding:14px}
+.dims b{display:block;font:800 14px var(--display);color:var(--blue);margin-bottom:4px}
+.dims span{font-size:13px;line-height:1.45;color:var(--muted)}
+@media (max-width:900px){.bgrid{grid-template-columns:1fr 1fr}.bgrid .tall{grid-row:auto;grid-column:span 2}.bgrid .tall img,.bgrid .tall .pg{width:22%}}
+@media (max-width:640px){.bgrid,.dims{grid-template-columns:1fr}.bgrid .tall,.bgrid .wide{grid-column:auto}}
+</style>
+    <section class="sec" id="referencia" aria-labelledby="ref-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>2</b>Marco de referencia</span>
+          <h2 class="h2" id="ref-title">El jardín como espacio<br><span class="accent">de aprendizaje e identidad</span></h2>
+        </div>
+        <div class="bgrid">
+          <article class="card card--white tall water" style="--c:#81c9ef">
+            <span class="num">01</span>
+            <h3>Contexto institucional</h3>
+            <span class="tag">Nivel Inicial · Morón, Buenos Aires</span>
+            <p>Jardín de Infantes N.º 909 Malvinas Argentinas: espacio de aprendizaje, socialización y construcción de identidad.</p>
+            <svg class="pg" viewBox="128 46 100 178" aria-hidden="true"><path d="M158.22 78.16L200.61 118.63L200.61 69.38L158.22 78.16" fill="#6fc6ee"/><path d="M157.78 73.92L178.17 53.53C178.87 52.84 179.94 52.70 180.78 53.20L200.64 65.08L157.78 73.92" fill="#1265a5"/><path d="M204.89 69.34L204.89 91.73L224.21 82.79C225.84 82.03 225.87 79.72 224.26 78.92L204.89 69.34" fill="#f2ac47"/><path d="M157.89 141.30L157.79 83.57L182.71 107.40L182.76 122.38L157.89 141.30" fill="#1265a5"/><path d="M186.99 111.48L186.97 212.19L215.15 190.74C215.68 190.33 215.99 189.71 215.99 189.04L216.07 141.07C216.08 139.70 215.52 138.40 214.53 137.47L186.99 111.48" fill="#6fc6ee"/><path class="wing" d="M133.66 192.90L140.92 161.53C141.26 160.06 142.10 158.76 143.30 157.84L182.71 127.76L182.75 160.98L137.49 195.38C135.68 196.75 133.15 195.11 133.66 192.90" fill="#1265a5"/><path d="M186.95 217.51L204.72 203.98L221.09 213.51C222.98 214.62 222.20 217.51 220.01 217.51C208.03 217.51 186.77 217.51 186.95 217.51" fill="#1265a5"/><path d="M182.72 212.24L182.73 166.35L157.83 185.30L157.82 202.26L182.72 212.24" fill="#1265a5"/><path d="M184.49 217.52L157.82 206.85L147.31 213.52C145.53 214.70 146.36 217.51 148.49 217.51C160.40 217.47 184.57 217.44 184.49 217.52" fill="#1265a5"/><path d="M194.35 80.86C194.35 82.87 192.72 84.50 190.71 84.50C188.70 84.50 187.07 82.87 187.07 80.86C187.07 78.85 188.70 77.22 190.71 77.22C192.72 77.22 194.35 78.85 194.35 80.86" fill="#f3ecdf"/></svg>
+            <span class="drop d1" aria-hidden="true"></span><span class="drop d2" aria-hidden="true"></span><span class="drop d3" aria-hidden="true"></span>
+          </article>
+          <article class="card card--white water" style="--c:#81c9ef">
+            <span class="num">02</span>
+            <h3>Marco normativo</h3>
+            <ul><li>Ley Provincial de Educación N.º 13.688</li><li>Diseño Curricular para la Educación Inicial (DGCyE, 2022)</li><li>Derecho a la educación, inclusión, participación y cuidado.</li></ul>
+          </article>
+          <article class="card card--white water" style="--c:#81c9ef">
+            <span class="num">03</span>
+            <h3>Comunicación institucional</h3>
+            <p>El jardín se relaciona con niñas, niños, docentes, directivos, familias y comunidad mediante espacios, mensajes y recursos visuales.</p>
+          </article>
+          <article class="card card--white wide water" style="--c:#81c9ef">
+            <h3>La institución comunica siempre</h3>
+            <p>Carteles y piezas son parte de la trama comunicacional, no decoración. Esa comunicación se da en tres dimensiones:</p>
+            <div class="dims">
+              <div><b>Interna</b><span>Personal del jardín</span></div>
+              <div><b>Interinstitucional</b><span>Inspección y DGCyE</span></div>
+              <div><b>Sociedad</b><span>Familias y comunidad</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<style>
+.theory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.tcol{padding:84px 16px 16px}
+.tcol .badge{color:var(--c)}
+.refs{display:flex;flex-direction:column;gap:8px}
+.refs li{display:block;background:rgba(255,255,255,.78);border-radius:14px;padding:14px 16px;transition:background .3s,transform .3s}
+.refs li:hover{background:#fff;transform:translateX(3px)}
+.refs b{display:block;font:800 14.5px/1.25 var(--display);color:var(--ink)}
+.refs em{display:block;font:800 11px/1.35 var(--display);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--c);margin:3px 0 4px}
+.refs p{font-size:13px;line-height:1.5;color:var(--muted)}
+.evidence{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;margin-top:14px}
+.stat{background:#fff;box-shadow:var(--shadow);color:var(--ink);border-radius:var(--r-md);padding:28px}
+.stat h3{font:800 15px var(--display);color:var(--blue);margin-bottom:6px}
+.stat p{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.bar{display:grid;grid-template-columns:120px 1fr 52px;align-items:center;gap:12px;margin-bottom:12px;font-size:13.5px}
+.bar>span:first-child{font-weight:600}
+.bar__track{display:block;height:16px;border-radius:999px;background:rgba(24,93,159,.1);overflow:hidden}
+.bar__fill{display:block;height:100%;border-radius:999px;width:0;transition:width 1.8s cubic-bezier(.22,1,.36,1)}.bar.in .bar__fill{width:var(--w)}.bar+.bar .bar__fill{transition-delay:.25s}
+.bar b{font:900 20px var(--display);color:var(--blue);text-align:right;white-space:nowrap}
+.stat small{display:block;font-size:12px;opacity:.75;margin-top:6px}
+.quote{position:relative;display:flex;flex-direction:column;justify-content:center;padding:14px 8px 14px 40px}
+.quote::before{content:"";position:absolute;left:14px;top:18%;bottom:18%;width:3px;border-radius:3px;background:#81c9ef}
+.quote::after{content:"";position:absolute;left:34px;top:4px;width:44px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 26' fill='%2381c9ef'%3E%3Cg%3E%3Cpath d='M3 11h10a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3z'/%3E%3Cpath d='M0 14V9.5c0-2 .6-3.4 1.9-4.9L6 .9a1.6 1.6 0 0 1 2.3 0l.8.8a1.6 1.6 0 0 1 0 2.2L6 7.4C5.3 8.2 5 9 5 10.3V14z'/%3E%3C/g%3E%3Cg transform='translate(21 0)'%3E%3Cpath d='M3 11h10a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3z'/%3E%3Cpath d='M0 14V9.5c0-2 .6-3.4 1.9-4.9L6 .9a1.6 1.6 0 0 1 2.3 0l.8.8a1.6 1.6 0 0 1 0 2.2L6 7.4C5.3 8.2 5 9 5 10.3V14z'/%3E%3C/g%3E%3C/svg%3E") 0 0/contain no-repeat;opacity:.45;pointer-events:none}
+.quote p{position:relative;font:700 clamp(19px,2vw,23px)/1.4 var(--display);color:var(--ink);text-wrap:balance}
+.quote p span{color:var(--blue);font-weight:800}
+@media (max-width:900px){.theory{grid-template-columns:1fr 1fr}.theory>:last-child{grid-column:span 2}.evidence{grid-template-columns:1fr}}
+@media (max-width:640px){.theory{grid-template-columns:1fr}.theory>:last-child{grid-column:auto}.bar{grid-template-columns:90px 1fr 44px}}
+</style>
+    <section class="sec" id="marco" aria-labelledby="marco-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>3</b>Marco teórico</span>
+          <h2 class="h2" id="marco-title">Pedagogía, comunicación<br><span class="accent">y diseño en diálogo</span></h2>
+        </div>
+        <div class="theory">
+          <article class="tab-card tcol" style="background:rgba(129,201,239,.2);--c:#67a1bf">
+            <div class="tab-card__tab">Pedagogía<small>4 aportes</small></div>
+            <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 19L12 5l8 14z" fill="currentColor"/></svg></span>
+            <ul class="refs"><li><div><b>Piaget e Inhelder</b><em>Construcción progresiva</em><p>La imagen como apoyo del lenguaje: recursos adecuados a cada edad.</p></div></li><li><div><b>Vygotsky</b><em>Zona de Desarrollo Próximo</em><p>Los recursos visuales como mediadores de la autonomía.</p></div></li><li><div><b>Freire</b><em>Comunicación dialógica</em><p>Comunicación, no comunicados: que la información se comprenda y se apropie.</p></div></li><li><div><b>McLaren</b><em>Pedagogía crítica</em><p>Docentes y estudiantes construyen significados en conjunto.</p></div></li></ul>
+          </article>
+          <article class="tab-card tcol" style="background:rgba(213,170,240,.2);--c:#8f77bf">
+            <div class="tab-card__tab">Comunicación<small>4 aportes</small></div>
+            <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><rect x="5.5" y="5.5" width="13" height="13" rx="3" transform="rotate(45 12 12)" fill="currentColor"/></svg></span>
+            <ul class="refs"><li><div><b>Prieto Castillo</b><em>La institución comunica siempre</em><p>Carteles y piezas como parte de la trama comunicacional, no como decoración.</p></div></li><li><div><b>Tres dimensiones</b><em>Interna · Interinstitucional · Sociedad</em><p>Personal del jardín; Inspección y DGCyE; familias y comunidad.</p></div></li><li><div><b>DGCyE</b><em>Ambiente provocador</em><p>El espacio como parte de la propuesta pedagógica.</p></div></li><li><div><b>Paione</b><em>Ambiente alfabetizador</em><p>Los materiales valen por su función, no por su exhibición.</p></div></li></ul>
+          </article>
+          <article class="tab-card tcol" style="background:rgba(122,208,190,.2);--c:#569184">
+            <div class="tab-card__tab">Diseño gráfico<small>4 aportes</small></div>
+            <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg></span>
+            <ul class="refs"><li><div><b>Frascara</b><em>El destinatario</em><p>Mensajes detectables, discriminables, atractivos y comprensibles.</p></div></li><li><div><b>Chaves</b><em>Identidad como sistema</em><p>Identidad institucional, identidad visual y sistema de identificación.</p></div></li><li><div><b>Tesone</b><em>Diseño de información</em><p>Organizar y jerarquizar: qué se comunica, a quién y cómo.</p></div></li><li><div><b>Costa</b><em>Señalética</em><p>Economía generalizada: máxima información con los mínimos elementos.</p></div></li></ul>
+          </article>
+        </div>
+        <div class="evidence">
+          <div class="stat">
+            <h3>Respuesta a la sobrecarga visual</h3>
+            <p>Respuestas correctas según el entorno del aula (Fisher et al., 2014)</p>
+            <div class="bar"><span>Aula despejada</span><span class="bar__track"><span class="bar__fill" style="--w:55%;background:var(--amarillo)"></span></span><b data-v="55">55 %</b></div>
+            <div class="bar"><span>Aula muy decorada</span><span class="bar__track"><span class="bar__fill" style="--w:42%;background:#81c9ef"></span></span><b data-v="42">42 %</b></div>
+          </div>
+          <div class="quote">
+            <p>No se trata de vaciar los espacios, sino de <span>organizar la riqueza visual.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<style>
+.criteria{padding:10px 0 39px}
+.criteria h3{display:table;margin:0 auto 30px;background:rgba(129,201,239,.2);color:var(--blue);font:900 13px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:11px 20px}
+.act{position:relative;height:160px}
+.act__wave{position:absolute;left:-12%;top:0;width:124%;height:150px}
+.act__list{position:absolute;inset:0;display:flex;justify-content:space-between}
+.act__item{display:flex;flex-direction:column;align-items:center;text-align:center;width:100px;font-size:12.5px;line-height:1.3;color:#3d4752;font-weight:700}
+.act__icon{width:50px;height:50px;border-radius:50%;background:#fff;display:grid;place-items:center;margin-bottom:10px;box-shadow:0 6px 16px rgba(24,93,159,.12);font:900 14px var(--display);color:var(--blue);transition:transform .25s}
+.act__item:hover .act__icon{transform:translateY(-4px)}
+@media (max-width:900px){.act{height:auto}.act__wave{display:none}.act__list{position:static;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 10px}.act__item{width:auto;transform:none!important}}
+@media (max-width:640px){.act__list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+    <section class="criteria" aria-labelledby="crit-title">
+      <div class="wrap">
+        <h3 id="crit-title">Criterios de comunicación visual</h3>
+        <div class="act">
+          <svg class="act__wave" viewBox="0 0 1240 150" preserveAspectRatio="none" aria-hidden="true"><path class="crit-wave" d="M0 122.0 L5 122.0 L10 121.8 L15 121.3 L20 120.4 L25 118.9 L30 116.9 L35 114.4 L40 111.6 L45 108.6 L50 105.7 L55 102.9 L60 100.5 L65 98.6 L70 97.2 L75 96.4 L80 96.0 L85 96.0 L90 96.2 L95 96.4 L100 96.5 L105 96.2 L110 95.5 L115 94.2 L120 92.4 L125 90.1 L130 87.5 L135 84.8 L140 82.0 L145 79.5 L150 77.3 L155 75.6 L160 74.4 L165 73.8 L170 73.6 L175 73.9 L180 74.3 L185 74.7 L190 75.0 L195 74.9 L200 74.4 L205 73.3 L210 71.7 L215 69.7 L220 67.3 L225 64.8 L230 62.2 L235 59.9 L240 57.9 L245 56.4 L250 55.4 L255 55.0 L260 55.1 L265 55.5 L270 56.2 L275 56.8 L280 57.3 L285 57.4 L290 57.1 L295 56.3 L300 54.9 L305 53.1 L310 50.9 L315 48.6 L320 46.2 L325 44.1 L330 42.3 L335 41.1 L340 40.3 L345 40.1 L350 40.4 L355 41.1 L360 41.9 L365 42.8 L370 43.4 L375 43.8 L380 43.7 L385 43.1 L390 41.9 L395 40.3 L400 38.3 L405 36.2 L410 34.1 L415 32.2 L420 30.6 L425 29.6 L430 29.0 L435 29.0 L440 29.5 L445 30.4 L450 31.5 L455 32.5 L460 33.4 L465 34.0 L470 34.1 L475 33.7 L480 32.7 L485 31.3 L490 29.6 L495 27.7 L500 25.8 L505 24.1 L510 22.7 L515 21.9 L520 21.6 L525 21.8 L530 22.5 L535 23.6 L540 24.9 L545 26.1 L550 27.3 L555 28.0 L560 28.3 L565 28.1 L570 27.4 L575 26.2 L580 24.7 L585 23.0 L590 21.3 L595 19.8 L600 18.7 L605 18.0 L610 17.9 L615 18.4 L620 19.3 L625 20.6 L630 22.1 L635 23.6 L640 24.9 L645 25.9 L650 26.4 L655 26.4 L660 25.9 L665 24.9 L670 23.6 L675 22.1 L680 20.7 L685 19.4 L690 18.5 L695 18.0 L700 18.2 L705 18.8 L710 20.0 L715 21.5 L720 23.2 L725 24.9 L730 26.4 L735 27.6 L740 28.3 L745 28.6 L750 28.3 L755 27.5 L760 26.4 L765 25.1 L770 23.9 L775 22.8 L780 22.1 L785 21.9 L790 22.2 L795 23.1 L800 24.4 L805 26.1 L810 28.1 L815 30.0 L820 31.7 L825 33.1 L830 34.1 L835 34.5 L840 34.4 L845 33.9 L850 33.0 L855 31.9 L860 30.9 L865 30.0 L870 29.6 L875 29.6 L880 30.1 L885 31.2 L890 32.7 L895 34.7 L900 36.8 L905 38.9 L910 40.9 L915 42.5 L920 43.7 L925 44.3 L930 44.5 L935 44.1 L940 43.4 L945 42.6 L950 41.8 L955 41.1 L960 40.8 L965 41.1 L970 41.8 L975 43.1 L980 44.9 L985 47.0 L990 49.4 L995 51.7 L1000 53.9 L1005 55.7 L1010 57.1 L1015 58.0 L1020 58.3 L1025 58.2 L1030 57.7 L1035 57.1 L1040 56.5 L1045 56.0 L1050 56.0 L1055 56.4 L1060 57.4 L1065 58.9 L1070 60.9 L1075 63.2 L1080 65.8 L1085 68.3 L1090 70.7 L1095 72.8 L1100 74.4 L1105 75.4 L1110 76.0 L1115 76.1 L1120 75.8 L1125 75.4 L1130 75.0 L1135 74.8 L1140 74.9 L1145 75.6 L1150 76.7 L1155 78.5 L1160 80.7 L1165 83.2 L1170 86.0 L1175 88.8 L1180 91.4 L1185 93.6 L1190 95.5 L1195 96.7 L1200 97.5 L1205 97.8 L1210 97.8 L1215 97.6 L1220 97.4 L1225 97.4 L1230 97.7 L1235 98.6 L1240 100.0" fill="none" stroke="#81c9ef" stroke-width="1.6" stroke-dasharray="7 7" stroke-linejoin="round"><animate attributeName="d" dur="5s" repeatCount="indefinite" calcMode="linear" values="M0 122.0 L5 122.0 L10 121.8 L15 121.3 L20 120.4 L25 118.9 L30 116.9 L35 114.4 L40 111.6 L45 108.6 L50 105.7 L55 102.9 L60 100.5 L65 98.6 L70 97.2 L75 96.4 L80 96.0 L85 96.0 L90 96.2 L95 96.4 L100 96.5 L105 96.2 L110 95.5 L115 94.2 L120 92.4 L125 90.1 L130 87.5 L135 84.8 L140 82.0 L145 79.5 L150 77.3 L155 75.6 L160 74.4 L165 73.8 L170 73.6 L175 73.9 L180 74.3 L185 74.7 L190 75.0 L195 74.9 L200 74.4 L205 73.3 L210 71.7 L215 69.7 L220 67.3 L225 64.8 L230 62.2 L235 59.9 L240 57.9 L245 56.4 L250 55.4 L255 55.0 L260 55.1 L265 55.5 L270 56.2 L275 56.8 L280 57.3 L285 57.4 L290 57.1 L295 56.3 L300 54.9 L305 53.1 L310 50.9 L315 48.6 L320 46.2 L325 44.1 L330 42.3 L335 41.1 L340 40.3 L345 40.1 L350 40.4 L355 41.1 L360 41.9 L365 42.8 L370 43.4 L375 43.8 L380 43.7 L385 43.1 L390 41.9 L395 40.3 L400 38.3 L405 36.2 L410 34.1 L415 32.2 L420 30.6 L425 29.6 L430 29.0 L435 29.0 L440 29.5 L445 30.4 L450 31.5 L455 32.5 L460 33.4 L465 34.0 L470 34.1 L475 33.7 L480 32.7 L485 31.3 L490 29.6 L495 27.7 L500 25.8 L505 24.1 L510 22.7 L515 21.9 L520 21.6 L525 21.8 L530 22.5 L535 23.6 L540 24.9 L545 26.1 L550 27.3 L555 28.0 L560 28.3 L565 28.1 L570 27.4 L575 26.2 L580 24.7 L585 23.0 L590 21.3 L595 19.8 L600 18.7 L605 18.0 L610 17.9 L615 18.4 L620 19.3 L625 20.6 L630 22.1 L635 23.6 L640 24.9 L645 25.9 L650 26.4 L655 26.4 L660 25.9 L665 24.9 L670 23.6 L675 22.1 L680 20.7 L685 19.4 L690 18.5 L695 18.0 L700 18.2 L705 18.8 L710 20.0 L715 21.5 L720 23.2 L725 24.9 L730 26.4 L735 27.6 L740 28.3 L745 28.6 L750 28.3 L755 27.5 L760 26.4 L765 25.1 L770 23.9 L775 22.8 L780 22.1 L785 21.9 L790 22.2 L795 23.1 L800 24.4 L805 26.1 L810 28.1 L815 30.0 L820 31.7 L825 33.1 L830 34.1 L835 34.5 L840 34.4 L845 33.9 L850 33.0 L855 31.9 L860 30.9 L865 30.0 L870 29.6 L875 29.6 L880 30.1 L885 31.2 L890 32.7 L895 34.7 L900 36.8 L905 38.9 L910 40.9 L915 42.5 L920 43.7 L925 44.3 L930 44.5 L935 44.1 L940 43.4 L945 42.6 L950 41.8 L955 41.1 L960 40.8 L965 41.1 L970 41.8 L975 43.1 L980 44.9 L985 47.0 L990 49.4 L995 51.7 L1000 53.9 L1005 55.7 L1010 57.1 L1015 58.0 L1020 58.3 L1025 58.2 L1030 57.7 L1035 57.1 L1040 56.5 L1045 56.0 L1050 56.0 L1055 56.4 L1060 57.4 L1065 58.9 L1070 60.9 L1075 63.2 L1080 65.8 L1085 68.3 L1090 70.7 L1095 72.8 L1100 74.4 L1105 75.4 L1110 76.0 L1115 76.1 L1120 75.8 L1125 75.4 L1130 75.0 L1135 74.8 L1140 74.9 L1145 75.6 L1150 76.7 L1155 78.5 L1160 80.7 L1165 83.2 L1170 86.0 L1175 88.8 L1180 91.4 L1185 93.6 L1190 95.5 L1195 96.7 L1200 97.5 L1205 97.8 L1210 97.8 L1215 97.6 L1220 97.4 L1225 97.4 L1230 97.7 L1235 98.6 L1240 100.0;M0 120.8 L5 120.9 L10 120.9 L15 120.6 L20 120.0 L25 118.9 L30 117.3 L35 115.2 L40 112.7 L45 109.8 L50 106.8 L55 103.9 L60 101.2 L65 98.9 L70 97.1 L75 95.9 L80 95.2 L85 95.0 L90 95.1 L95 95.3 L100 95.5 L105 95.5 L110 95.1 L115 94.2 L120 92.8 L125 90.9 L130 88.6 L135 85.9 L140 83.2 L145 80.5 L150 78.0 L155 75.9 L160 74.3 L165 73.3 L170 72.8 L175 72.8 L180 73.1 L185 73.6 L190 74.0 L195 74.2 L200 74.0 L205 73.4 L210 72.2 L215 70.5 L220 68.3 L225 65.9 L230 63.4 L235 60.9 L240 58.6 L245 56.7 L250 55.4 L255 54.6 L260 54.3 L265 54.5 L270 55.0 L275 55.7 L280 56.3 L285 56.7 L290 56.8 L295 56.3 L300 55.3 L305 53.9 L310 51.9 L315 49.7 L320 47.4 L325 45.1 L330 43.1 L335 41.4 L340 40.3 L345 39.7 L350 39.6 L355 40.0 L360 40.7 L365 41.6 L370 42.5 L375 43.1 L380 43.3 L385 43.1 L390 42.3 L395 41.1 L400 39.4 L405 37.4 L410 35.2 L415 33.2 L420 31.3 L425 29.9 L430 29.0 L435 28.6 L440 28.8 L445 29.4 L450 30.3 L455 31.4 L460 32.4 L465 33.3 L470 33.7 L475 33.7 L480 33.2 L485 32.1 L490 30.6 L495 28.9 L500 26.9 L505 25.1 L510 23.5 L515 22.2 L520 21.5 L525 21.4 L530 21.7 L535 22.5 L540 23.7 L545 25.0 L550 26.3 L555 27.3 L560 28.0 L565 28.2 L570 27.9 L575 27.0 L580 25.7 L585 24.2 L590 22.5 L595 20.8 L600 19.4 L605 18.4 L610 17.9 L615 17.9 L620 18.5 L625 19.6 L630 20.9 L635 22.4 L640 23.9 L645 25.2 L650 26.1 L655 26.5 L660 26.4 L665 25.7 L670 24.7 L675 23.3 L680 21.8 L685 20.4 L690 19.2 L695 18.4 L700 18.1 L705 18.4 L710 19.2 L715 20.4 L720 22.0 L725 23.7 L730 25.4 L735 26.9 L740 28.0 L745 28.6 L750 28.7 L755 28.3 L760 27.4 L765 26.3 L770 25.0 L775 23.8 L780 22.8 L785 22.2 L790 22.2 L795 22.6 L800 23.6 L805 25.1 L810 26.9 L815 28.8 L820 30.7 L825 32.4 L830 33.7 L835 34.6 L840 34.9 L845 34.7 L850 34.0 L855 33.1 L860 32.0 L865 31.0 L870 30.3 L875 29.9 L880 30.0 L885 30.7 L890 31.9 L895 33.6 L900 35.6 L905 37.8 L910 39.9 L915 41.8 L920 43.3 L925 44.4 L930 44.9 L935 44.9 L940 44.5 L945 43.8 L950 42.9 L955 42.1 L960 41.6 L965 41.4 L970 41.8 L975 42.7 L980 44.1 L985 46.0 L990 48.2 L995 50.6 L1000 52.9 L1005 55.0 L1010 56.8 L1015 58.0 L1020 58.8 L1025 59.0 L1030 58.8 L1035 58.2 L1040 57.6 L1045 57.0 L1050 56.7 L1055 56.7 L1060 57.3 L1065 58.4 L1070 60.1 L1075 62.2 L1080 64.6 L1085 67.2 L1090 69.7 L1095 72.1 L1100 74.0 L1105 75.5 L1110 76.4 L1115 76.9 L1120 76.9 L1125 76.6 L1130 76.1 L1135 75.8 L1140 75.6 L1145 75.9 L1150 76.7 L1155 78.0 L1160 79.9 L1165 82.2 L1170 84.8 L1175 87.6 L1180 90.4 L1185 92.9 L1190 95.1 L1195 96.8 L1200 97.9 L1205 98.6 L1210 98.8 L1215 98.7 L1220 98.5 L1225 98.4 L1230 98.4 L1235 98.9 L1240 99.9;M0 119.8 L5 119.7 L10 119.7 L15 119.7 L20 119.4 L25 118.7 L30 117.5 L35 115.8 L40 113.5 L45 110.9 L50 108.0 L55 105.0 L60 102.1 L65 99.6 L70 97.4 L75 95.8 L80 94.7 L85 94.1 L90 94.0 L95 94.1 L100 94.4 L105 94.6 L110 94.5 L115 94.0 L120 93.0 L125 91.5 L130 89.5 L135 87.0 L140 84.3 L145 81.6 L150 78.9 L155 76.6 L160 74.6 L165 73.2 L170 72.3 L175 72.0 L180 72.0 L185 72.4 L190 72.9 L195 73.3 L200 73.4 L205 73.1 L210 72.3 L215 71.0 L220 69.2 L225 67.0 L230 64.5 L235 62.0 L240 59.5 L245 57.4 L250 55.6 L255 54.4 L260 53.8 L265 53.6 L270 53.9 L275 54.5 L280 55.2 L285 55.8 L290 56.1 L295 56.1 L300 55.5 L305 54.4 L310 52.8 L315 50.8 L320 48.6 L325 46.2 L330 44.0 L335 42.0 L340 40.5 L345 39.5 L350 39.1 L355 39.2 L360 39.7 L365 40.4 L370 41.3 L375 42.2 L380 42.7 L385 42.9 L390 42.5 L395 41.6 L400 40.2 L405 38.5 L410 36.4 L415 34.3 L420 32.3 L425 30.5 L430 29.2 L435 28.4 L440 28.2 L445 28.5 L450 29.2 L455 30.2 L460 31.3 L465 32.4 L470 33.1 L475 33.5 L480 33.3 L485 32.7 L490 31.5 L495 29.9 L500 28.1 L505 26.2 L510 24.4 L515 22.9 L520 21.8 L525 21.2 L530 21.2 L535 21.7 L540 22.6 L545 23.8 L550 25.1 L555 26.4 L560 27.4 L565 27.9 L570 28.0 L575 27.6 L580 26.6 L585 25.3 L590 23.6 L595 21.9 L600 20.3 L605 19.0 L610 18.2 L615 17.8 L620 18.0 L625 18.7 L630 19.8 L635 21.3 L640 22.8 L645 24.3 L650 25.4 L655 26.2 L660 26.5 L665 26.3 L670 25.5 L675 24.4 L680 23.0 L685 21.5 L690 20.1 L695 19.0 L700 18.4 L705 18.2 L710 18.6 L715 19.6 L720 20.9 L725 22.6 L730 24.3 L735 26.0 L740 27.4 L745 28.4 L750 28.9 L755 28.8 L760 28.3 L765 27.4 L770 26.2 L775 24.9 L780 23.8 L785 22.9 L790 22.4 L795 22.5 L800 23.1 L805 24.2 L810 25.8 L815 27.7 L820 29.6 L825 31.5 L830 33.1 L835 34.3 L840 35.0 L845 35.2 L850 34.9 L855 34.2 L860 33.2 L865 32.2 L870 31.2 L875 30.5 L880 30.3 L885 30.6 L890 31.4 L895 32.8 L900 34.5 L905 36.6 L910 38.8 L915 40.9 L920 42.7 L925 44.1 L930 45.1 L935 45.5 L940 45.4 L945 44.8 L950 44.1 L955 43.2 L960 42.5 L965 42.0 L970 42.0 L975 42.5 L980 43.5 L985 45.1 L990 47.1 L995 49.4 L1000 51.8 L1005 54.1 L1010 56.1 L1015 57.8 L1020 58.9 L1025 59.5 L1030 59.6 L1035 59.3 L1040 58.8 L1045 58.1 L1050 57.6 L1055 57.4 L1060 57.6 L1065 58.3 L1070 59.5 L1075 61.3 L1080 63.5 L1085 66.0 L1090 68.6 L1095 71.1 L1100 73.4 L1105 75.2 L1110 76.6 L1115 77.4 L1120 77.7 L1125 77.7 L1130 77.3 L1135 76.9 L1140 76.6 L1145 76.6 L1150 76.9 L1155 77.9 L1160 79.3 L1165 81.3 L1170 83.8 L1175 86.5 L1180 89.3 L1185 92.0 L1190 94.5 L1195 96.5 L1200 98.1 L1205 99.1 L1210 99.7 L1215 99.8 L1220 99.7 L1225 99.5 L1230 99.4 L1235 99.6 L1240 100.2;M0 118.8 L5 118.6 L10 118.6 L15 118.6 L20 118.5 L25 118.1 L30 117.3 L35 116.0 L40 114.2 L45 111.8 L50 109.1 L55 106.2 L60 103.2 L65 100.4 L70 97.9 L75 95.9 L80 94.4 L85 93.5 L90 93.0 L95 93.0 L100 93.2 L105 93.5 L110 93.6 L115 93.4 L120 92.8 L125 91.7 L130 90.1 L135 88.0 L140 85.5 L145 82.8 L150 80.0 L155 77.4 L160 75.1 L165 73.3 L170 72.1 L175 71.3 L180 71.1 L185 71.3 L190 71.7 L195 72.2 L200 72.5 L205 72.6 L210 72.2 L215 71.3 L220 69.8 L225 67.9 L230 65.7 L235 63.2 L240 60.6 L245 58.2 L250 56.2 L255 54.6 L260 53.5 L265 53.0 L270 53.0 L275 53.4 L280 54.0 L285 54.7 L290 55.3 L295 55.5 L300 55.3 L305 54.7 L310 53.4 L315 51.7 L320 49.7 L325 47.4 L330 45.1 L335 42.9 L340 41.1 L345 39.7 L350 38.8 L355 38.5 L360 38.7 L365 39.3 L370 40.2 L375 41.1 L380 41.8 L385 42.3 L390 42.3 L395 41.9 L400 40.9 L405 39.4 L410 37.5 L415 35.5 L420 33.4 L425 31.4 L430 29.8 L435 28.6 L440 28.0 L445 27.9 L450 28.3 L455 29.1 L460 30.2 L465 31.3 L470 32.3 L475 32.9 L480 33.2 L485 32.9 L490 32.1 L495 30.9 L500 29.2 L505 27.4 L510 25.5 L515 23.7 L520 22.3 L525 21.4 L530 20.9 L535 21.1 L540 21.7 L545 22.7 L550 24.0 L555 25.3 L560 26.5 L565 27.4 L570 27.9 L575 27.8 L580 27.2 L585 26.2 L590 24.8 L595 23.1 L600 21.4 L605 19.9 L610 18.7 L615 17.9 L620 17.7 L625 18.1 L630 18.9 L635 20.2 L640 21.6 L645 23.2 L650 24.6 L655 25.7 L660 26.4 L665 26.5 L670 26.2 L675 25.3 L680 24.1 L685 22.7 L690 21.2 L695 19.9 L700 18.9 L705 18.4 L710 18.4 L715 18.9 L720 20.0 L725 21.4 L730 23.1 L735 24.9 L740 26.5 L745 27.8 L750 28.7 L755 29.1 L760 28.9 L765 28.3 L770 27.3 L775 26.1 L780 24.8 L785 23.7 L790 23.0 L795 22.6 L800 22.8 L805 23.6 L810 24.9 L815 26.5 L820 28.4 L825 30.4 L830 32.3 L835 33.8 L840 34.9 L845 35.5 L850 35.5 L855 35.1 L860 34.3 L865 33.3 L870 32.3 L875 31.4 L880 30.8 L885 30.7 L890 31.2 L895 32.1 L900 33.6 L905 35.5 L910 37.6 L915 39.8 L920 41.8 L925 43.6 L930 44.9 L935 45.7 L940 46.0 L945 45.8 L950 45.2 L955 44.4 L960 43.6 L965 42.9 L970 42.6 L975 42.7 L980 43.3 L985 44.5 L990 46.2 L995 48.3 L1000 50.6 L1005 53.0 L1010 55.3 L1015 57.2 L1020 58.8 L1025 59.8 L1030 60.3 L1035 60.3 L1040 59.9 L1045 59.3 L1050 58.7 L1055 58.2 L1060 58.1 L1065 58.4 L1070 59.3 L1075 60.7 L1080 62.6 L1085 64.9 L1090 67.4 L1095 70.0 L1100 72.5 L1105 74.7 L1110 76.4 L1115 77.7 L1120 78.4 L1125 78.6 L1130 78.4 L1135 78.1 L1140 77.7 L1145 77.4 L1150 77.5 L1155 78.0 L1160 79.1 L1165 80.7 L1170 82.8 L1175 85.3 L1180 88.1 L1185 90.9 L1190 93.6 L1195 96.0 L1200 97.9 L1205 99.4 L1210 100.3 L1215 100.7 L1220 100.8 L1225 100.7 L1230 100.5 L1235 100.4 L1240 100.7;M0 118.1 L5 117.6 L10 117.4 L15 117.4 L20 117.5 L25 117.4 L30 116.9 L35 116.0 L40 114.5 L45 112.5 L50 110.1 L55 107.3 L60 104.4 L65 101.5 L70 98.7 L75 96.4 L80 94.5 L85 93.1 L90 92.3 L95 92.0 L100 92.1 L105 92.3 L110 92.6 L115 92.6 L120 92.4 L125 91.7 L130 90.4 L135 88.7 L140 86.5 L145 83.9 L150 81.2 L155 78.5 L160 75.9 L165 73.8 L170 72.1 L175 71.0 L180 70.4 L185 70.3 L190 70.5 L195 71.0 L200 71.5 L205 71.8 L210 71.7 L215 71.2 L220 70.2 L225 68.7 L230 66.6 L235 64.3 L240 61.8 L245 59.3 L250 57.0 L255 55.0 L260 53.6 L265 52.7 L270 52.3 L275 52.4 L280 52.9 L285 53.5 L290 54.2 L295 54.7 L300 54.9 L305 54.6 L310 53.8 L315 52.5 L320 50.7 L325 48.5 L330 46.2 L335 43.9 L340 41.9 L345 40.1 L350 38.9 L355 38.2 L360 38.0 L365 38.3 L370 39.0 L375 39.9 L380 40.8 L385 41.5 L390 41.9 L395 41.8 L400 41.2 L405 40.1 L410 38.5 L415 36.6 L420 34.5 L425 32.4 L430 30.6 L435 29.0 L440 28.0 L445 27.5 L450 27.6 L455 28.1 L460 29.0 L465 30.1 L470 31.2 L475 32.1 L480 32.7 L485 32.9 L490 32.5 L495 31.6 L500 30.2 L505 28.5 L510 26.6 L515 24.8 L520 23.1 L525 21.8 L530 21.0 L535 20.7 L540 21.0 L545 21.7 L550 22.8 L555 24.1 L560 25.5 L565 26.6 L570 27.4 L575 27.8 L580 27.6 L585 26.9 L590 25.7 L595 24.3 L600 22.6 L605 20.9 L610 19.5 L615 18.4 L620 17.8 L625 17.7 L630 18.2 L635 19.2 L640 20.5 L645 22.0 L650 23.5 L655 24.9 L660 25.9 L665 26.5 L670 26.5 L675 26.0 L680 25.1 L685 23.8 L690 22.4 L695 20.9 L700 19.7 L705 18.8 L710 18.4 L715 18.6 L720 19.3 L725 20.4 L730 22.0 L735 23.7 L740 25.5 L745 27.0 L750 28.3 L755 29.0 L760 29.3 L765 29.0 L770 28.3 L775 27.2 L780 26.0 L785 24.8 L790 23.7 L795 23.1 L800 22.9 L805 23.3 L810 24.2 L815 25.6 L820 27.3 L825 29.2 L830 31.2 L835 33.0 L840 34.4 L845 35.4 L850 35.9 L855 35.8 L860 35.3 L865 34.5 L870 33.5 L875 32.4 L880 31.6 L885 31.2 L890 31.2 L895 31.8 L900 32.9 L905 34.5 L910 36.5 L915 38.6 L920 40.8 L925 42.8 L930 44.5 L935 45.7 L940 46.3 L945 46.5 L950 46.2 L955 45.6 L960 44.7 L965 43.9 L970 43.3 L975 43.1 L980 43.3 L985 44.1 L990 45.5 L995 47.3 L1000 49.5 L1005 51.8 L1010 54.2 L1015 56.4 L1020 58.3 L1025 59.7 L1030 60.6 L1035 61.0 L1040 60.9 L1045 60.5 L1050 59.9 L1055 59.3 L1060 58.9 L1065 58.9 L1070 59.3 L1075 60.3 L1080 61.9 L1085 63.9 L1090 66.3 L1095 68.9 L1100 71.5 L1105 73.9 L1110 76.0 L1115 77.6 L1120 78.7 L1125 79.3 L1130 79.4 L1135 79.2 L1140 78.8 L1145 78.5 L1150 78.3 L1155 78.5 L1160 79.1 L1165 80.3 L1170 82.1 L1175 84.3 L1180 86.9 L1185 89.7 L1190 92.6 L1195 95.2 L1200 97.5 L1205 99.3 L1210 100.7 L1215 101.5 L1220 101.8 L1225 101.8 L1230 101.6 L1235 101.5 L1240 101.5;M0 117.7 L5 116.8 L10 116.4 L15 116.3 L20 116.3 L25 116.4 L30 116.2 L35 115.6 L40 114.6 L45 113.0 L50 110.9 L55 108.4 L60 105.6 L65 102.6 L70 99.7 L75 97.1 L80 94.8 L85 93.1 L90 91.9 L95 91.2 L100 91.0 L105 91.1 L110 91.4 L115 91.7 L120 91.7 L125 91.3 L130 90.5 L135 89.1 L140 87.3 L145 84.9 L150 82.3 L155 79.6 L160 76.9 L165 74.5 L170 72.5 L175 70.9 L180 69.9 L185 69.5 L190 69.5 L195 69.8 L200 70.3 L205 70.8 L210 71.0 L215 70.9 L220 70.2 L225 69.1 L230 67.4 L235 65.3 L240 63.0 L245 60.4 L250 58.0 L255 55.7 L260 53.9 L265 52.6 L270 51.8 L275 51.6 L280 51.8 L285 52.4 L290 53.1 L295 53.7 L300 54.2 L305 54.3 L310 53.8 L315 52.9 L320 51.5 L325 49.6 L330 47.4 L335 45.1 L340 42.8 L345 40.8 L350 39.2 L355 38.1 L360 37.6 L365 37.5 L370 38.0 L375 38.7 L380 39.6 L385 40.5 L390 41.2 L395 41.5 L400 41.3 L405 40.6 L410 39.3 L415 37.7 L420 35.7 L425 33.6 L430 31.6 L435 29.8 L440 28.4 L445 27.5 L450 27.1 L455 27.3 L460 28.0 L465 28.9 L470 30.1 L475 31.2 L480 32.0 L485 32.5 L490 32.5 L495 32.0 L500 31.0 L505 29.6 L510 27.8 L515 25.9 L520 24.1 L525 22.5 L530 21.3 L535 20.6 L540 20.5 L545 20.9 L550 21.8 L555 23.0 L560 24.3 L565 25.6 L570 26.7 L575 27.4 L580 27.6 L585 27.3 L590 26.5 L595 25.3 L600 23.8 L605 22.1 L610 20.5 L615 19.1 L620 18.1 L625 17.7 L630 17.7 L635 18.4 L640 19.4 L645 20.8 L650 22.4 L655 23.9 L660 25.2 L665 26.1 L670 26.6 L675 26.5 L680 25.9 L685 24.9 L690 23.5 L695 22.1 L700 20.7 L705 19.5 L710 18.8 L715 18.5 L720 18.8 L725 19.6 L730 20.9 L735 22.5 L740 24.3 L745 26.0 L750 27.5 L755 28.7 L760 29.3 L765 29.5 L770 29.1 L775 28.3 L780 27.2 L785 25.9 L790 24.7 L795 23.8 L800 23.2 L805 23.2 L810 23.7 L815 24.8 L820 26.3 L825 28.1 L830 30.1 L835 32.0 L840 33.7 L845 35.1 L850 36.0 L855 36.3 L860 36.1 L865 35.5 L870 34.6 L875 33.6 L880 32.6 L885 31.9 L890 31.6 L895 31.7 L900 32.4 L905 33.7 L910 35.4 L915 37.5 L920 39.6 L925 41.8 L930 43.7 L935 45.3 L940 46.4 L945 46.9 L950 47.0 L955 46.6 L960 45.9 L965 45.1 L970 44.3 L975 43.8 L980 43.7 L985 44.1 L990 45.0 L995 46.5 L1000 48.4 L1005 50.7 L1010 53.1 L1015 55.4 L1020 57.6 L1025 59.4 L1030 60.7 L1035 61.4 L1040 61.7 L1045 61.5 L1050 61.0 L1055 60.4 L1060 59.9 L1065 59.6 L1070 59.7 L1075 60.3 L1080 61.4 L1085 63.1 L1090 65.2 L1095 67.7 L1100 70.3 L1105 72.9 L1110 75.3 L1115 77.3 L1120 78.8 L1125 79.8 L1130 80.2 L1135 80.3 L1140 80.0 L1145 79.6 L1150 79.3 L1155 79.2 L1160 79.5 L1165 80.3 L1170 81.7 L1175 83.6 L1180 85.9 L1185 88.6 L1190 91.4 L1195 94.2 L1200 96.8 L1205 99.0 L1210 100.7 L1215 101.9 L1220 102.6 L1225 102.8 L1230 102.8 L1235 102.6 L1240 102.5;M0 117.5 L5 116.2 L10 115.5 L15 115.2 L20 115.2 L25 115.2 L30 115.2 L35 115.0 L40 114.3 L45 113.1 L50 111.4 L55 109.2 L60 106.6 L65 103.8 L70 100.8 L75 98.0 L80 95.5 L85 93.3 L90 91.7 L95 90.7 L100 90.2 L105 90.1 L110 90.2 L115 90.5 L120 90.7 L125 90.7 L130 90.2 L135 89.3 L140 87.8 L145 85.8 L150 83.4 L155 80.8 L160 78.1 L165 75.4 L170 73.1 L175 71.2 L180 69.8 L185 69.0 L190 68.6 L195 68.8 L200 69.2 L205 69.7 L210 70.1 L215 70.2 L220 70.0 L225 69.3 L230 68.0 L235 66.2 L240 64.0 L245 61.6 L250 59.1 L255 56.7 L260 54.6 L265 52.9 L270 51.7 L275 51.1 L280 51.0 L285 51.3 L290 51.9 L295 52.6 L300 53.2 L305 53.6 L310 53.6 L315 53.1 L320 52.0 L325 50.4 L330 48.5 L335 46.3 L340 44.0 L345 41.8 L350 39.9 L355 38.4 L360 37.4 L365 37.0 L370 37.1 L375 37.7 L380 38.5 L385 39.4 L390 40.3 L395 40.8 L400 41.0 L405 40.7 L410 39.9 L415 38.5 L420 36.8 L425 34.8 L430 32.7 L435 30.7 L440 29.0 L445 27.7 L450 27.0 L455 26.8 L460 27.1 L465 27.9 L470 28.9 L475 30.0 L480 31.1 L485 31.9 L490 32.3 L495 32.2 L500 31.6 L505 30.4 L510 28.9 L515 27.1 L520 25.2 L525 23.4 L530 22.0 L535 20.9 L540 20.4 L545 20.4 L550 20.9 L555 21.9 L560 23.1 L565 24.5 L570 25.8 L575 26.8 L580 27.4 L585 27.5 L590 27.1 L595 26.2 L600 24.8 L605 23.3 L610 21.6 L615 20.0 L620 18.8 L625 17.9 L630 17.6 L635 17.8 L640 18.6 L645 19.8 L650 21.2 L655 22.8 L660 24.3 L665 25.5 L670 26.3 L675 26.6 L680 26.4 L685 25.7 L690 24.6 L695 23.3 L700 21.8 L705 20.5 L710 19.4 L715 18.8 L720 18.7 L725 19.1 L730 20.1 L735 21.5 L740 23.1 L745 24.9 L750 26.6 L755 28.1 L760 29.1 L765 29.6 L770 29.6 L775 29.1 L780 28.3 L785 27.1 L790 25.9 L795 24.7 L800 23.9 L805 23.5 L810 23.6 L815 24.2 L820 25.4 L825 27.0 L830 28.9 L835 30.9 L840 32.8 L845 34.4 L850 35.7 L855 36.4 L860 36.7 L865 36.4 L870 35.7 L875 34.8 L880 33.7 L885 32.8 L890 32.2 L895 32.0 L900 32.3 L905 33.2 L910 34.6 L915 36.4 L920 38.5 L925 40.7 L930 42.8 L935 44.7 L940 46.1 L945 47.1 L950 47.5 L955 47.5 L960 47.0 L965 46.3 L970 45.5 L975 44.8 L980 44.3 L985 44.3 L990 44.9 L995 45.9 L1000 47.5 L1005 49.6 L1010 51.9 L1015 54.3 L1020 56.7 L1025 58.7 L1030 60.4 L1035 61.6 L1040 62.2 L1045 62.4 L1050 62.1 L1055 61.6 L1060 61.0 L1065 60.5 L1070 60.3 L1075 60.5 L1080 61.3 L1085 62.6 L1090 64.4 L1095 66.6 L1100 69.2 L1105 71.8 L1110 74.3 L1115 76.6 L1120 78.5 L1125 79.9 L1130 80.8 L1135 81.1 L1140 81.1 L1145 80.8 L1150 80.4 L1155 80.1 L1160 80.1 L1165 80.6 L1170 81.5 L1175 83.0 L1180 85.0 L1185 87.5 L1190 90.2 L1195 93.1 L1200 95.9 L1205 98.4 L1210 100.5 L1215 102.1 L1220 103.1 L1225 103.7 L1230 103.9 L1235 103.8 L1240 103.6;M0 117.7 L5 116.0 L10 114.9 L15 114.3 L20 114.0 L25 114.1 L30 114.2 L35 114.1 L40 113.8 L45 113.0 L50 111.7 L55 109.9 L60 107.6 L65 104.9 L70 102.0 L75 99.1 L80 96.3 L85 93.9 L90 91.9 L95 90.4 L100 89.5 L105 89.1 L110 89.1 L115 89.4 L120 89.7 L125 89.8 L130 89.7 L135 89.1 L140 88.0 L145 86.4 L150 84.4 L155 81.9 L160 79.2 L165 76.5 L170 74.0 L175 71.7 L180 69.9 L185 68.7 L190 68.0 L195 67.8 L200 68.0 L205 68.5 L210 69.0 L215 69.4 L220 69.5 L225 69.1 L230 68.2 L235 66.8 L240 65.0 L245 62.7 L250 60.3 L255 57.8 L260 55.4 L265 53.4 L270 51.8 L275 50.8 L280 50.3 L285 50.4 L290 50.8 L295 51.4 L300 52.2 L305 52.8 L310 53.0 L315 52.9 L320 52.3 L325 51.1 L330 49.4 L335 47.4 L340 45.1 L345 42.9 L350 40.7 L355 38.9 L360 37.6 L365 36.7 L370 36.5 L375 36.7 L380 37.4 L385 38.2 L390 39.2 L395 40.0 L400 40.5 L405 40.6 L410 40.1 L415 39.2 L420 37.7 L425 35.9 L430 33.8 L435 31.8 L440 29.9 L445 28.3 L450 27.1 L455 26.5 L460 26.5 L465 26.9 L470 27.8 L475 28.9 L480 30.0 L485 31.0 L490 31.7 L495 32.0 L500 31.8 L505 31.1 L510 29.8 L515 28.2 L520 26.4 L525 24.5 L530 22.8 L535 21.4 L540 20.5 L545 20.1 L550 20.3 L555 21.0 L560 22.0 L565 23.3 L570 24.7 L575 25.9 L580 26.8 L585 27.3 L590 27.3 L595 26.8 L600 25.8 L605 24.4 L610 22.8 L615 21.1 L620 19.6 L625 18.5 L630 17.7 L635 17.6 L640 17.9 L645 18.8 L650 20.1 L655 21.6 L660 23.2 L665 24.6 L670 25.8 L675 26.5 L680 26.7 L685 26.4 L690 25.6 L695 24.4 L700 23.0 L705 21.6 L710 20.3 L715 19.3 L720 18.8 L725 18.8 L730 19.4 L735 20.5 L740 22.0 L745 23.7 L750 25.5 L755 27.2 L760 28.6 L765 29.5 L770 29.9 L775 29.8 L780 29.2 L785 28.2 L790 27.0 L795 25.8 L800 24.7 L805 24.0 L810 23.7 L815 24.0 L820 24.8 L825 26.1 L830 27.8 L835 29.7 L840 31.7 L845 33.6 L850 35.2 L855 36.3 L860 36.9 L865 37.0 L870 36.6 L875 35.9 L880 34.9 L885 33.9 L890 33.1 L895 32.5 L900 32.4 L905 32.9 L910 33.9 L915 35.4 L920 37.4 L925 39.5 L930 41.7 L935 43.8 L940 45.6 L945 46.9 L950 47.8 L955 48.1 L960 47.9 L965 47.4 L970 46.6 L975 45.8 L980 45.2 L985 44.9 L990 45.0 L995 45.7 L1000 46.9 L1005 48.6 L1010 50.8 L1015 53.1 L1020 55.6 L1025 57.9 L1030 59.9 L1035 61.4 L1040 62.5 L1045 63.0 L1050 63.1 L1055 62.7 L1060 62.2 L1065 61.6 L1070 61.2 L1075 61.1 L1080 61.4 L1085 62.3 L1090 63.7 L1095 65.7 L1100 68.0 L1105 70.6 L1110 73.3 L1115 75.8 L1120 78.0 L1125 79.8 L1130 81.0 L1135 81.8 L1140 82.0 L1145 81.9 L1150 81.6 L1155 81.2 L1160 81.0 L1165 81.1 L1170 81.7 L1175 82.8 L1180 84.4 L1185 86.6 L1190 89.1 L1195 91.9 L1200 94.8 L1205 97.5 L1210 99.9 L1215 101.9 L1220 103.4 L1225 104.3 L1230 104.8 L1235 104.9 L1240 104.8;M0 118.1 L5 116.0 L10 114.5 L15 113.5 L20 113.1 L25 112.9 L30 113.0 L35 113.1 L40 113.0 L45 112.5 L50 111.6 L55 110.2 L60 108.3 L65 105.9 L70 103.2 L75 100.3 L80 97.4 L85 94.7 L90 92.3 L95 90.5 L100 89.2 L105 88.4 L110 88.1 L115 88.2 L120 88.5 L125 88.8 L130 88.9 L135 88.7 L140 88.0 L145 86.8 L150 85.1 L155 82.9 L160 80.4 L165 77.7 L170 75.0 L175 72.5 L180 70.4 L185 68.7 L190 67.7 L195 67.1 L200 67.0 L205 67.3 L210 67.8 L215 68.3 L220 68.7 L225 68.7 L230 68.2 L235 67.2 L240 65.7 L245 63.7 L250 61.4 L255 58.9 L260 56.5 L265 54.2 L270 52.3 L275 50.9 L280 50.0 L285 49.6 L290 49.8 L295 50.3 L300 51.0 L305 51.7 L310 52.3 L315 52.5 L320 52.2 L325 51.4 L330 50.1 L335 48.4 L340 46.3 L345 44.0 L350 41.8 L355 39.7 L360 38.0 L365 36.8 L370 36.1 L375 36.0 L380 36.4 L385 37.1 L390 38.0 L395 38.9 L400 39.7 L405 40.1 L410 40.1 L415 39.5 L420 38.4 L425 36.9 L430 35.0 L435 32.9 L440 30.9 L445 29.1 L450 27.6 L455 26.6 L460 26.1 L465 26.2 L470 26.8 L475 27.7 L480 28.8 L485 30.0 L490 31.0 L495 31.6 L500 31.8 L505 31.4 L510 30.5 L515 29.2 L520 27.5 L525 25.7 L530 23.9 L535 22.2 L540 21.0 L545 20.2 L550 19.9 L555 20.2 L560 21.0 L565 22.2 L570 23.5 L575 24.9 L580 26.1 L585 26.9 L590 27.3 L595 27.1 L600 26.5 L605 25.4 L610 23.9 L615 22.3 L620 20.7 L625 19.3 L630 18.2 L635 17.6 L640 17.6 L645 18.1 L650 19.1 L655 20.5 L660 22.0 L665 23.6 L670 25.0 L675 26.0 L680 26.6 L685 26.7 L690 26.3 L695 25.4 L700 24.1 L705 22.7 L710 21.3 L715 20.1 L720 19.3 L725 18.9 L730 19.1 L735 19.8 L740 21.0 L745 22.6 L750 24.4 L755 26.1 L760 27.8 L765 29.0 L770 29.8 L775 30.1 L780 29.9 L785 29.2 L790 28.2 L795 27.0 L800 25.8 L805 24.8 L810 24.2 L815 24.0 L820 24.4 L825 25.4 L830 26.8 L835 28.6 L840 30.5 L845 32.5 L850 34.4 L855 35.8 L860 36.9 L865 37.4 L870 37.4 L875 36.9 L880 36.1 L885 35.1 L890 34.1 L895 33.3 L900 32.9 L905 33.0 L910 33.6 L915 34.7 L920 36.4 L925 38.4 L930 40.6 L935 42.8 L940 44.8 L945 46.5 L950 47.7 L955 48.5 L960 48.6 L965 48.4 L970 47.8 L975 47.0 L980 46.2 L985 45.7 L990 45.5 L995 45.7 L1000 46.6 L1005 47.9 L1010 49.8 L1015 52.0 L1020 54.4 L1025 56.8 L1030 59.1 L1035 61.0 L1040 62.4 L1045 63.4 L1050 63.8 L1055 63.7 L1060 63.3 L1065 62.8 L1070 62.2 L1075 61.9 L1080 61.9 L1085 62.4 L1090 63.4 L1095 65.0 L1100 67.0 L1105 69.5 L1110 72.1 L1115 74.7 L1120 77.2 L1125 79.3 L1130 81.0 L1135 82.1 L1140 82.7 L1145 82.9 L1150 82.7 L1155 82.4 L1160 82.0 L1165 81.9 L1170 82.1 L1175 82.8 L1180 84.1 L1185 85.9 L1190 88.1 L1195 90.8 L1200 93.6 L1205 96.4 L1210 99.1 L1215 101.5 L1220 103.3 L1225 104.7 L1230 105.5 L1235 105.9 L1240 105.9;M0 118.8 L5 116.4 L10 114.5 L15 113.1 L20 112.3 L25 111.9 L30 111.8 L35 111.9 L40 112.0 L45 111.8 L50 111.3 L55 110.3 L60 108.7 L65 106.7 L70 104.2 L75 101.4 L80 98.5 L85 95.7 L90 93.0 L95 90.8 L100 89.1 L105 88.0 L110 87.3 L115 87.2 L120 87.3 L125 87.6 L130 87.9 L135 88.0 L140 87.6 L145 86.8 L150 85.5 L155 83.7 L160 81.4 L165 78.8 L170 76.1 L175 73.5 L180 71.1 L185 69.1 L190 67.6 L195 66.7 L200 66.2 L205 66.3 L210 66.7 L215 67.2 L220 67.7 L225 67.9 L230 67.8 L235 67.2 L240 66.1 L245 64.5 L250 62.5 L255 60.1 L260 57.6 L265 55.2 L270 53.0 L275 51.2 L280 49.9 L285 49.2 L290 49.0 L295 49.2 L300 49.8 L305 50.6 L310 51.3 L315 51.7 L320 51.9 L325 51.5 L330 50.6 L335 49.2 L340 47.3 L345 45.2 L350 42.9 L355 40.7 L360 38.7 L365 37.1 L370 36.1 L375 35.6 L380 35.6 L385 36.0 L390 36.8 L395 37.8 L400 38.7 L405 39.4 L410 39.7 L415 39.6 L420 38.9 L425 37.7 L430 36.0 L435 34.1 L440 32.0 L445 30.0 L450 28.3 L455 26.9 L460 26.1 L465 25.8 L470 26.0 L475 26.7 L480 27.7 L485 28.8 L490 30.0 L495 30.9 L500 31.4 L505 31.5 L510 31.0 L515 30.0 L520 28.6 L525 26.9 L530 25.0 L535 23.2 L540 21.7 L545 20.5 L550 19.9 L555 19.8 L560 20.2 L565 21.1 L570 22.4 L575 23.7 L580 25.1 L585 26.2 L590 26.9 L595 27.2 L600 26.9 L605 26.2 L610 25.0 L615 23.5 L620 21.8 L625 20.2 L630 18.9 L635 18.0 L640 17.5 L645 17.7 L650 18.3 L655 19.4 L660 20.9 L665 22.4 L670 24.0 L675 25.3 L680 26.3 L685 26.8 L690 26.7 L695 26.2 L700 25.2 L705 23.9 L710 22.5 L715 21.1 L720 20.0 L725 19.3 L730 19.0 L735 19.4 L740 20.2 L745 21.6 L750 23.2 L755 25.0 L760 26.8 L765 28.3 L770 29.5 L775 30.2 L780 30.3 L785 30.0 L790 29.2 L795 28.1 L800 26.9 L805 25.8 L810 24.9 L815 24.4 L820 24.4 L825 24.9 L830 26.0 L835 27.5 L840 29.4 L845 31.4 L850 33.4 L855 35.1 L860 36.5 L865 37.4 L870 37.8 L875 37.7 L880 37.1 L885 36.2 L890 35.2 L895 34.3 L900 33.6 L905 33.3 L910 33.5 L915 34.3 L920 35.6 L925 37.3 L930 39.4 L935 41.6 L940 43.8 L945 45.8 L950 47.4 L955 48.5 L960 49.1 L965 49.2 L970 48.8 L975 48.2 L980 47.4 L985 46.7 L990 46.2 L995 46.1 L1000 46.5 L1005 47.5 L1010 49.0 L1015 51.0 L1020 53.2 L1025 55.7 L1030 58.1 L1035 60.3 L1040 62.1 L1045 63.4 L1050 64.2 L1055 64.5 L1060 64.4 L1065 63.9 L1070 63.4 L1075 62.9 L1080 62.6 L1085 62.7 L1090 63.3 L1095 64.5 L1100 66.2 L1105 68.4 L1110 70.9 L1115 73.6 L1120 76.2 L1125 78.6 L1130 80.6 L1135 82.2 L1140 83.2 L1145 83.7 L1150 83.8 L1155 83.5 L1160 83.2 L1165 82.9 L1170 82.8 L1175 83.2 L1180 84.0 L1185 85.4 L1190 87.3 L1195 89.7 L1200 92.4 L1205 95.3 L1210 98.1 L1215 100.7 L1220 103.0 L1225 104.7 L1230 106.0 L1235 106.7 L1240 107.0;M0 119.8 L5 117.0 L10 114.7 L15 112.9 L20 111.7 L25 111.0 L30 110.7 L35 110.7 L40 110.9 L45 110.9 L50 110.7 L55 110.0 L60 108.9 L65 107.2 L70 105.1 L75 102.5 L80 99.7 L85 96.8 L90 94.0 L95 91.5 L100 89.4 L105 87.8 L110 86.8 L115 86.3 L120 86.2 L125 86.5 L130 86.8 L135 87.0 L140 87.0 L145 86.6 L150 85.7 L155 84.2 L160 82.3 L165 79.9 L170 77.3 L175 74.6 L180 72.0 L185 69.7 L190 67.9 L195 66.5 L200 65.7 L205 65.4 L210 65.6 L215 66.0 L220 66.5 L225 67.0 L230 67.2 L235 67.0 L240 66.3 L245 65.1 L250 63.3 L255 61.2 L260 58.8 L265 56.3 L270 53.9 L275 51.8 L280 50.2 L285 49.0 L290 48.4 L295 48.4 L300 48.7 L305 49.4 L310 50.1 L315 50.8 L320 51.2 L325 51.2 L330 50.7 L335 49.7 L340 48.2 L345 46.3 L350 44.1 L355 41.8 L360 39.7 L365 37.8 L370 36.3 L375 35.4 L380 35.0 L385 35.2 L390 35.8 L395 36.6 L400 37.6 L405 38.5 L410 39.1 L415 39.3 L420 39.0 L425 38.2 L430 36.9 L435 35.2 L440 33.2 L445 31.2 L450 29.2 L455 27.6 L460 26.3 L465 25.6 L470 25.4 L475 25.8 L480 26.6 L485 27.7 L490 28.8 L495 29.9 L500 30.8 L505 31.2 L510 31.1 L515 30.5 L520 29.4 L525 27.9 L530 26.2 L535 24.3 L540 22.6 L545 21.2 L550 20.1 L555 19.6 L560 19.7 L565 20.3 L570 21.3 L575 22.6 L580 23.9 L585 25.3 L590 26.3 L595 26.9 L600 27.1 L605 26.7 L610 25.8 L615 24.5 L620 23.0 L625 21.4 L630 19.8 L635 18.6 L640 17.8 L645 17.5 L650 17.8 L655 18.6 L660 19.8 L665 21.3 L670 22.9 L675 24.4 L680 25.7 L685 26.5 L690 26.9 L695 26.7 L700 26.0 L705 25.0 L710 23.6 L715 22.2 L720 20.9 L725 19.9 L730 19.3 L735 19.2 L740 19.7 L745 20.7 L750 22.1 L755 23.8 L760 25.6 L765 27.4 L770 28.9 L775 29.9 L780 30.5 L785 30.5 L790 30.1 L795 29.2 L800 28.1 L805 26.9 L810 25.8 L815 25.0 L820 24.6 L825 24.7 L830 25.4 L835 26.7 L840 28.3 L845 30.2 L850 32.2 L855 34.2 L860 35.9 L865 37.2 L870 38.0 L875 38.2 L880 38.0 L885 37.3 L890 36.4 L895 35.4 L900 34.5 L905 33.9 L910 33.8 L915 34.1 L920 35.0 L925 36.5 L930 38.3 L935 40.4 L940 42.7 L945 44.8 L950 46.8 L955 48.2 L960 49.2 L965 49.7 L970 49.7 L975 49.3 L980 48.6 L985 47.8 L990 47.1 L995 46.7 L1000 46.8 L1005 47.3 L1010 48.4 L1015 50.1 L1020 52.2 L1025 54.5 L1030 57.0 L1035 59.3 L1040 61.4 L1045 63.2 L1050 64.4 L1055 65.1 L1060 65.2 L1065 65.0 L1070 64.5 L1075 64.0 L1080 63.5 L1085 63.3 L1090 63.6 L1095 64.4 L1100 65.7 L1105 67.6 L1110 69.8 L1115 72.4 L1120 75.1 L1125 77.7 L1130 80.0 L1135 81.9 L1140 83.3 L1145 84.2 L1150 84.6 L1155 84.6 L1160 84.3 L1165 84.0 L1170 83.8 L1175 83.8 L1180 84.3 L1185 85.2 L1190 86.8 L1195 88.9 L1200 91.4 L1205 94.1 L1210 97.0 L1215 99.8 L1220 102.4 L1225 104.5 L1230 106.1 L1235 107.2 L1240 107.8;M0 120.8 L5 117.9 L10 115.3 L15 113.1 L20 111.5 L25 110.4 L30 109.8 L35 109.6 L40 109.7 L45 109.8 L50 109.8 L55 109.5 L60 108.7 L65 107.5 L70 105.7 L75 103.4 L80 100.8 L85 98.0 L90 95.1 L95 92.3 L100 89.9 L105 88.0 L110 86.5 L115 85.7 L120 85.3 L125 85.3 L130 85.6 L135 85.9 L140 86.1 L145 86.1 L150 85.5 L155 84.5 L160 82.9 L165 80.9 L170 78.4 L175 75.8 L180 73.1 L185 70.6 L190 68.4 L195 66.7 L200 65.4 L205 64.8 L210 64.6 L215 64.9 L220 65.4 L225 65.9 L230 66.3 L235 66.5 L240 66.1 L245 65.3 L250 64.0 L255 62.1 L260 59.9 L265 57.5 L270 55.0 L275 52.7 L280 50.7 L285 49.2 L290 48.2 L295 47.8 L300 47.8 L305 48.3 L310 49.0 L315 49.7 L320 50.4 L325 50.7 L330 50.6 L335 50.0 L340 48.8 L345 47.2 L350 45.2 L355 43.0 L360 40.7 L365 38.6 L370 36.9 L375 35.6 L380 34.8 L385 34.5 L390 34.8 L395 35.5 L400 36.4 L405 37.4 L410 38.2 L415 38.8 L420 38.9 L425 38.5 L430 37.5 L435 36.1 L440 34.3 L445 32.3 L450 30.3 L455 28.4 L460 26.9 L465 25.8 L470 25.2 L475 25.2 L480 25.7 L485 26.5 L490 27.7 L495 28.9 L500 29.9 L505 30.7 L510 31.0 L515 30.8 L520 30.1 L525 28.9 L530 27.3 L535 25.5 L540 23.7 L545 22.0 L550 20.7 L555 19.8 L560 19.4 L565 19.6 L570 20.3 L575 21.4 L580 22.8 L585 24.2 L590 25.4 L595 26.4 L600 26.9 L605 27.0 L610 26.5 L615 25.5 L620 24.1 L625 22.5 L630 20.9 L635 19.5 L640 18.3 L645 17.7 L650 17.5 L655 17.9 L660 18.8 L665 20.2 L670 21.7 L675 23.3 L680 24.8 L685 26.0 L690 26.7 L695 27.0 L700 26.7 L705 25.9 L710 24.8 L715 23.4 L720 22.0 L725 20.8 L730 19.8 L735 19.4 L740 19.4 L745 20.1 L750 21.2 L755 22.7 L760 24.5 L765 26.3 L770 28.0 L775 29.4 L780 30.3 L785 30.8 L790 30.7 L795 30.2 L800 29.2 L805 28.1 L810 26.9 L815 25.9 L820 25.2 L825 24.9 L830 25.2 L835 26.0 L840 27.4 L845 29.1 L850 31.1 L855 33.1 L860 35.0 L865 36.6 L870 37.8 L875 38.5 L880 38.6 L885 38.3 L890 37.5 L895 36.6 L900 35.6 L905 34.8 L910 34.3 L915 34.3 L920 34.8 L925 35.8 L930 37.4 L935 39.3 L940 41.5 L945 43.8 L950 45.9 L955 47.7 L960 49.1 L965 50.0 L970 50.3 L975 50.2 L980 49.7 L985 49.0 L990 48.2 L995 47.6 L1000 47.3 L1005 47.5 L1010 48.2 L1015 49.5 L1020 51.2 L1025 53.4 L1030 55.8 L1035 58.2 L1040 60.6 L1045 62.6 L1050 64.2 L1055 65.3 L1060 65.9 L1065 65.9 L1070 65.7 L1075 65.1 L1080 64.6 L1085 64.2 L1090 64.1 L1095 64.5 L1100 65.4 L1105 66.9 L1110 68.9 L1115 71.3 L1120 73.9 L1125 76.6 L1130 79.1 L1135 81.4 L1140 83.2 L1145 84.5 L1150 85.3 L1155 85.5 L1160 85.5 L1165 85.2 L1170 84.8 L1175 84.7 L1180 84.8 L1185 85.4 L1190 86.5 L1195 88.2 L1200 90.4 L1205 93.0 L1210 95.8 L1215 98.7 L1220 101.5 L1225 103.9 L1230 106.0 L1235 107.5 L1240 108.5;M0 122.0 L5 118.9 L10 116.1 L15 113.5 L20 111.5 L25 110.0 L30 109.1 L35 108.6 L40 108.5 L45 108.6 L50 108.8 L55 108.7 L60 108.3 L65 107.4 L70 106.1 L75 104.2 L80 101.8 L85 99.1 L90 96.2 L95 93.4 L100 90.7 L105 88.4 L110 86.6 L115 85.3 L120 84.6 L125 84.3 L130 84.5 L135 84.8 L140 85.1 L145 85.3 L150 85.1 L155 84.4 L160 83.3 L165 81.6 L170 79.4 L175 76.9 L180 74.3 L185 71.6 L190 69.2 L195 67.1 L200 65.5 L205 64.4 L210 63.9 L215 63.9 L220 64.2 L225 64.8 L230 65.3 L235 65.7 L240 65.7 L245 65.3 L250 64.3 L255 62.8 L260 60.9 L265 58.6 L270 56.2 L275 53.7 L280 51.5 L285 49.6 L290 48.2 L295 47.4 L300 47.1 L305 47.3 L310 47.8 L315 48.6 L320 49.3 L325 49.9 L330 50.1 L335 49.9 L340 49.2 L345 47.9 L350 46.2 L355 44.1 L360 41.9 L365 39.7 L370 37.7 L375 36.0 L380 34.8 L385 34.2 L390 34.1 L395 34.5 L400 35.3 L405 36.2 L410 37.2 L415 38.0 L420 38.4 L425 38.4 L430 37.9 L435 36.8 L440 35.3 L445 33.5 L450 31.5 L455 29.5 L460 27.7 L465 26.2 L470 25.2 L475 24.8 L480 24.9 L485 25.6 L490 26.5 L495 27.7 L500 28.9 L505 29.9 L510 30.5 L515 30.7 L520 30.4 L525 29.6 L530 28.3 L535 26.7 L540 24.9 L545 23.1 L550 21.5 L555 20.2 L560 19.5 L565 19.3 L570 19.6 L575 20.4 L580 21.6 L585 23.0 L590 24.4 L595 25.6 L600 26.5 L605 26.9 L610 26.8 L615 26.2 L620 25.1 L625 23.7 L630 22.1 L635 20.5 L640 19.1 L645 18.1 L650 17.6 L655 17.6 L660 18.1 L665 19.2 L670 20.6 L675 22.1 L680 23.8 L685 25.2 L690 26.3 L695 26.9 L700 27.0 L705 26.6 L710 25.7 L715 24.5 L720 23.2 L725 21.8 L730 20.6 L735 19.8 L740 19.5 L745 19.7 L750 20.5 L755 21.7 L760 23.3 L765 25.1 L770 26.9 L775 28.6 L780 29.9 L785 30.7 L790 31.1 L795 30.9 L800 30.2 L805 29.2 L810 28.1 L815 26.9 L820 25.9 L825 25.4 L830 25.2 L835 25.7 L840 26.6 L845 28.1 L850 29.9 L855 31.9 L860 34.0 L865 35.8 L870 37.4 L875 38.4 L880 39.0 L885 39.0 L890 38.5 L895 37.7 L900 36.8 L905 35.9 L910 35.1 L915 34.7 L920 34.8 L925 35.5 L930 36.7 L935 38.3 L940 40.4 L945 42.6 L950 44.8 L955 46.9 L960 48.6 L965 49.9 L970 50.7 L975 50.9 L980 50.7 L985 50.1 L990 49.4 L995 48.6 L1000 48.1 L1005 47.9 L1010 48.2 L1015 49.1 L1020 50.5 L1025 52.4 L1030 54.6 L1035 57.1 L1040 59.5 L1045 61.8 L1050 63.8 L1055 65.3 L1060 66.2 L1065 66.7 L1070 66.6 L1075 66.3 L1080 65.8 L1085 65.3 L1090 64.9 L1095 65.0 L1100 65.5 L1105 66.6 L1110 68.2 L1115 70.3 L1120 72.7 L1125 75.4 L1130 78.1 L1135 80.6 L1140 82.7 L1145 84.4 L1150 85.6 L1155 86.3 L1160 86.5 L1165 86.3 L1170 86.0 L1175 85.7 L1180 85.6 L1185 85.9 L1190 86.6 L1195 87.9 L1200 89.7 L1205 92.0 L1210 94.7 L1215 97.6 L1220 100.4 L1225 103.2 L1230 105.5 L1235 107.4 L1240 108.8;M0 123.2 L5 120.1 L10 117.1 L15 114.3 L20 111.9 L25 110.0 L30 108.6 L35 107.8 L40 107.5 L45 107.5 L50 107.6 L55 107.7 L60 107.6 L65 107.1 L70 106.1 L75 104.6 L80 102.6 L85 100.1 L90 97.4 L95 94.5 L100 91.7 L105 89.1 L110 86.9 L115 85.3 L120 84.1 L125 83.6 L130 83.4 L135 83.6 L140 84.0 L145 84.3 L150 84.4 L155 84.1 L160 83.3 L165 82.0 L170 80.2 L175 78.0 L180 75.5 L185 72.8 L190 70.2 L195 67.8 L200 65.9 L205 64.4 L210 63.5 L215 63.1 L220 63.2 L225 63.6 L230 64.1 L235 64.7 L240 65.0 L245 64.9 L250 64.4 L255 63.3 L260 61.7 L265 59.7 L270 57.3 L275 54.9 L280 52.5 L285 50.4 L290 48.6 L295 47.3 L300 46.6 L305 46.5 L310 46.8 L315 47.4 L320 48.2 L325 48.9 L330 49.4 L335 49.6 L340 49.2 L345 48.4 L350 47.0 L355 45.2 L360 43.1 L365 40.8 L370 38.7 L375 36.7 L380 35.2 L385 34.1 L390 33.7 L395 33.7 L400 34.2 L405 35.0 L410 36.0 L415 37.0 L420 37.7 L425 38.1 L430 37.9 L435 37.3 L440 36.1 L445 34.5 L450 32.6 L455 30.6 L460 28.6 L465 26.9 L470 25.6 L475 24.8 L480 24.5 L485 24.8 L490 25.5 L495 26.5 L500 27.7 L505 28.9 L510 29.8 L515 30.4 L520 30.5 L525 30.0 L530 29.1 L535 27.7 L540 26.0 L545 24.2 L550 22.5 L555 21.0 L560 19.8 L565 19.2 L570 19.2 L575 19.6 L580 20.6 L585 21.8 L590 23.2 L595 24.6 L600 25.8 L605 26.6 L610 26.9 L615 26.6 L620 25.9 L625 24.7 L630 23.3 L635 21.7 L640 20.1 L645 18.8 L650 17.9 L655 17.5 L660 17.7 L665 18.4 L670 19.5 L675 21.0 L680 22.6 L685 24.2 L690 25.6 L695 26.6 L700 27.1 L705 27.1 L710 26.5 L715 25.6 L720 24.3 L725 22.9 L730 21.6 L735 20.5 L740 19.8 L745 19.7 L750 20.0 L755 20.9 L760 22.3 L765 24.0 L770 25.8 L775 27.6 L780 29.2 L785 30.4 L790 31.1 L795 31.3 L800 31.0 L805 30.3 L810 29.2 L815 28.1 L820 26.9 L825 26.1 L830 25.6 L835 25.6 L840 26.2 L845 27.3 L850 28.9 L855 30.8 L860 32.8 L865 34.8 L870 36.6 L875 38.1 L880 39.0 L885 39.4 L890 39.3 L895 38.8 L900 38.0 L905 37.0 L910 36.1 L915 35.4 L920 35.2 L925 35.4 L930 36.2 L935 37.5 L940 39.3 L945 41.4 L950 43.7 L955 45.9 L960 47.9 L965 49.6 L970 50.7 L975 51.3 L980 51.5 L985 51.1 L990 50.5 L995 49.8 L1000 49.1 L1005 48.6 L1010 48.6 L1015 49.1 L1020 50.1 L1025 51.6 L1030 53.6 L1035 55.9 L1040 58.4 L1045 60.8 L1050 63.1 L1055 64.9 L1060 66.3 L1065 67.1 L1070 67.4 L1075 67.3 L1080 66.9 L1085 66.4 L1090 65.9 L1095 65.7 L1100 65.9 L1105 66.5 L1110 67.7 L1115 69.5 L1120 71.7 L1125 74.2 L1130 76.9 L1135 79.6 L1140 82.0 L1145 84.1 L1150 85.7 L1155 86.7 L1160 87.3 L1165 87.4 L1170 87.2 L1175 86.8 L1180 86.6 L1185 86.6 L1190 86.9 L1195 87.8 L1200 89.3 L1205 91.2 L1210 93.6 L1215 96.4 L1220 99.3 L1225 102.2 L1230 104.8 L1235 107.1 L1240 108.9;M0 124.3 L5 121.3 L10 118.2 L15 115.2 L20 112.5 L25 110.2 L30 108.5 L35 107.3 L40 106.6 L45 106.4 L50 106.4 L55 106.6 L60 106.6 L65 106.5 L70 105.9 L75 104.8 L80 103.1 L85 101.0 L90 98.5 L95 95.7 L100 92.8 L105 90.1 L110 87.6 L115 85.5 L120 84.0 L125 83.0 L130 82.6 L135 82.5 L140 82.8 L145 83.1 L150 83.4 L155 83.4 L160 83.1 L165 82.2 L170 80.8 L175 78.9 L180 76.5 L185 74.0 L190 71.3 L195 68.8 L200 66.5 L205 64.6 L210 63.3 L215 62.6 L220 62.3 L225 62.5 L230 63.0 L235 63.5 L240 64.0 L245 64.3 L250 64.1 L255 63.4 L260 62.2 L265 60.5 L270 58.4 L275 56.1 L280 53.6 L285 51.3 L290 49.2 L295 47.6 L300 46.5 L305 45.9 L310 45.9 L315 46.3 L320 47.0 L325 47.8 L330 48.5 L335 48.9 L340 49.0 L345 48.5 L350 47.5 L355 46.0 L360 44.2 L365 42.0 L370 39.8 L375 37.7 L380 35.8 L385 34.4 L390 33.5 L395 33.2 L400 33.3 L405 34.0 L410 34.9 L415 35.9 L420 36.8 L425 37.4 L430 37.7 L435 37.4 L440 36.7 L445 35.4 L450 33.7 L455 31.8 L460 29.8 L465 27.9 L470 26.2 L475 25.0 L480 24.3 L485 24.2 L490 24.6 L495 25.4 L500 26.5 L505 27.8 L510 28.9 L515 29.8 L520 30.2 L525 30.2 L530 29.6 L535 28.6 L540 27.1 L545 25.4 L550 23.6 L555 21.9 L560 20.5 L565 19.5 L570 19.0 L575 19.1 L580 19.7 L585 20.8 L590 22.1 L595 23.5 L600 24.8 L605 25.9 L610 26.6 L615 26.8 L620 26.4 L625 25.6 L630 24.3 L635 22.8 L640 21.2 L645 19.8 L650 18.6 L655 17.8 L660 17.5 L665 17.8 L670 18.6 L675 19.9 L680 21.4 L685 23.1 L690 24.6 L695 25.9 L700 26.8 L705 27.2 L710 27.1 L715 26.4 L720 25.4 L725 24.1 L730 22.7 L735 21.5 L740 20.5 L745 19.9 L750 19.9 L755 20.4 L760 21.4 L765 22.9 L770 24.6 L775 26.5 L780 28.3 L785 29.8 L790 30.9 L795 31.5 L800 31.6 L805 31.1 L810 30.3 L815 29.2 L820 28.1 L825 27.0 L830 26.2 L835 25.9 L840 26.0 L845 26.8 L850 28.0 L855 29.7 L860 31.7 L865 33.7 L870 35.7 L875 37.4 L880 38.8 L885 39.6 L890 39.9 L895 39.7 L900 39.0 L905 38.2 L910 37.2 L915 36.4 L920 35.8 L925 35.7 L930 36.1 L935 37.0 L940 38.5 L945 40.3 L950 42.5 L955 44.8 L960 47.0 L965 48.9 L970 50.5 L975 51.5 L980 52.0 L985 52.0 L990 51.6 L995 51.0 L1000 50.2 L1005 49.6 L1010 49.2 L1015 49.3 L1020 49.9 L1025 51.1 L1030 52.7 L1035 54.8 L1040 57.2 L1045 59.7 L1050 62.1 L1055 64.3 L1060 66.0 L1065 67.3 L1070 68.0 L1075 68.2 L1080 68.0 L1085 67.6 L1090 67.0 L1095 66.6 L1100 66.5 L1105 66.8 L1110 67.6 L1115 69.0 L1120 70.8 L1125 73.2 L1130 75.8 L1135 78.5 L1140 81.1 L1145 83.4 L1150 85.4 L1155 86.9 L1160 87.8 L1165 88.2 L1170 88.3 L1175 88.0 L1180 87.7 L1185 87.5 L1190 87.6 L1195 88.1 L1200 89.1 L1205 90.7 L1210 92.8 L1215 95.3 L1220 98.1 L1225 101.0 L1230 103.9 L1235 106.5 L1240 108.6;M0 125.2 L5 122.4 L10 119.3 L15 116.3 L20 113.4 L25 110.8 L30 108.6 L35 107.0 L40 106.0 L45 105.5 L50 105.3 L55 105.4 L60 105.6 L65 105.6 L70 105.3 L75 104.6 L80 103.4 L85 101.6 L90 99.4 L95 96.8 L100 94.0 L105 91.1 L110 88.4 L115 86.1 L120 84.1 L125 82.8 L130 81.9 L135 81.6 L140 81.7 L145 82.0 L150 82.3 L155 82.6 L160 82.5 L165 82.0 L170 81.0 L175 79.5 L180 77.5 L185 75.1 L190 72.5 L195 69.8 L200 67.4 L205 65.2 L210 63.5 L215 62.3 L220 61.7 L225 61.6 L230 61.9 L235 62.4 L240 63.0 L245 63.4 L250 63.6 L255 63.3 L260 62.5 L265 61.2 L270 59.4 L275 57.2 L280 54.8 L285 52.4 L290 50.1 L295 48.1 L300 46.6 L305 45.7 L310 45.3 L315 45.4 L320 45.9 L325 46.6 L330 47.4 L335 48.1 L340 48.4 L345 48.4 L350 47.8 L355 46.7 L360 45.1 L365 43.1 L370 40.9 L375 38.7 L380 36.7 L385 34.9 L390 33.7 L395 32.9 L400 32.7 L405 33.0 L410 33.7 L415 34.7 L420 35.7 L425 36.6 L430 37.1 L435 37.3 L440 36.9 L445 36.0 L450 34.6 L455 32.9 L460 30.9 L465 28.9 L470 27.1 L475 25.6 L480 24.5 L485 24.0 L490 24.0 L495 24.5 L500 25.4 L505 26.6 L510 27.8 L515 28.9 L520 29.7 L525 30.0 L530 29.9 L535 29.2 L540 28.0 L545 26.5 L550 24.8 L555 23.0 L560 21.3 L565 20.0 L570 19.2 L575 18.8 L580 19.1 L585 19.8 L590 21.0 L595 22.3 L600 23.8 L605 25.1 L610 26.1 L615 26.6 L620 26.7 L625 26.2 L630 25.3 L635 24.0 L640 22.4 L645 20.8 L650 19.4 L655 18.3 L660 17.7 L665 17.6 L670 18.0 L675 19.0 L680 20.3 L685 21.9 L690 23.5 L695 25.1 L700 26.3 L705 27.1 L710 27.3 L715 27.1 L720 26.3 L725 25.2 L730 23.9 L735 22.5 L740 21.3 L745 20.5 L750 20.0 L755 20.1 L760 20.8 L765 21.9 L770 23.5 L775 25.3 L780 27.2 L785 28.9 L790 30.3 L795 31.3 L800 31.8 L805 31.8 L810 31.2 L815 30.3 L820 29.2 L825 28.1 L830 27.1 L835 26.4 L840 26.2 L845 26.5 L850 27.4 L855 28.8 L860 30.5 L865 32.5 L870 34.6 L875 36.6 L880 38.2 L885 39.4 L890 40.1 L895 40.3 L900 40.0 L905 39.3 L910 38.4 L915 37.5 L920 36.7 L925 36.2 L930 36.2 L935 36.7 L940 37.8 L945 39.4 L950 41.4 L955 43.6 L960 45.9 L965 48.1 L970 49.9 L975 51.3 L980 52.3 L985 52.6 L990 52.5 L995 52.1 L1000 51.4 L1005 50.7 L1010 50.1 L1015 49.8 L1020 50.1 L1025 50.8 L1030 52.1 L1035 53.9 L1040 56.1 L1045 58.5 L1050 61.0 L1055 63.4 L1060 65.5 L1065 67.1 L1070 68.2 L1075 68.8 L1080 68.9 L1085 68.7 L1090 68.2 L1095 67.7 L1100 67.4 L1105 67.3 L1110 67.7 L1115 68.7 L1120 70.2 L1125 72.2 L1130 74.6 L1135 77.3 L1140 80.0 L1145 82.6 L1150 84.9 L1155 86.7 L1160 88.0 L1165 88.9 L1170 89.2 L1175 89.1 L1180 88.9 L1185 88.6 L1190 88.4 L1195 88.6 L1200 89.3 L1205 90.4 L1210 92.2 L1215 94.4 L1220 97.0 L1225 99.9 L1230 102.8 L1235 105.6 L1240 108.1;M0 125.9 L5 123.4 L10 120.5 L15 117.4 L20 114.4 L25 111.6 L30 109.1 L35 107.1 L40 105.6 L45 104.7 L50 104.3 L55 104.3 L60 104.4 L65 104.5 L70 104.5 L75 104.2 L80 103.3 L85 102.0 L90 100.1 L95 97.8 L100 95.1 L105 92.3 L110 89.5 L115 86.9 L120 84.6 L125 82.8 L130 81.6 L135 80.9 L140 80.7 L145 80.8 L150 81.2 L155 81.5 L160 81.7 L165 81.6 L170 81.0 L175 79.8 L180 78.2 L185 76.1 L190 73.6 L195 71.0 L200 68.4 L205 66.0 L210 63.9 L215 62.4 L220 61.3 L225 60.9 L230 60.9 L235 61.2 L240 61.8 L245 62.4 L250 62.8 L255 62.8 L260 62.4 L265 61.5 L270 60.1 L275 58.2 L280 55.9 L285 53.5 L290 51.1 L295 48.9 L300 47.1 L305 45.7 L310 44.9 L315 44.7 L320 44.9 L325 45.5 L330 46.2 L335 47.0 L340 47.6 L345 47.9 L350 47.7 L355 47.0 L360 45.8 L365 44.1 L370 42.1 L375 39.9 L380 37.7 L385 35.7 L390 34.1 L395 33.0 L400 32.4 L405 32.3 L410 32.7 L415 33.5 L420 34.5 L425 35.5 L430 36.3 L435 36.8 L440 36.9 L445 36.4 L450 35.4 L455 33.9 L460 32.1 L465 30.1 L470 28.1 L475 26.4 L480 24.9 L485 24.0 L490 23.6 L495 23.8 L500 24.4 L505 25.4 L510 26.6 L515 27.9 L520 28.9 L525 29.6 L530 29.8 L535 29.6 L540 28.8 L545 27.5 L550 25.9 L555 24.1 L560 22.4 L565 20.8 L570 19.6 L575 18.9 L580 18.7 L585 19.1 L590 20.0 L595 21.2 L600 22.6 L605 24.0 L610 25.3 L615 26.2 L620 26.6 L625 26.6 L630 26.0 L635 24.9 L640 23.6 L645 22.0 L650 20.5 L655 19.1 L660 18.1 L665 17.6 L670 17.7 L675 18.3 L680 19.3 L685 20.8 L690 22.4 L695 24.0 L700 25.5 L705 26.6 L710 27.3 L715 27.4 L720 27.1 L725 26.2 L730 25.1 L735 23.7 L740 22.4 L745 21.2 L750 20.5 L755 20.2 L760 20.4 L765 21.2 L770 22.5 L775 24.2 L780 26.0 L785 27.9 L790 29.5 L795 30.9 L800 31.8 L805 32.1 L810 32.0 L815 31.3 L820 30.4 L825 29.2 L830 28.1 L835 27.2 L840 26.6 L845 26.6 L850 27.0 L855 28.1 L860 29.5 L865 31.4 L870 33.5 L875 35.5 L880 37.4 L885 39.0 L890 40.1 L895 40.6 L900 40.7 L905 40.3 L910 39.5 L915 38.6 L920 37.7 L925 37.0 L930 36.7 L935 36.8 L940 37.5 L945 38.7 L950 40.4 L955 42.5 L960 44.7 L965 47.0 L970 49.1 L975 50.9 L980 52.2 L985 53.0 L990 53.3 L995 53.1 L1000 52.5 L1005 51.8 L1010 51.1 L1015 50.6 L1020 50.5 L1025 50.9 L1030 51.7 L1035 53.2 L1040 55.1 L1045 57.4 L1050 59.9 L1055 62.4 L1060 64.7 L1065 66.7 L1070 68.2 L1075 69.2 L1080 69.7 L1085 69.7 L1090 69.4 L1095 68.9 L1100 68.4 L1105 68.1 L1110 68.2 L1115 68.7 L1120 69.9 L1125 71.5 L1130 73.6 L1135 76.1 L1140 78.8 L1145 81.5 L1150 84.1 L1155 86.3 L1160 88.0 L1165 89.2 L1170 89.9 L1175 90.1 L1180 90.0 L1185 89.7 L1190 89.5 L1195 89.4 L1200 89.7 L1205 90.5 L1210 91.8 L1215 93.7 L1220 96.0 L1225 98.7 L1230 101.6 L1235 104.5 L1240 107.3;M0 126.4 L5 124.2 L10 121.5 L15 118.6 L20 115.6 L25 112.6 L30 109.8 L35 107.4 L40 105.6 L45 104.3 L50 103.5 L55 103.2 L60 103.2 L65 103.4 L70 103.5 L75 103.4 L80 103.0 L85 102.0 L90 100.6 L95 98.6 L100 96.2 L105 93.5 L110 90.6 L115 87.8 L120 85.3 L125 83.2 L130 81.5 L135 80.4 L140 79.9 L145 79.8 L150 80.0 L155 80.4 L160 80.7 L165 80.9 L170 80.6 L175 79.9 L180 78.6 L185 76.9 L190 74.7 L195 72.2 L200 69.5 L205 67.0 L210 64.6 L215 62.7 L220 61.3 L225 60.4 L230 60.1 L235 60.2 L240 60.6 L245 61.2 L250 61.8 L255 62.1 L260 62.1 L265 61.6 L270 60.5 L275 59.0 L280 57.0 L285 54.7 L290 52.3 L295 49.9 L300 47.8 L305 46.1 L310 44.9 L315 44.2 L320 44.1 L325 44.4 L330 45.1 L335 45.9 L340 46.6 L345 47.2 L350 47.4 L355 47.1 L360 46.3 L365 44.9 L370 43.1 L375 41.1 L380 38.9 L385 36.7 L390 34.8 L395 33.3 L400 32.3 L405 31.9 L410 31.9 L415 32.5 L420 33.4 L425 34.4 L430 35.4 L435 36.1 L440 36.5 L445 36.4 L450 35.8 L455 34.7 L460 33.1 L465 31.3 L470 29.3 L475 27.3 L480 25.7 L485 24.4 L490 23.6 L495 23.3 L500 23.6 L505 24.4 L510 25.5 L515 26.7 L520 27.9 L525 28.9 L530 29.5 L535 29.6 L540 29.2 L545 28.3 L550 26.9 L555 25.3 L560 23.5 L565 21.8 L570 20.3 L575 19.3 L580 18.7 L585 18.7 L590 19.2 L595 20.1 L600 21.4 L605 22.9 L610 24.3 L615 25.5 L620 26.3 L625 26.6 L630 26.4 L635 25.7 L640 24.6 L645 23.2 L650 21.6 L655 20.1 L660 18.8 L665 18.0 L670 17.6 L675 17.8 L680 18.5 L685 19.7 L690 21.2 L695 22.9 L700 24.5 L705 25.9 L710 26.9 L715 27.5 L720 27.5 L725 27.0 L730 26.1 L735 24.9 L740 23.5 L745 22.2 L750 21.2 L755 20.5 L760 20.4 L765 20.8 L770 21.7 L775 23.1 L780 24.8 L785 26.7 L790 28.5 L795 30.2 L800 31.4 L805 32.2 L810 32.4 L815 32.1 L820 31.4 L825 30.4 L830 29.3 L835 28.2 L840 27.4 L845 26.9 L850 27.0 L855 27.6 L860 28.8 L865 30.4 L870 32.3 L875 34.4 L880 36.4 L885 38.3 L890 39.7 L895 40.7 L900 41.1 L905 41.1 L910 40.6 L915 39.8 L920 38.9 L925 38.0 L930 37.4 L935 37.1 L940 37.4 L945 38.3 L950 39.6 L955 41.4 L960 43.6 L965 45.9 L970 48.1 L975 50.2 L980 51.9 L985 53.0 L990 53.7 L995 53.9 L1000 53.6 L1005 53.0 L1010 52.3 L1015 51.6 L1020 51.2 L1025 51.2 L1030 51.7 L1035 52.7 L1040 54.3 L1045 56.4 L1050 58.7 L1055 61.2 L1060 63.7 L1065 65.9 L1070 67.8 L1075 69.2 L1080 70.1 L1085 70.5 L1090 70.4 L1095 70.0 L1100 69.5 L1105 69.1 L1110 68.9 L1115 69.1 L1120 69.8 L1125 71.1 L1130 72.8 L1135 75.1 L1140 77.7 L1145 80.4 L1150 83.1 L1155 85.5 L1160 87.6 L1165 89.3 L1170 90.4 L1175 90.9 L1180 91.1 L1185 90.9 L1190 90.6 L1195 90.4 L1200 90.4 L1205 90.8 L1210 91.7 L1215 93.2 L1220 95.2 L1225 97.7 L1230 100.5 L1235 103.4 L1240 106.3;M0 126.5 L5 124.7 L10 122.4 L15 119.7 L20 116.7 L25 113.7 L30 110.7 L35 108.1 L40 105.8 L45 104.1 L50 103.0 L55 102.4 L60 102.1 L65 102.2 L70 102.4 L75 102.5 L80 102.4 L85 101.8 L90 100.7 L95 99.1 L100 97.0 L105 94.6 L110 91.8 L115 89.0 L120 86.2 L125 83.8 L130 81.8 L135 80.3 L140 79.3 L145 78.9 L150 78.9 L155 79.2 L160 79.6 L165 79.9 L170 80.0 L175 79.6 L180 78.8 L185 77.4 L190 75.5 L195 73.3 L200 70.7 L205 68.1 L210 65.6 L215 63.3 L220 61.5 L225 60.3 L230 59.5 L235 59.3 L240 59.5 L245 60.0 L250 60.7 L255 61.2 L260 61.4 L265 61.3 L270 60.7 L275 59.5 L280 57.9 L285 55.8 L290 53.5 L295 51.0 L300 48.7 L305 46.7 L310 45.1 L315 44.1 L320 43.5 L325 43.6 L330 44.0 L335 44.7 L340 45.5 L345 46.3 L350 46.8 L355 46.8 L360 46.4 L365 45.5 L370 44.0 L375 42.2 L380 40.0 L385 37.8 L390 35.8 L395 33.9 L400 32.6 L405 31.7 L410 31.4 L415 31.6 L420 32.3 L425 33.2 L430 34.2 L435 35.2 L440 35.9 L445 36.2 L450 36.0 L455 35.2 L460 34.0 L465 32.4 L470 30.5 L475 28.5 L480 26.6 L485 25.0 L490 23.8 L495 23.2 L500 23.1 L505 23.5 L510 24.4 L515 25.5 L520 26.8 L525 27.9 L530 28.9 L535 29.4 L540 29.4 L545 28.8 L550 27.8 L555 26.4 L560 24.7 L565 22.9 L570 21.3 L575 19.9 L580 18.9 L585 18.5 L590 18.6 L595 19.3 L600 20.3 L605 21.7 L610 23.2 L615 24.5 L620 25.7 L625 26.4 L630 26.6 L635 26.3 L640 25.5 L645 24.3 L650 22.8 L655 21.2 L660 19.8 L665 18.6 L670 17.9 L675 17.6 L680 18.0 L685 18.8 L690 20.1 L695 21.7 L700 23.4 L705 25.0 L710 26.3 L715 27.2 L720 27.7 L725 27.6 L730 27.0 L735 26.0 L740 24.7 L745 23.4 L750 22.1 L755 21.2 L760 20.6 L765 20.6 L770 21.2 L775 22.3 L780 23.8 L785 25.5 L790 27.4 L795 29.2 L800 30.8 L805 31.9 L810 32.6 L815 32.7 L820 32.3 L825 31.5 L830 30.5 L835 29.3 L840 28.3 L845 27.6 L850 27.2 L855 27.4 L860 28.2 L865 29.5 L870 31.2 L875 33.2 L880 35.3 L885 37.3 L890 39.1 L895 40.4 L900 41.3 L905 41.6 L910 41.4 L915 40.9 L920 40.0 L925 39.1 L930 38.3 L935 37.8 L940 37.7 L945 38.1 L950 39.1 L955 40.6 L960 42.5 L965 44.7 L970 47.0 L975 49.3 L980 51.2 L985 52.8 L990 53.9 L995 54.4 L1000 54.4 L1005 54.1 L1010 53.5 L1015 52.8 L1020 52.2 L1025 51.8 L1030 52.0 L1035 52.6 L1040 53.8 L1045 55.5 L1050 57.6 L1055 60.0 L1060 62.6 L1065 65.0 L1070 67.2 L1075 69.0 L1080 70.3 L1085 71.0 L1090 71.3 L1095 71.1 L1100 70.7 L1105 70.2 L1110 69.8 L1115 69.7 L1120 70.1 L1125 70.9 L1130 72.3 L1135 74.2 L1140 76.6 L1145 79.2 L1150 82.0 L1155 84.6 L1160 87.0 L1165 89.0 L1170 90.5 L1175 91.5 L1180 91.9 L1185 92.0 L1190 91.8 L1195 91.5 L1200 91.4 L1205 91.5 L1210 92.0 L1215 93.1 L1220 94.7 L1225 96.8 L1230 99.4 L1235 102.2 L1240 105.2;M0 126.4 L5 125.0 L10 123.0 L15 120.6 L20 117.8 L25 114.9 L30 111.8 L35 108.9 L40 106.4 L45 104.3 L50 102.7 L55 101.7 L60 101.2 L65 101.1 L70 101.2 L75 101.4 L80 101.5 L85 101.2 L90 100.6 L95 99.4 L100 97.7 L105 95.5 L110 92.9 L115 90.1 L120 87.3 L125 84.7 L130 82.3 L135 80.4 L140 79.1 L145 78.3 L150 78.0 L155 78.1 L160 78.4 L165 78.8 L170 79.1 L175 79.1 L180 78.6 L185 77.7 L190 76.2 L195 74.2 L200 71.8 L205 69.3 L210 66.7 L215 64.2 L220 62.1 L225 60.4 L230 59.3 L235 58.7 L240 58.6 L245 58.9 L250 59.5 L255 60.1 L260 60.6 L265 60.8 L270 60.5 L275 59.8 L280 58.5 L285 56.7 L290 54.6 L295 52.2 L300 49.8 L305 47.6 L310 45.7 L315 44.2 L320 43.3 L325 42.9 L330 43.1 L335 43.6 L340 44.4 L345 45.2 L350 45.9 L355 46.3 L360 46.3 L365 45.7 L370 44.6 L375 43.1 L380 41.2 L385 39.0 L390 36.8 L395 34.8 L400 33.1 L405 31.9 L410 31.2 L415 31.0 L420 31.3 L425 32.1 L430 33.1 L435 34.1 L440 35.0 L445 35.6 L450 35.8 L455 35.5 L460 34.6 L465 33.3 L470 31.6 L475 29.6 L480 27.7 L485 25.9 L490 24.4 L495 23.3 L500 22.8 L505 22.9 L510 23.5 L515 24.4 L520 25.6 L525 26.9 L530 28.0 L535 28.8 L540 29.2 L545 29.1 L550 28.4 L555 27.3 L560 25.8 L565 24.1 L570 22.4 L575 20.8 L580 19.5 L585 18.7 L590 18.4 L595 18.6 L600 19.4 L605 20.6 L610 22.0 L615 23.5 L620 24.8 L625 25.8 L630 26.4 L635 26.5 L640 26.1 L645 25.2 L650 23.9 L655 22.4 L660 20.9 L665 19.5 L670 18.4 L675 17.8 L680 17.7 L685 18.2 L690 19.2 L695 20.6 L700 22.2 L705 23.9 L710 25.4 L715 26.7 L720 27.5 L725 27.8 L730 27.6 L735 26.9 L740 25.8 L745 24.5 L750 23.2 L755 22.0 L760 21.2 L765 20.8 L770 20.9 L775 21.6 L780 22.8 L785 24.4 L790 26.2 L795 28.1 L800 29.9 L805 31.4 L810 32.4 L815 32.9 L820 32.9 L825 32.4 L830 31.6 L835 30.5 L840 29.4 L845 28.4 L850 27.8 L855 27.6 L860 28.0 L865 28.9 L870 30.3 L875 32.1 L880 34.1 L885 36.2 L890 38.2 L895 39.9 L900 41.1 L905 41.9 L910 42.1 L915 41.8 L920 41.2 L925 40.3 L930 39.4 L935 38.6 L940 38.2 L945 38.3 L950 38.8 L955 39.9 L960 41.6 L965 43.6 L970 45.8 L975 48.2 L980 50.4 L985 52.2 L990 53.7 L995 54.7 L1000 55.1 L1005 55.0 L1010 54.6 L1015 53.9 L1020 53.2 L1025 52.7 L1030 52.5 L1035 52.7 L1040 53.5 L1045 54.9 L1050 56.7 L1055 58.9 L1060 61.4 L1065 63.9 L1070 66.3 L1075 68.4 L1080 70.1 L1085 71.3 L1090 71.9 L1095 72.1 L1100 71.8 L1105 71.4 L1110 70.9 L1115 70.6 L1120 70.6 L1125 71.1 L1130 72.1 L1135 73.6 L1140 75.6 L1145 78.1 L1150 80.8 L1155 83.5 L1160 86.1 L1165 88.5 L1170 90.4 L1175 91.7 L1180 92.6 L1185 92.9 L1190 92.9 L1195 92.7 L1200 92.4 L1205 92.3 L1210 92.5 L1215 93.2 L1220 94.4 L1225 96.2 L1230 98.4 L1235 101.1 L1240 104.0;M0 125.9 L5 124.9 L10 123.4 L15 121.3 L20 118.8 L25 116.0 L30 113.0 L35 110.0 L40 107.2 L45 104.7 L50 102.8 L55 101.4 L60 100.5 L65 100.1 L70 100.1 L75 100.3 L80 100.4 L85 100.5 L90 100.1 L95 99.3 L100 98.0 L105 96.2 L110 93.9 L115 91.3 L120 88.5 L125 85.7 L130 83.1 L135 80.9 L140 79.1 L145 77.9 L150 77.3 L155 77.1 L160 77.3 L165 77.7 L170 78.1 L175 78.3 L180 78.2 L185 77.6 L190 76.5 L195 74.9 L200 72.8 L205 70.4 L210 67.8 L215 65.3 L220 62.9 L225 60.9 L230 59.3 L235 58.3 L240 57.9 L245 57.9 L250 58.3 L255 58.9 L260 59.5 L265 60.0 L270 60.1 L275 59.7 L280 58.8 L285 57.4 L290 55.6 L295 53.4 L300 51.0 L305 48.6 L310 46.5 L315 44.7 L320 43.3 L325 42.6 L330 42.3 L335 42.6 L340 43.2 L345 44.0 L350 44.8 L355 45.5 L360 45.8 L365 45.7 L370 45.0 L375 43.8 L380 42.1 L385 40.2 L390 38.0 L395 35.9 L400 33.9 L405 32.3 L410 31.2 L415 30.6 L420 30.6 L425 31.1 L430 31.9 L435 32.9 L440 34.0 L445 34.8 L450 35.4 L455 35.4 L460 35.0 L465 34.0 L470 32.6 L475 30.8 L480 28.8 L485 26.9 L490 25.2 L495 23.8 L500 22.9 L505 22.5 L510 22.7 L515 23.4 L520 24.5 L525 25.7 L530 26.9 L535 28.0 L540 28.8 L545 29.0 L550 28.8 L555 28.0 L560 26.8 L565 25.2 L570 23.5 L575 21.8 L580 20.3 L585 19.1 L590 18.4 L595 18.3 L600 18.7 L605 19.6 L610 20.8 L615 22.3 L620 23.8 L625 25.0 L630 26.0 L635 26.5 L640 26.5 L645 25.9 L650 24.9 L655 23.5 L660 22.0 L665 20.5 L670 19.2 L675 18.3 L680 17.8 L685 17.9 L690 18.5 L695 19.6 L700 21.1 L705 22.7 L710 24.4 L715 25.9 L720 27.1 L725 27.8 L730 27.9 L735 27.6 L740 26.8 L745 25.7 L750 24.4 L755 23.1 L760 22.0 L765 21.2 L770 21.0 L775 21.3 L780 22.1 L785 23.4 L790 25.1 L795 27.0 L800 28.9 L805 30.6 L810 32.0 L815 32.9 L820 33.3 L825 33.1 L830 32.6 L835 31.6 L840 30.5 L845 29.5 L850 28.6 L855 28.1 L860 28.0 L865 28.5 L870 29.6 L875 31.1 L880 33.0 L885 35.1 L890 37.2 L895 39.1 L900 40.7 L905 41.8 L910 42.4 L915 42.5 L920 42.1 L925 41.4 L930 40.6 L935 39.7 L940 39.0 L945 38.7 L950 38.9 L955 39.6 L960 40.8 L965 42.6 L970 44.7 L975 47.0 L980 49.3 L985 51.5 L990 53.3 L995 54.6 L1000 55.4 L1005 55.7 L1010 55.6 L1015 55.1 L1020 54.4 L1025 53.7 L1030 53.3 L1035 53.2 L1040 53.6 L1045 54.5 L1050 56.0 L1055 57.9 L1060 60.3 L1065 62.8 L1070 65.3 L1075 67.6 L1080 69.7 L1085 71.2 L1090 72.3 L1095 72.8 L1100 72.8 L1105 72.5 L1110 72.1 L1115 71.6 L1120 71.4 L1125 71.5 L1130 72.1 L1135 73.2 L1140 74.9 L1145 77.1 L1150 79.6 L1155 82.4 L1160 85.1 L1165 87.7 L1170 89.9 L1175 91.7 L1180 92.9 L1185 93.6 L1190 93.9 L1195 93.8 L1200 93.6 L1205 93.4 L1210 93.3 L1215 93.7 L1220 94.5 L1225 95.8 L1230 97.7 L1235 100.1 L1240 102.9;M0 125.2 L5 124.6 L10 123.4 L15 121.8 L20 119.6 L25 117.0 L30 114.2 L35 111.1 L40 108.2 L45 105.5 L50 103.1 L55 101.3 L60 100.0 L65 99.3 L70 99.0 L75 99.1 L80 99.3 L85 99.5 L90 99.4 L95 99.0 L100 98.1 L105 96.7 L110 94.7 L115 92.3 L120 89.7 L125 86.8 L130 84.1 L135 81.6 L140 79.5 L145 77.9 L150 76.8 L155 76.3 L160 76.3 L165 76.5 L170 76.9 L175 77.3 L180 77.5 L185 77.3 L190 76.6 L195 75.3 L200 73.6 L205 71.5 L210 69.0 L215 66.4 L220 63.9 L225 61.6 L230 59.7 L235 58.3 L240 57.4 L245 57.1 L250 57.3 L255 57.8 L260 58.4 L265 59.0 L270 59.4 L275 59.4 L280 58.9 L285 57.9 L290 56.4 L295 54.4 L300 52.2 L305 49.8 L310 47.5 L315 45.4 L320 43.7 L325 42.5 L330 41.9 L335 41.8 L340 42.2 L345 42.9 L350 43.7 L355 44.5 L360 45.1 L365 45.3 L370 45.0 L375 44.2 L380 42.9 L385 41.2 L390 39.2 L395 37.0 L400 34.9 L405 33.0 L410 31.6 L415 30.6 L420 30.2 L425 30.3 L430 30.9 L435 31.8 L440 32.8 L445 33.8 L450 34.6 L455 35.1 L460 35.0 L465 34.4 L470 33.4 L475 31.8 L480 30.0 L485 28.1 L490 26.2 L495 24.5 L500 23.2 L505 22.5 L510 22.3 L515 22.6 L520 23.4 L525 24.5 L530 25.8 L535 27.0 L540 28.0 L545 28.7 L550 28.8 L555 28.5 L560 27.6 L565 26.3 L570 24.7 L575 22.9 L580 21.3 L585 19.8 L590 18.8 L595 18.2 L600 18.2 L605 18.8 L610 19.8 L615 21.1 L620 22.6 L625 24.0 L630 25.3 L635 26.1 L640 26.5 L645 26.4 L650 25.7 L655 24.6 L660 23.2 L665 21.7 L670 20.2 L675 19.0 L680 18.1 L685 17.8 L690 18.0 L695 18.8 L700 20.0 L705 21.6 L710 23.2 L715 24.9 L720 26.3 L725 27.4 L730 28.0 L735 28.1 L740 27.6 L745 26.7 L750 25.5 L755 24.2 L760 23.0 L765 21.9 L770 21.3 L775 21.2 L780 21.7 L785 22.6 L790 24.1 L795 25.8 L800 27.7 L805 29.6 L810 31.2 L815 32.5 L820 33.3 L825 33.6 L830 33.4 L835 32.7 L840 31.7 L845 30.6 L850 29.6 L855 28.8 L860 28.4 L865 28.5 L870 29.1 L875 30.3 L880 31.9 L885 33.9 L890 36.0 L895 38.1 L900 40.0 L905 41.5 L910 42.5 L915 43.0 L920 42.9 L925 42.5 L930 41.7 L935 40.8 L940 40.0 L945 39.4 L950 39.2 L955 39.5 L960 40.4 L965 41.8 L970 43.7 L975 45.8 L980 48.2 L985 50.5 L990 52.5 L995 54.3 L1000 55.5 L1005 56.2 L1010 56.4 L1015 56.1 L1020 55.6 L1025 54.9 L1030 54.3 L1035 53.9 L1040 53.9 L1045 54.4 L1050 55.5 L1055 57.1 L1060 59.2 L1065 61.6 L1070 64.1 L1075 66.7 L1080 68.9 L1085 70.9 L1090 72.3 L1095 73.2 L1100 73.6 L1105 73.6 L1110 73.3 L1115 72.8 L1120 72.4 L1125 72.2 L1130 72.5 L1135 73.2 L1140 74.5 L1145 76.3 L1150 78.6 L1155 81.2 L1160 84.0 L1165 86.7 L1170 89.2 L1175 91.3 L1180 93.0 L1185 94.1 L1190 94.7 L1195 94.9 L1200 94.8 L1205 94.5 L1210 94.3 L1215 94.4 L1220 94.8 L1225 95.8 L1230 97.3 L1235 99.3 L1240 101.8;M0 124.3 L5 123.9 L10 123.2 L15 121.9 L20 120.2 L25 117.9 L30 115.2 L35 112.3 L40 109.3 L45 106.4 L50 103.8 L55 101.6 L60 99.9 L65 98.8 L70 98.2 L75 98.0 L80 98.1 L85 98.3 L90 98.5 L95 98.4 L100 97.8 L105 96.8 L110 95.3 L115 93.2 L120 90.7 L125 88.0 L130 85.2 L135 82.5 L140 80.1 L145 78.1 L150 76.7 L155 75.8 L160 75.4 L165 75.4 L170 75.8 L175 76.2 L180 76.5 L185 76.6 L190 76.3 L195 75.5 L200 74.2 L205 72.3 L210 70.1 L215 67.6 L220 65.0 L225 62.5 L230 60.3 L235 58.5 L240 57.3 L245 56.6 L250 56.4 L255 56.7 L260 57.2 L265 57.9 L270 58.4 L275 58.7 L280 58.6 L285 58.0 L290 56.9 L295 55.3 L300 53.2 L305 51.0 L310 48.6 L315 46.3 L320 44.3 L325 42.8 L330 41.7 L335 41.3 L340 41.3 L345 41.8 L350 42.5 L355 43.4 L360 44.2 L365 44.7 L370 44.8 L375 44.4 L380 43.5 L385 42.1 L390 40.3 L395 38.2 L400 36.0 L405 34.0 L410 32.2 L415 30.8 L420 30.0 L425 29.8 L430 30.0 L435 30.7 L440 31.7 L445 32.7 L450 33.7 L455 34.4 L460 34.8 L465 34.6 L470 33.9 L475 32.7 L480 31.1 L485 29.2 L490 27.3 L495 25.4 L500 23.9 L505 22.7 L510 22.1 L515 22.1 L520 22.6 L525 23.4 L530 24.6 L535 25.9 L540 27.1 L545 28.1 L550 28.6 L555 28.6 L560 28.1 L565 27.2 L570 25.8 L575 24.1 L580 22.4 L585 20.8 L590 19.4 L595 18.5 L600 18.1 L605 18.3 L610 18.9 L615 20.0 L620 21.4 L625 22.9 L630 24.3 L635 25.5 L640 26.3 L645 26.5 L650 26.2 L655 25.5 L660 24.3 L665 22.8 L670 21.3 L675 19.9 L680 18.8 L685 18.1 L690 17.9 L695 18.3 L700 19.1 L705 20.5 L710 22.1 L715 23.8 L720 25.4 L725 26.8 L730 27.7 L735 28.2 L740 28.1 L745 27.6 L750 26.6 L755 25.4 L760 24.1 L765 22.9 L770 22.0 L775 21.5 L780 21.5 L785 22.1 L790 23.2 L795 24.7 L800 26.5 L805 28.5 L810 30.3 L815 31.9 L820 33.1 L825 33.7 L830 33.9 L835 33.5 L840 32.8 L845 31.8 L850 30.7 L855 29.7 L860 29.0 L865 28.7 L870 29.0 L875 29.8 L880 31.1 L885 32.8 L890 34.9 L895 37.0 L900 39.0 L905 40.8 L910 42.2 L915 43.1 L920 43.5 L925 43.3 L930 42.8 L935 42.0 L940 41.1 L945 40.3 L950 39.9 L955 39.8 L960 40.2 L965 41.3 L970 42.8 L975 44.8 L980 47.0 L985 49.3 L990 51.6 L995 53.6 L1000 55.2 L1005 56.3 L1010 56.9 L1015 57.0 L1020 56.7 L1025 56.1 L1030 55.4 L1035 54.8 L1040 54.6 L1045 54.7 L1050 55.4 L1055 56.6 L1060 58.3 L1065 60.5 L1070 63.0 L1075 65.5 L1080 68.0 L1085 70.2 L1090 72.1 L1095 73.4 L1100 74.2 L1105 74.5 L1110 74.3 L1115 74.0 L1120 73.5 L1125 73.2 L1130 73.1 L1135 73.4 L1140 74.3 L1145 75.8 L1150 77.7 L1155 80.1 L1160 82.8 L1165 85.6 L1170 88.3 L1175 90.7 L1180 92.7 L1185 94.2 L1190 95.3 L1195 95.8 L1200 95.9 L1205 95.7 L1210 95.4 L1215 95.3 L1220 95.5 L1225 96.0 L1230 97.1 L1235 98.8 L1240 100.9;M0 123.2 L5 123.1 L10 122.6 L15 121.8 L20 120.4 L25 118.5 L30 116.2 L35 113.4 L40 110.5 L45 107.5 L50 104.6 L55 102.1 L60 100.0 L65 98.5 L70 97.5 L75 97.1 L80 97.0 L85 97.2 L90 97.4 L95 97.5 L100 97.3 L105 96.7 L110 95.5 L115 93.8 L120 91.7 L125 89.1 L130 86.4 L135 83.6 L140 81.0 L145 78.7 L150 76.8 L155 75.5 L160 74.8 L165 74.5 L170 74.6 L175 75.0 L180 75.5 L185 75.8 L190 75.8 L195 75.3 L200 74.4 L205 73.0 L210 71.0 L215 68.7 L220 66.2 L225 63.6 L230 61.2 L235 59.1 L240 57.4 L245 56.3 L250 55.8 L255 55.7 L260 56.1 L265 56.7 L270 57.3 L275 57.9 L280 58.1 L285 57.9 L290 57.2 L295 55.9 L300 54.2 L305 52.1 L310 49.8 L315 47.4 L320 45.2 L325 43.3 L330 41.9 L335 41.0 L340 40.7 L345 40.8 L350 41.4 L355 42.2 L360 43.1 L365 43.8 L370 44.2 L375 44.2 L380 43.7 L385 42.7 L390 41.2 L395 39.3 L400 37.2 L405 35.0 L410 33.1 L415 31.4 L420 30.2 L425 29.5 L430 29.4 L435 29.8 L440 30.5 L445 31.6 L450 32.6 L455 33.6 L460 34.2 L465 34.4 L470 34.2 L475 33.3 L480 32.0 L485 30.3 L490 28.5 L495 26.5 L500 24.7 L505 23.3 L510 22.3 L515 21.8 L520 21.9 L525 22.5 L530 23.5 L535 24.7 L540 26.0 L545 27.2 L550 28.1 L555 28.5 L560 28.4 L565 27.8 L570 26.7 L575 25.2 L580 23.6 L585 21.8 L590 20.3 L595 19.0 L600 18.2 L605 18.0 L610 18.3 L615 19.1 L620 20.3 L625 21.8 L630 23.3 L635 24.6 L640 25.7 L645 26.4 L650 26.5 L655 26.1 L660 25.2 L665 24.0 L670 22.5 L675 21.0 L680 19.6 L685 18.6 L690 18.0 L695 18.0 L700 18.5 L705 19.5 L710 21.0 L715 22.6 L720 24.3 L725 25.9 L730 27.2 L735 28.1 L740 28.4 L745 28.2 L750 27.5 L755 26.5 L760 25.3 L765 24.0 L770 22.8 L775 22.0 L780 21.7 L785 21.8 L790 22.6 L795 23.8 L800 25.4 L805 27.3 L810 29.2 L815 31.0 L820 32.5 L825 33.6 L830 34.2 L835 34.2 L840 33.7 L845 32.9 L850 31.9 L855 30.8 L860 29.9 L865 29.3 L870 29.1 L875 29.5 L880 30.4 L885 31.9 L890 33.7 L895 35.8 L900 38.0 L905 40.0 L910 41.7 L915 43.0 L920 43.7 L925 44.0 L930 43.7 L935 43.1 L940 42.3 L945 41.4 L950 40.7 L955 40.3 L960 40.4 L965 41.0 L970 42.2 L975 43.8 L980 45.9 L985 48.2 L990 50.5 L995 52.8 L1000 54.7 L1005 56.2 L1010 57.2 L1015 57.6 L1020 57.6 L1025 57.2 L1030 56.6 L1035 55.9 L1040 55.4 L1045 55.2 L1050 55.5 L1055 56.3 L1060 57.7 L1065 59.6 L1070 61.9 L1075 64.4 L1080 66.9 L1085 69.4 L1090 71.5 L1095 73.2 L1100 74.4 L1105 75.1 L1110 75.3 L1115 75.1 L1120 74.7 L1125 74.2 L1130 74.0 L1135 74.0 L1140 74.5 L1145 75.5 L1150 77.1 L1155 79.2 L1160 81.7 L1165 84.4 L1170 87.2 L1175 89.8 L1180 92.2 L1185 94.1 L1190 95.5 L1195 96.4 L1200 96.8 L1205 96.8 L1210 96.6 L1215 96.4 L1220 96.3 L1225 96.6 L1230 97.3 L1235 98.5 L1240 100.3;M0 122.0 L5 122.0 L10 121.8 L15 121.3 L20 120.4 L25 118.9 L30 116.9 L35 114.4 L40 111.6 L45 108.6 L50 105.7 L55 102.9 L60 100.5 L65 98.6 L70 97.2 L75 96.4 L80 96.0 L85 96.0 L90 96.2 L95 96.4 L100 96.5 L105 96.2 L110 95.5 L115 94.2 L120 92.4 L125 90.1 L130 87.5 L135 84.8 L140 82.0 L145 79.5 L150 77.3 L155 75.6 L160 74.4 L165 73.8 L170 73.6 L175 73.9 L180 74.3 L185 74.7 L190 75.0 L195 74.9 L200 74.4 L205 73.3 L210 71.7 L215 69.7 L220 67.3 L225 64.8 L230 62.2 L235 59.9 L240 57.9 L245 56.4 L250 55.4 L255 55.0 L260 55.1 L265 55.5 L270 56.2 L275 56.8 L280 57.3 L285 57.4 L290 57.1 L295 56.3 L300 54.9 L305 53.1 L310 50.9 L315 48.6 L320 46.2 L325 44.1 L330 42.3 L335 41.1 L340 40.3 L345 40.1 L350 40.4 L355 41.1 L360 41.9 L365 42.8 L370 43.4 L375 43.8 L380 43.7 L385 43.1 L390 41.9 L395 40.3 L400 38.3 L405 36.2 L410 34.1 L415 32.2 L420 30.6 L425 29.6 L430 29.0 L435 29.0 L440 29.5 L445 30.4 L450 31.5 L455 32.5 L460 33.4 L465 34.0 L470 34.1 L475 33.7 L480 32.7 L485 31.3 L490 29.6 L495 27.7 L500 25.8 L505 24.1 L510 22.7 L515 21.9 L520 21.6 L525 21.8 L530 22.5 L535 23.6 L540 24.9 L545 26.1 L550 27.3 L555 28.0 L560 28.3 L565 28.1 L570 27.4 L575 26.2 L580 24.7 L585 23.0 L590 21.3 L595 19.8 L600 18.7 L605 18.0 L610 17.9 L615 18.4 L620 19.3 L625 20.6 L630 22.1 L635 23.6 L640 24.9 L645 25.9 L650 26.4 L655 26.4 L660 25.9 L665 24.9 L670 23.6 L675 22.1 L680 20.7 L685 19.4 L690 18.5 L695 18.0 L700 18.2 L705 18.8 L710 20.0 L715 21.5 L720 23.2 L725 24.9 L730 26.4 L735 27.6 L740 28.3 L745 28.6 L750 28.3 L755 27.5 L760 26.4 L765 25.1 L770 23.9 L775 22.8 L780 22.1 L785 21.9 L790 22.2 L795 23.1 L800 24.4 L805 26.1 L810 28.1 L815 30.0 L820 31.7 L825 33.1 L830 34.1 L835 34.5 L840 34.4 L845 33.9 L850 33.0 L855 31.9 L860 30.9 L865 30.0 L870 29.6 L875 29.6 L880 30.1 L885 31.2 L890 32.7 L895 34.7 L900 36.8 L905 38.9 L910 40.9 L915 42.5 L920 43.7 L925 44.3 L930 44.5 L935 44.1 L940 43.4 L945 42.6 L950 41.8 L955 41.1 L960 40.8 L965 41.1 L970 41.8 L975 43.1 L980 44.9 L985 47.0 L990 49.4 L995 51.7 L1000 53.9 L1005 55.7 L1010 57.1 L1015 58.0 L1020 58.3 L1025 58.2 L1030 57.7 L1035 57.1 L1040 56.5 L1045 56.0 L1050 56.0 L1055 56.4 L1060 57.4 L1065 58.9 L1070 60.9 L1075 63.2 L1080 65.8 L1085 68.3 L1090 70.7 L1095 72.8 L1100 74.4 L1105 75.4 L1110 76.0 L1115 76.1 L1120 75.8 L1125 75.4 L1130 75.0 L1135 74.8 L1140 74.9 L1145 75.6 L1150 76.7 L1155 78.5 L1160 80.7 L1165 83.2 L1170 86.0 L1175 88.8 L1180 91.4 L1185 93.6 L1190 95.5 L1195 96.7 L1200 97.5 L1205 97.8 L1210 97.8 L1215 97.6 L1220 97.4 L1225 97.4 L1230 97.7 L1235 98.6 L1240 100.0"/><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.6s" repeatCount="indefinite"/></path></svg>
+          <ul class="act__list" id="criteria"></ul>
+        </div>
+      </div>
+    </section>
+
+<style>
+.diag-top{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:25px}
+.diag-big{font:800 16.5px/1.35 var(--display)!important;color:var(--ink)!important}
+.diag-top .tab-card{padding:66px 22px 22px}
+.diag-top .tab-card__tab{font-size:11.5px;padding:5px 20px 10px 9px}
+.diag-top .badge{width:30px;height:30px;font-size:12px;right:16px;top:14px;box-shadow:0 0 0 4px rgba(255,255,255,.45)}
+.diag-top .shape{width:38px;height:38px;margin-bottom:12px}
+.diag-top p{font-size:13.5px}
+.finds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.finds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.find{position:relative;border-radius:20px;overflow:hidden;background:#dfe6ea;box-shadow:0 10px 24px rgba(24,93,159,.1);display:block;cursor:zoom-in;border:0;padding:0;text-align:left;font:inherit;color:#fff;aspect-ratio:3/4.4;isolation:isolate;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.find img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.find::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(16,40,70,0) 38%,rgba(16,40,70,.55) 62%,rgba(16,40,70,.9) 100%)}
+.find:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(24,93,159,.18)}
+.find:hover img{transform:scale(1.06)}
+.find__n{position:absolute;left:12px;top:12px;font:800 11px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:999px;padding:7px 11px}
+.find__t{position:absolute;left:0;right:0;bottom:0;padding:16px 16px 18px;font:800 14.5px/1.3 var(--display);color:#fff;text-wrap:balance}
+.find__t::before{content:"";display:block;width:26px;height:3px;border-radius:3px;background:#81c9ef;margin-bottom:10px}
+.find__t small{display:block;font:600 12px/1.4 var(--font);color:rgba(255,255,255,.82);margin-top:5px}
+.find--wide img{object-position:50% 30%}
+.find__cover{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#fff;background-image:linear-gradient(rgba(129,201,239,.2),rgba(129,201,239,.2));border-radius:inherit;transition:transform .7s cubic-bezier(.65,0,.35,1) .45s,opacity .5s ease .7s}
+.find__cover::before{content:"";position:absolute;inset:0;background:url(assets/trama-tile-white.svg) 0 0/200px auto;opacity:.6;border-radius:inherit}
+.chest{position:relative;width:62%;max-width:120px;overflow:visible}
+.chest .lid{transform-origin:16px 50px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.chest .spark{opacity:0;transform:translateY(8px);transition:opacity .3s .2s,transform .4s .2s}
+.find.is-closed:hover .chest{animation:chestWiggle .6s ease-in-out}
+.find.is-closed:hover .chest .lid{transform:rotate(-6deg)}
+.find__ctag{position:relative;font:800 11px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:#fff;border-radius:999px;padding:7px 12px;box-shadow:0 2px 8px rgba(24,93,159,.08)}
+.find__hint{position:relative;font:600 12px var(--font);color:var(--muted)}
+.find.is-closed{cursor:pointer}
+.find.is-closed .find__n,.find.is-closed .find__t{opacity:0}
+.find .find__n,.find .find__t{transition:opacity .4s .9s}
+.find.is-open .chest .lid{transform:rotate(-38deg)}
+.find.is-open .chest .spark{opacity:1;transform:none}
+.find.is-open .find__cover{transform:translateY(-102%);opacity:0;pointer-events:none}
+@keyframes chestWiggle{25%{transform:rotate(-4deg)}50%{transform:rotate(3deg)}75%{transform:rotate(-2deg)}}
+
+@media (max-width:900px){.finds{grid-template-columns:repeat(3,minmax(0,1fr))}.diag-top{grid-template-columns:1fr}}
+@media (max-width:640px){.finds{grid-template-columns:1fr 1fr}.finds>:last-child{grid-column:span 2}.finds>:last-child{aspect-ratio:16/10}}
+</style>
+    <section class="sec" id="diagnostico" aria-labelledby="diag-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>4</b>Diagnóstico del caso</span>
+          <h2 class="h2" id="diag-title">Sobrecarga visual<br><span class="accent">en el entorno escolar</span></h2>
+        </div>
+        <div class="diag-top">
+          <article class="tab-card" style="background:rgba(129,201,239,.2);--c:#67a1bf">
+            <div class="tab-card__tab">Problemática<br>identificada</div><span class="badge">!</span>
+            <svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 8h18L4 26z" fill="#ffa190"/><rect x="28" y="4" width="14" height="14" rx="3" fill="#d5aaf0" transform="rotate(20 35 11)"/><circle cx="54" cy="14" r="7" fill="#f3af3d"/><path d="M8 40l12-8 6 14z" fill="#7ad0be"/><rect x="30" y="30" width="12" height="20" rx="3" fill="#81c9ef" transform="rotate(-25 36 40)"/><path d="M48 36h12v12z" fill="#185d9f"/><circle cx="20" cy="56" r="5" fill="#d5aaf0"/></svg>
+            <p class="diag-big">Sobrecarga visual en el entorno escolar</p>
+          </article>
+          <article class="tab-card" style="background:#fff;box-shadow:var(--shadow);--c:#67a1bf">
+            <div class="tab-card__tab">Herramientas<br>de relevamiento</div><span class="badge" style="background:rgba(129,201,239,.2);box-shadow:0 0 0 5px rgba(129,201,239,.12)">4</span>
+            <svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><circle cx="26" cy="26" r="16" fill="none" stroke="#67a1bf" stroke-width="7"/><rect x="38" y="40" width="22" height="9" rx="4.5" transform="rotate(45 49 44.5)" fill="#185d9f"/><circle cx="26" cy="26" r="6" fill="#81c9ef"/></svg>
+            <p>Observación directa, registro fotográfico, relevamiento arquitectónico de planos y entrevistas a actores clave.</p>
+          </article>
+        </div>
+        <div class="finds">
+          <button class="find is-closed" type="button" aria-label="Abrir hallazgo 01" data-full="assets/h1.jpg" data-cap="Hallazgo 01 · Falta de sistema gráfico unificado"><img src="assets/h1.jpg" alt="Pared del jardín con carteles y materiales de distintos estilos" loading="lazy"><span class="find__n">Hallazgo 01</span><span class="find__t">Falta de sistema gráfico unificado</span><span class="find__cover" aria-hidden="true"><svg class="chest" viewBox="0 0 120 104" aria-hidden="true"><g class="spark"><circle cx="34" cy="20" r="3" fill="#f3af3d"/><circle cx="88" cy="14" r="2.5" fill="#ffa190"/><path d="M60 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#f3af3d"/></g><rect x="16" y="50" width="88" height="46" rx="9" fill="#185d9f"/><rect x="16" y="62" width="88" height="7" fill="#81c9ef"/><rect x="30" y="50" width="7" height="46" fill="#67a1bf"/><rect x="83" y="50" width="7" height="46" fill="#67a1bf"/><g class="lid"><path d="M16 50V38c0-10 8-16 18-16h52c10 0 18 6 18 16v12z" fill="#67a1bf"/><rect x="30" y="22" width="7" height="28" fill="#185d9f"/><rect x="83" y="22" width="7" height="28" fill="#185d9f"/></g><rect x="53" y="44" width="14" height="17" rx="4" fill="#f3af3d"/><circle cx="60" cy="52" r="2.4" fill="#185d9f"/></svg><span class="find__ctag">Hallazgo 01</span><span class="find__hint">Tocá para abrir</span></span></button>
+          <button class="find is-closed" type="button" aria-label="Abrir hallazgo 02" data-full="assets/h2.jpg" data-cap="Hallazgo 02 · Señalética no adaptada a la escala de las infancias"><img src="assets/h2.jpg" alt="Cartel ubicado a la altura de las personas adultas" loading="lazy"><span class="find__n">Hallazgo 02</span><span class="find__t">Señalética no adaptada a la escala de las infancias</span><span class="find__cover" aria-hidden="true"><svg class="chest" viewBox="0 0 120 104" aria-hidden="true"><g class="spark"><circle cx="34" cy="20" r="3" fill="#f3af3d"/><circle cx="88" cy="14" r="2.5" fill="#ffa190"/><path d="M60 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#f3af3d"/></g><rect x="16" y="50" width="88" height="46" rx="9" fill="#185d9f"/><rect x="16" y="62" width="88" height="7" fill="#81c9ef"/><rect x="30" y="50" width="7" height="46" fill="#67a1bf"/><rect x="83" y="50" width="7" height="46" fill="#67a1bf"/><g class="lid"><path d="M16 50V38c0-10 8-16 18-16h52c10 0 18 6 18 16v12z" fill="#67a1bf"/><rect x="30" y="22" width="7" height="28" fill="#185d9f"/><rect x="83" y="22" width="7" height="28" fill="#185d9f"/></g><rect x="53" y="44" width="14" height="17" rx="4" fill="#f3af3d"/><circle cx="60" cy="52" r="2.4" fill="#185d9f"/></svg><span class="find__ctag">Hallazgo 02</span><span class="find__hint">Tocá para abrir</span></span></button>
+          <button class="find is-closed" type="button" aria-label="Abrir hallazgo 03" data-full="assets/h3.jpg" data-cap="Hallazgo 03 · Identidad visual preexistente pero desarticulada"><img src="assets/h3.jpg" alt="Elementos gráficos variados en un pasillo" loading="lazy"><span class="find__n">Hallazgo 03</span><span class="find__t">Identidad visual preexistente pero desarticulada</span><span class="find__cover" aria-hidden="true"><svg class="chest" viewBox="0 0 120 104" aria-hidden="true"><g class="spark"><circle cx="34" cy="20" r="3" fill="#f3af3d"/><circle cx="88" cy="14" r="2.5" fill="#ffa190"/><path d="M60 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#f3af3d"/></g><rect x="16" y="50" width="88" height="46" rx="9" fill="#185d9f"/><rect x="16" y="62" width="88" height="7" fill="#81c9ef"/><rect x="30" y="50" width="7" height="46" fill="#67a1bf"/><rect x="83" y="50" width="7" height="46" fill="#67a1bf"/><g class="lid"><path d="M16 50V38c0-10 8-16 18-16h52c10 0 18 6 18 16v12z" fill="#67a1bf"/><rect x="30" y="22" width="7" height="28" fill="#185d9f"/><rect x="83" y="22" width="7" height="28" fill="#185d9f"/></g><rect x="53" y="44" width="14" height="17" rx="4" fill="#f3af3d"/><circle cx="60" cy="52" r="2.4" fill="#185d9f"/></svg><span class="find__ctag">Hallazgo 03</span><span class="find__hint">Tocá para abrir</span></span></button>
+          <button class="find is-closed" type="button" aria-label="Abrir hallazgo 04" data-full="assets/h4.jpg" data-cap="Hallazgo 04 · Dispersión en la comunicación con las familias"><img src="assets/h4.jpg" alt="Cartelera para familias con avisos superpuestos" loading="lazy"><span class="find__n">Hallazgo 04</span><span class="find__t">Dispersión en la comunicación con las familias</span><span class="find__cover" aria-hidden="true"><svg class="chest" viewBox="0 0 120 104" aria-hidden="true"><g class="spark"><circle cx="34" cy="20" r="3" fill="#f3af3d"/><circle cx="88" cy="14" r="2.5" fill="#ffa190"/><path d="M60 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#f3af3d"/></g><rect x="16" y="50" width="88" height="46" rx="9" fill="#185d9f"/><rect x="16" y="62" width="88" height="7" fill="#81c9ef"/><rect x="30" y="50" width="7" height="46" fill="#67a1bf"/><rect x="83" y="50" width="7" height="46" fill="#67a1bf"/><g class="lid"><path d="M16 50V38c0-10 8-16 18-16h52c10 0 18 6 18 16v12z" fill="#67a1bf"/><rect x="30" y="22" width="7" height="28" fill="#185d9f"/><rect x="83" y="22" width="7" height="28" fill="#185d9f"/></g><rect x="53" y="44" width="14" height="17" rx="4" fill="#f3af3d"/><circle cx="60" cy="52" r="2.4" fill="#185d9f"/></svg><span class="find__ctag">Hallazgo 04</span><span class="find__hint">Tocá para abrir</span></span></button>
+          <button class="find is-closed find--wide" type="button" aria-label="Abrir hallazgo 05" data-full="assets/h5.jpg" data-cap="Hallazgo 05 · Marco regulatorio obligatorio — Entrevista a la inspectora Lic. Marina Sperani"><img src="assets/h5.jpg" alt="Entrevista a la inspectora Lic. Marina Sperani" loading="lazy"><span class="find__n">Hallazgo 05</span><span class="find__t">Marco regulatorio obligatorio<small>Entrevista a la inspectora Lic. Marina Sperani</small></span><span class="find__cover" aria-hidden="true"><svg class="chest" viewBox="0 0 120 104" aria-hidden="true"><g class="spark"><circle cx="34" cy="20" r="3" fill="#f3af3d"/><circle cx="88" cy="14" r="2.5" fill="#ffa190"/><path d="M60 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#f3af3d"/></g><rect x="16" y="50" width="88" height="46" rx="9" fill="#185d9f"/><rect x="16" y="62" width="88" height="7" fill="#81c9ef"/><rect x="30" y="50" width="7" height="46" fill="#67a1bf"/><rect x="83" y="50" width="7" height="46" fill="#67a1bf"/><g class="lid"><path d="M16 50V38c0-10 8-16 18-16h52c10 0 18 6 18 16v12z" fill="#67a1bf"/><rect x="30" y="22" width="7" height="28" fill="#185d9f"/><rect x="83" y="22" width="7" height="28" fill="#185d9f"/></g><rect x="53" y="44" width="14" height="17" rx="4" fill="#f3af3d"/><circle cx="60" cy="52" r="2.4" fill="#185d9f"/></svg><span class="find__ctag">Hallazgo 05</span><span class="find__hint">Tocá para abrir</span></span></button>
+        </div>
+      </div>
+    </section>
+
+<style>
+.tree{display:flex;flex-direction:column;align-items:center}
+.tree__root{display:flex;justify-content:center}
+.tree__tag{font:900 13px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:rgba(129,201,239,.2);border-radius:999px;padding:11px 20px}
+.tree__root b{font:800 18px/1.3 var(--display);color:var(--ink)}
+.tree__branches{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;padding-top:0;margin-top:0}
+.tree .refs b{font-size:15px;margin-bottom:4px}
+.tree .refs p{font-size:13.5px}
+@media (max-width:640px){.tree__branches{grid-template-columns:1fr}.tree__branches::before{left:50%;right:auto;border-right:0;border-radius:0;width:0}.tree__out{font-size:14px;text-align:left}}
+</style>
+    <section class="sec" id="partido" aria-labelledby="partido-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>5</b>Partido conceptual</span>
+          <h2 class="h2" id="partido-title">Las niñas y los niños<br><span class="accent">como sujetos de aprendizaje</span></h2>
+        </div>
+        <div class="tree">
+          <div class="tree__branches">
+            <article class="tab-card tcol" style="background:rgba(213,170,240,.2);--c:#8f77bf">
+              <div class="tab-card__tab">Ejes pedagógicos<small>2 enfoques</small></div>
+              <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><rect x="5.5" y="5.5" width="13" height="13" rx="3" transform="rotate(45 12 12)" fill="currentColor"/></svg></span>
+              <ul class="refs"><li><div><b>Enfoque constructivista</b><p>Construcción activa del conocimiento a través del entorno y la interacción.</p></div></li><li><div><b>Enfoque sociocrítico</b><p>Pedagogía del diálogo, la participación, la inclusión y la construcción ciudadana.</p></div></li></ul>
+            </article>
+            <article class="tab-card tcol" style="background:rgba(122,208,190,.2);--c:#569184">
+              <div class="tab-card__tab">Ejes de diseño y comunicación<small>2 ejes</small></div>
+              <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg></span>
+              <ul class="refs"><li><div><b>Resignificación identitaria y memoria colectiva</b><p>Valoración del sentido de pertenencia e historia de la institución.</p></div></li><li><div><b>Despeje de la sobrecarga visual</b><p>Organización clara en el ambiente escolar.</p></div></li></ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<style>
+.brand{display:grid;grid-template-columns:1fr 1.8fr;gap:14px;align-items:stretch}
+.brand__old{position:relative;background:#fff;border-radius:var(--r-md);box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:18px}
+.brand__old img{margin:auto 0;width:78%;max-width:250px;aspect-ratio:1;border-radius:50%;object-fit:cover;filter:drop-shadow(0 6px 14px rgba(24,93,159,.15))}
+.cap{align-self:stretch;text-align:left}
+.cap h4{font:800 14px var(--display);color:var(--blue);margin-bottom:6px}
+.cap p{font-size:13px;line-height:1.5;color:var(--muted)}
+.brand__new{background:var(--t-celeste);border-radius:var(--r-md);padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:22px;position:relative}
+.brand__new>img{width:min(80%,460px)}
+.versions{display:grid;grid-template-columns:1.6fr 1fr;gap:12px;width:100%}
+.versions figure{position:relative;background:#fff;border-radius:14px;padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:14px}
+.versions img{height:64px;width:auto;margin:auto 0}
+.versions figcaption{order:-1}
+.arrow-mid{display:none}
+.gfx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.gfx>div{background:#fff;border-radius:var(--r-md);box-shadow:var(--shadow);padding:20px}
+.gfx h4{font:800 14px var(--display);color:var(--blue);margin-bottom:8px}
+.gfx p{font-size:13px;line-height:1.5;color:var(--muted)}
+.gfx>div{grid-column:1/-1}
+.swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px;align-items:start}
+.sw-group h5{margin:0 0 10px;font:800 10.5px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sw-row{border-radius:16px;overflow:hidden;box-shadow:0 8px 20px rgba(24,93,159,.1)}
+.sw{position:relative;background:var(--c);color:var(--t,var(--ink));padding:12px 14px 11px;transition:padding .3s}
+.sw:hover{padding-block:16px}
+.sw:first-child{padding-top:22px}
+.sw div{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.sw b{font:900 14px/1 var(--display);letter-spacing:.01em}
+.sw em{font:700 10.5px/1 var(--font);font-style:normal;opacity:.85;white-space:nowrap}
+.sw small{display:block;margin-top:5px;font:600 10px/1.3 var(--font);opacity:.78;font-variant-numeric:tabular-nums}
+@media (max-width:760px){.swatches{grid-template-columns:1fr}}
+.types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin-top:16px}
+.tf{color:var(--blue);display:flex;flex-direction:column}
+.tf__aa{font-size:64px;line-height:.95;margin-bottom:8px}
+.tf__set span{display:block;font-size:16.5px;line-height:1.3;overflow-wrap:anywhere}
+.tf--disp{font-family:var(--display);font-weight:800}
+.tf--text{font-family:var(--font);font-weight:600}
+.tf__cap{margin-top:auto;padding-top:22px;font:400 12.5px var(--font);color:var(--ink)}
+.tf__cap b{font-weight:700}
+.tf__cap i{font-style:normal;margin:0 6px;color:var(--muted)}
+@media (max-width:760px){.types{grid-template-columns:1fr}}
+@media (max-width:900px){.brand{grid-template-columns:1fr}.gfx{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.gfx,.versions{grid-template-columns:1fr}.brand__new{padding:26px 18px}}
+</style>
+    <section class="sec" id="marca" aria-labelledby="marca-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>6</b>Rediseño de marca</span>
+          <h2 class="h2" id="marca-title">De la marca madre<br><span class="accent">a una identidad como sistema</span></h2>
+        </div>
+        <div class="brand">
+          <div class="brand__old water" style="--c:#81c9ef">
+            <div class="cap"><h4>Marca madre</h4><p>Identidad preexistente.</p></div>
+            <img src="assets/marca-madre.png" alt="Marca madre del jardín: escudo circular con las Islas Malvinas e ilustraciones infantiles">
+          </div>
+          <div class="brand__new water" style="--c:#67a1bf">
+            <div class="cap"><h4>Marca rediseñada</h4><p>Identidad visual como sistema.</p></div>
+            <img src="assets/logo.svg" alt="Marca rediseñada: pingüino geométrico y logotipo Jardín de Infantes N° 909, Malvinas Argentinas, Morón DGCYE">
+            <div class="versions">
+              <figure><img src="assets/logo.svg" alt="" style="height:52px"><figcaption class="cap"><h4>Versión autorizada</h4><p>De uso cotidiano.</p></figcaption></figure>
+              <figure><img src="assets/penguin.svg" alt=""><figcaption class="cap"><h4>Versión autorizada</h4><p>Para avatares.</p></figcaption></figure>
+            </div>
+          </div>
+        </div>
+        <div class="gfx">
+          <div class="chroma"><h4>Sistema cromático</h4><p>Inspirado en el universo marino.</p><div class="swatches" id="swatches"></div></div>
+          <div class="water" style="--c:#81c9ef;position:relative"><h4>Sistema tipográfico</h4><div class="types">
+            <div class="tf tf--disp"><div class="tf__aa">Aa</div><div class="tf__set"><span>0123456789@</span><span>,.-´^^*`+¡’()/&amp;%$·”!¡º</span><span>abcdefghijklmnopqrstuvwxyz</span><span>ABCDEFGHIJKLMNOPQRSTUVWXYZ</span></div><p class="tf__cap"><b>IvySoft Variable</b><i>|</i>Alfabeto principal<i>|</i>Títulos y resaltes</p></div>
+            <div class="tf tf--text"><div class="tf__aa">Aa</div><div class="tf__set"><span>0123456789@</span><span>,.-´^^*`+¡’()/&amp;%$·”!¡º</span><span>abcdefghijklmnopqrstuvwxyz</span><span>ABCDEFGHIJKLMNOPQRSTUVWXYZ</span></div><p class="tf__cap"><b>Nunito Sans</b><i>|</i>Alfabeto secundario<i>|</i>Textos</p></div>
+          </div></div>
+        </div>
+
+        <div class="tgrid" style="margin-top:25px">
+          <article class="tab-card c-lila">
+            <div class="tab-card__tab">Salita Lila<small>Exploración</small></div>
+            <img src="assets/seahorse.svg" alt="Caballito de mar geométrico" style="height:130px;width:auto;margin:0 auto 18px">
+            <p><b>Caballito de mar.</b> Explora su entorno aferrado con la cola a algas flotantes y viaja a nuevos hábitats de forma pausada y minuciosa.</p>
+          </article>
+          <article class="tab-card c-verde">
+            <div class="tab-card__tab">Salita Verde<small>Curiosidad</small></div>
+            <img src="assets/dolphin.svg" alt="Delfín geométrico" style="height:130px;width:auto;margin:0 auto 18px">
+            <p><b>Delfín.</b> El cetáceo más emblemático de la costa bonaerense: los juveniles se asoman curiosos y siguen las olas.</p>
+          </article>
+          <article class="tab-card c-celeste">
+            <div class="tab-card__tab">Salita Celeste<small>Abstracción</small></div>
+            <img src="assets/star.svg" alt="Estrella de mar geométrica" style="height:130px;width:auto;margin:0 auto 18px">
+            <p><b>Estrella de mar.</b> Se fragmenta y se reconstruye con asimetrías orgánicas, como el pensamiento abstracto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<style>
+.sg__tabs{display:flex;gap:6px;padding-left:4px;overflow-x:auto;scrollbar-width:none}
+.sg__tab{flex:none;display:flex;align-items:center;gap:10px;border:0;cursor:pointer;background:var(--tb);color:var(--ink);font:800 14px var(--display);padding:14px 20px 12px;border-radius:16px 16px 0 0;opacity:.55;transition:opacity .25s}
+.sg__tab:hover{opacity:.85}
+.sg__tab[aria-selected="true"]{opacity:1}
+.sg__tab i{font:800 11px/1 var(--font);font-style:normal;color:var(--tc);background:#fff;border-radius:999px;padding:4px 8px}
+.sg__panel{background:var(--pb);border-radius:0 22px 22px 22px;padding:18px;transition:background .35s}
+.sg__main{margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.sg__view{display:block;width:100%;border:0;padding:0;cursor:zoom-in;background:#fbfaf7}
+.sg__view img{width:100%;aspect-ratio:16/8.4;object-fit:contain;transition:opacity .25s}
+.sg__main figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-top:1px solid #f0ece4}
+.sg__cap{font:800 15px var(--display);color:var(--ink)}
+.sg__nav{display:flex;align-items:center;gap:10px;font:700 12px var(--font);color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.sg__nav button{width:36px;height:36px;border-radius:50%;border:0;background:var(--pb);color:var(--blue);font-size:15px;cursor:pointer;transition:filter .2s}
+.sg__nav button:hover{filter:brightness(.92)}
+.sg__thumbs{display:flex;gap:10px;margin-top:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+.sg__thumbs button{flex:none;width:150px;scroll-snap-align:start;border:2px solid transparent;border-radius:12px;overflow:hidden;padding:0;background:#fff;cursor:pointer;transition:border-color .2s,transform .2s}
+.sg__thumbs button:hover{transform:translateY(-2px)}
+.sg__thumbs button[aria-current="true"]{border-color:var(--tc)}
+.sg__thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+#rs .sg__thumbs button{width:96px}#rs .sg__thumbs img{aspect-ratio:4/5;object-position:top}
+#rs .sg__view{background:#fff}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
+@media (max-width:640px){.sg__panel{padding:12px}.sg__thumbs button{width:110px}.sg__main figcaption{flex-direction:column;align-items:flex-start}}
+@media (max-width:900px){.gallery{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.gallery{grid-template-columns:1fr}}
+</style>
+    <section class="sec" id="senaletica" aria-labelledby="sen-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>7</b>Sistema de señalética</span>
+          <h2 class="h2" id="sen-title">Señalética<br><span class="accent">y gráfica ambiental</span></h2>
+          <p class="lead">Identificación por salas: puertas de ingreso y espacios comunes (preceptoría, baños, biblioteca y salas de colores), mapas, territorios y murales a la escala de las infancias.</p>
+        </div>
+        <div class="sg" id="sg">
+          <div class="sg__tabs" role="tablist" aria-label="Categorías de piezas"></div>
+          <div class="sg__panel" role="tabpanel">
+            <figure class="sg__main">
+              <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
+              <figcaption><span class="sg__cap"></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
+            </figure>
+            <div class="sg__thumbs"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<style>
+.feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.post{border:0;padding:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);cursor:zoom-in}
+.post img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;scrollbar-width:thin}
+.rail>*{flex:none;scroll-snap-align:start}
+.phone{border:0;padding:0;background:transparent;cursor:zoom-in;width:170px}
+.phone img{width:100%;height:auto;border-radius:20px;mix-blend-mode:multiply}
+.railnav{display:flex;gap:8px;justify-content:flex-end;margin:-6px 0 6px}
+.railnav button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--celeste);background:#fff;color:var(--blue);cursor:pointer;font-size:16px}
+.railnav button:hover{background:var(--t-celeste)}
+.profiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.profiles .post img{aspect-ratio:9/16;object-fit:cover;object-position:top}
+@media (max-width:900px){.feed,.profiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.feed,.profiles{grid-template-columns:1fr 1fr}.phone{width:150px}}
+</style>
+    <section class="sec" id="redes" aria-labelledby="redes-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>8</b>Sistema de redes sociales</span>
+          <h2 class="h2" id="redes-title">Una voz ordenada<br><span class="accent">para las familias</span></h2>
+          <p class="lead">Carruseles, posteos individuales, plantillas e historias que unifican la comunicación del jardín con su comunidad.</p>
+        </div>
+        <div class="sg" id="rs">
+          <div class="sg__tabs" role="tablist" aria-label="Categorías de piezas de redes"></div>
+          <div class="sg__panel" role="tabpanel">
+            <figure class="sg__main">
+              <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
+              <figcaption><span class="sg__cap"></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
+            </figure>
+            <div class="sg__thumbs"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<style>
+.browser{background:#fff;border-radius:16px;box-shadow:0 18px 40px rgba(24,93,159,.12);overflow:hidden}
+.browser__bar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#eef3f7}
+.browser__bar i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.browser__bar span{flex:1;margin-left:10px;background:#fff;border-radius:999px;font-size:12px;color:#7a838c;padding:4px 12px}
+.browser__view{display:block;aspect-ratio:1400/875;overflow:hidden;border:0;padding:0;width:100%;cursor:zoom-in;background:#fff}
+.browser__view img{width:100%}
+.thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.thumbs button{width:120px;border-radius:10px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:#fff}
+.thumbs button[aria-pressed="true"]{border-color:var(--amarillo)}
+.thumbs img{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%}
+.webgrid{display:grid;grid-template-columns:1.9fr 1fr;gap:24px;align-items:start}
+.mob{background:var(--t-celeste);border-radius:var(--r-md);padding:22px}
+.mob h4{font:800 14px var(--display);color:var(--blue);margin-bottom:14px}
+.mob .rail .phone{width:150px}
+.mob .phone img{border-radius:14px;box-shadow:0 8px 18px rgba(24,93,159,.15);mix-blend-mode:normal}
+@media (max-width:900px){.webgrid{grid-template-columns:1fr}}
+@media (max-width:560px){.thumbs button{width:calc(33% - 7px)}}
+</style>
+    <section class="sec" id="web" aria-labelledby="web-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>9</b>Sistema de página web</span>
+          <h2 class="h2" id="web-title">Página web<br><span class="accent">PC y mobile</span></h2>
+        </div>
+        <div class="sg" id="wb">
+          <div class="sg__tabs" role="tablist" aria-label="Vistas de la página web"></div>
+          <a class="btn sg__live" href="https://jardin-909.vercel.app/#inicio" target="_blank" rel="noopener">Visitar el sitio ↗</a>
+          <div class="sg__panel" role="tabpanel">
+            <figure class="sg__main">
+              <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
+              <figcaption><span class="sg__cap"></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
+            </figure>
+            <div class="sg__thumbs"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<style>
+.cta{padding:80px 0 70px;position:relative}
+.cta__trama{position:absolute;left:0;right:0;top:0;height:300px;z-index:-1;background:url(assets/trama2.svg) 0 0/360px auto repeat-x;opacity:.35;-webkit-mask:linear-gradient(#000 30%,transparent);mask:linear-gradient(#000 30%,transparent)}
+.cta__box{position:relative;background:var(--blue);border-radius:var(--r-lg);color:#fff;padding:54px 44px 44px;min-height:360px}
+.cta__text{max-width:60%;position:relative;z-index:2}
+.cta h2{font:900 clamp(30px,3.6vw,46px)/1.1 var(--display);margin-bottom:26px}
+.cta h2 span{color:var(--celeste)}
+.credits{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px}
+.credits div{font-size:14px;line-height:1.55}
+.credits b{display:block;font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--amarillo);margin-bottom:4px}
+.credits .full{grid-column:span 2}
+.cta__art{position:absolute;right:24px;bottom:0;width:34%;height:100%;pointer-events:none}
+.cta__sun{position:absolute;left:10%;right:18%;top:14%;bottom:0;background:var(--amarillo);border-radius:26px 26px 0 0}
+.cta__sand{position:absolute;left:30%;right:4%;top:24%;bottom:0;background:var(--t-celeste);border-radius:26px 26px 0 0}
+.cta__penguin{position:absolute;right:16%;bottom:22px;height:76%;width:auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.12))}
+.ty{padding:100px 0 70px}
+.ty__head{text-align:center;margin-bottom:25px}
+.ty__pals{display:flex;justify-content:center;align-items:flex-end;gap:22px;margin-bottom:22px}
+.ty__pals img{height:64px;width:auto;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.ty__pals img:nth-child(2){height:84px}
+.ty__pals img:hover{transform:translateY(-8px) rotate(-6deg)}
+.ty__grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:auto auto;gap:16px;max-width:980px;margin:0 auto}
+.ty__card{background:#fff;border-radius:var(--r-md);padding:24px 26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
+.ty__authors{grid-row:span 2}
+.ty__tag{align-self:flex-start;background:var(--t);color:var(--k);font:800 11px var(--display);letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.ty__card p{font:800 17px/1.4 var(--display);color:var(--ink);margin:0}
+.ty__card small{display:block;font:600 13px/1.5 var(--font);color:var(--muted);margin-top:4px}
+.ty__authors ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.ty__authors li{font:800 18px/1.3 var(--display);color:var(--ink);padding:12px 0;border-bottom:1.5px dashed rgba(129,201,239,.6)}
+.ty__authors li:last-child{border:0;padding-bottom:0}
+.ty__grid .ty__card:last-child{grid-column:2/4}
+.ty__date{background:var(--blue);justify-content:center;position:relative;overflow:hidden}.ty__date p{color:#fff;font-size:26px}.ty__date::after{content:"";position:absolute;right:-30px;bottom:-40px;width:200px;height:200px;background:url(assets/trama-tile-white.svg) 0 0/120px;opacity:.14;border-radius:50%}
+@media (max-width:820px){.ty__grid{grid-template-columns:1fr 1fr}.ty__authors{grid-row:auto;grid-column:1/-1}.ty__grid .ty__card:last-child{grid-column:1/-1}}
+@media (max-width:520px){.ty__grid{grid-template-columns:1fr}}
+.ty2{padding:100px 0 70px}
+.ty2__folder{position:relative;background:rgba(129,201,239,.2);border-radius:0 var(--r-lg) var(--r-lg) var(--r-lg);padding:44px 44px 40px;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;margin-top:44px}
+.ty2__tab{position:absolute;left:0;bottom:100%;background:rgba(129,201,239,.2);color:var(--blue);font:800 13px var(--display);letter-spacing:.06em;text-transform:uppercase;padding:14px 26px 10px;border-radius:16px 16px 0 0}
+.ty2__left{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.ty2__left{position:relative}
+.ty2__pg{height:330px;width:auto;align-self:flex-start;margin-left:-6px;transform-origin:50% 100%;animation:pgLook 9s ease-in-out infinite}
+@keyframes pgLook{0%,100%{transform:rotate(0)}10%,18%{transform:rotate(4deg)}40%,50%{transform:rotate(6deg) translateY(-6px)}70%,80%{transform:rotate(3deg)}}
+.ty2__right{position:relative}
+.ty2__peeks{position:absolute;left:-140px;right:0;top:0;bottom:22px;overflow:hidden;z-index:0;pointer-events:none}
+.ty2__peek{position:absolute;left:140px;width:auto;translate:0 0;animation:peekOut 1.4s cubic-bezier(.22,1,.36,1) both,peekIdle 5s ease-in-out infinite;animation-play-state:paused,running}
+.ty2__right.in .ty2__peek{animation-play-state:running,running}
+.ty2__st{top:10px;height:138px;--x:-96px;--r:-8deg;animation-delay:1.6s,0s}
+.ty2__sh{top:calc(49% - 86px);left:236px;height:224px;--x:-162px;--r:38deg;scale:1 -1;transform:rotate(-90deg);animation-delay:.2s,-1.6s}
+.ty2__dl{top:calc(100% - 144px);height:180px;--x:-118px;--r:-6deg;scale:-1 1;animation-delay:.9s,-3.3s}
+@keyframes peekOut{from{translate:0 0}to{translate:var(--x) 0}}
+@keyframes peekIdle{0%,100%{rotate:var(--r)}50%{rotate:calc(var(--r) - 6deg)}}
+.ty2__list{position:relative;z-index:1;margin:0;background:#fff;border-radius:var(--r-md);padding:6px 28px;box-shadow:var(--shadow)}
+.ty2__list>div{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:18px 0;border-bottom:1.5px dashed rgba(129,201,239,.7)}
+.ty2__list>div:last-child{border:0}
+.ty2__list dt{font:800 11.5px/1.6 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#67a1bf}
+.ty2__list dd{margin:0;font:800 16px/1.55 var(--display);color:var(--ink)}
+.ty2__list small{display:block;font:600 13px/1.5 var(--font);color:var(--muted);margin-top:2px}
+@media (max-width:820px){.ty2__folder{grid-template-columns:1fr;padding:30px 22px}.ty2__pg{height:200px}.ty2__list>div{grid-template-columns:1fr;gap:4px}}
+
+.footer{padding:0 0 34px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;font-size:13px;color:#6b7480}
+.footer img{height:44px;width:auto}
+@media (max-width:900px){.cta__box{padding:44px 28px 0}.cta__text{max-width:none}.cta__art{position:relative;right:auto;width:auto;height:300px;margin:28px -28px 0}.cta__sun{left:14%;right:34%}.cta__sand{left:34%;right:10%}.cta__penguin{right:auto;left:50%;transform:translateX(-50%)}}
+@media (max-width:560px){.credits{grid-template-columns:1fr}.credits .full{grid-column:auto}}
+</style>
+    <section class="ty2" id="equipo" aria-labelledby="eq-title">
+      <div class="wrap">
+        <div class="ty2__folder">
+          <div class="ty2__tab">Créditos</div>
+          <div class="ty2__left">
+            <h2 class="h2" id="eq-title">¡Muchas<br><span class="accent">gracias!</span></h2>
+            <img class="ty2__pg" src="assets/penguin.svg" alt="" aria-hidden="true">
+          </div>
+          <div class="ty2__right">
+            <div class="ty2__peeks" aria-hidden="true">
+              <img class="ty2__peek ty2__st" src="assets/star.svg" alt="">
+              <img class="ty2__peek ty2__sh" src="assets/seahorse.svg" alt="">
+              <img class="ty2__peek ty2__dl" src="assets/dolphin.svg" alt="">
+            </div>
+            <dl class="ty2__list">
+            <div><dt>Autoras</dt><dd>Debora L. Alarcón<br>Kareline Fernández Barrios<br>Lucila Y. Ingla<br>Ornella L. Preziuso<br>Yamil S. Voscoboinicov</dd></div>
+            <div><dt>Tutores</dt><dd>Ricardo D. Tomasello<br>María J. Buñol</dd></div>
+            <div><dt>Carrera<br>e institución</dt><dd>Diseño Gráfico<small>Escuela Superior de Arquitectura y Diseño, Universidad de Morón</small></dd></div>
+            <div><dt>Proyecto final<br>de tesis</dt><dd>Diciembre de 2026</dd></div>
+          </dl>
+            </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <img src="assets/logo.svg" alt="Jardín de Infantes N° 909 Malvinas Argentinas, Morón – DGCYE">
+      <span>Comunicación institucional educativa · Proyecto Final de Tesis · Diseño Gráfico, Universidad de Morón · 2026</span>
+    </footer>
+  </main>
+</div>
+
+<style>
+.lightbox{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh;overflow:visible}
+.lightbox::backdrop{background:rgba(14,38,66,.82)}
+.lightbox figure{background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;width:min-content;margin:0 auto}
+.lightbox img{display:block;max-height:78vh;max-width:min(1100px,94vw);width:auto;height:auto}
+.lightbox figcaption{min-width:100%;padding:12px 18px;font:700 14px var(--font);color:var(--ink);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.lb-btn{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--blue);font-size:18px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.lb-btn:hover{background:var(--t-celeste)}
+.lb-close{position:absolute;right:-10px;top:-14px}
+.lb-prev,.lb-next{position:absolute;top:45%}
+.lb-prev{left:-22px}.lb-next{right:-22px}
+@media (max-width:640px){.lb-prev{left:4px}.lb-next{right:4px}.lb-close{right:4px;top:4px}}
+</style>
+<dialog class="lightbox" id="lb" aria-label="Imagen ampliada">
+  <figure><img id="lb-img" src="" alt=""><figcaption><span id="lb-cap"></span><span id="lb-count" style="color:#7a838c;font-weight:600;white-space:nowrap"></span></figcaption></figure>
+  <button class="lb-btn lb-close" type="button" aria-label="Cerrar">✕</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Anterior">←</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Siguiente">→</button>
+</dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// tarjeta Caso de estudio: su borde inferior coincide con el del bloque del título
+{
+const frame=document.querySelector('.hero__frame'),notch=frame&&frame.querySelector('.hero__notch'),card=frame&&frame.querySelector('.hero__card');
+if(card&&notch){const fit=()=>{const h=notch.offsetHeight-1-card.offsetTop;if(h>0)card.style.setProperty('--case-h',h+'px')};
+const caseRO=new ResizeObserver(fit);caseRO.observe(notch);caseRO.observe(frame);document.fonts&&document.fonts.ready.then(fit);}
+}
+// sin animación de la ola si el sistema pide reducir movimiento
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.crit-wave animate').forEach(a=>a.remove());
+// hallazgos: cada uno empieza cerrado en un cofre; el primer toque lo abre, el siguiente lo amplía
+document.addEventListener('click',e=>{const f=e.target.closest('.find.is-closed');if(!f)return;e.preventDefault();e.stopPropagation();
+  f.classList.replace('is-closed','is-open');f.setAttribute('aria-label',f.dataset.cap+' (ver en grande)');},true);
+// menú móvil
+const nav=$('#nav'),burger=nav.querySelector('.burger');
+const closeNav=()=>{nav.classList.remove('is-open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Abrir menú')};
+burger.addEventListener('click',()=>{const o=nav.classList.toggle('is-open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')});
+document.querySelectorAll('#mobile-menu a').forEach(a=>a.addEventListener('click',closeNav));
+
+// criterios
+const crit=['Comprensión','Jerarquización','Legibilidad','Síntesis','Orientación y autonomía','Adecuación','Coherencia visual','Accesibilidad e inclusión'];
+const ys=[44,24,10,2,2,12,26,42];
+$('#criteria').innerHTML=crit.map((c,i)=>`<li class="act__item" style="transform:translateY(${ys[i]}px)"><span class="act__icon" style="color:${['#185d9f','#8f77bf','#569184','#e49a1d'][i%4]}">${String(i+1).padStart(2,'0')}</span>${esc(c)}</li>`).join('');
+
+// paleta
+const pal=['#185d9f','#81c9ef','#f3af3d','#d5aaf0','#ffa190','#7ad0be','#f7f1e7','#8f77bf','#569184','#67a1bf'];
+const palette=[
+ ['Primarios',84,[['#185d9f','85,42,0,38','24, 93, 159','647 C'],['#f3af3d','0,28,75,5','243, 175, 61','143 C'],['#81c9ef','46,16,0,6','129, 201, 239','2905 C']]],
+ ['Secundarios',64,[['#f7f1e7','4,5,11,0','247, 241, 231','P 1-9 C'],['#ffa190','0,48,38,0','255, 161, 144','P 55-2 C'],['#7ad0be','41,0,9,18','122, 208, 190','6373 C'],['#d5aaf0','25,38,0,0','213, 170, 240','P 88-3 C']]],
+ ['Terciarios',48,[['#67a1bf','46,16,0,31','95, 148, 176','2207 C'],['#569184','41,0,9,43','86, 145, 132','2462 C'],['#8f77bf','25,38,0,25','143, 119, 191','3575 C']]]];
+$('#swatches').innerHTML=palette.map(([g,h,cs])=>`<div class="sw-group"><h5>${g}</h5><div class="sw-row">${cs.map(([hex,cmyk,rgb,pan])=>`<div class="sw" style="--c:${hex};${['#185d9f','#67a1bf','#569184','#8f77bf'].includes(hex)?'--t:#fff':''}"><div><b>${hex}</b><em>Pantone ${pan}</em></div><small>CMYK ${cmyk} · RGB ${rgb}</small></div>`).join('')}</div></div>`).join('');
+
+// barras de porcentaje
+{const bars=document.querySelectorAll('.bar');const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const b=e.target;io.unobserve(b);b.classList.add('in');
+ const n=b.querySelector('b[data-v]');if(!n||rm)return;const v=+n.dataset.v,d=1800,del=b.previousElementSibling&&b.previousElementSibling.classList.contains('bar')?250:0,t0=performance.now()+del;
+ n.textContent='0 %';const step=t=>{const k=Math.min(1,Math.max(0,(t-t0)/d)),e2=1-Math.pow(1-k,4);n.textContent=Math.round(v*e2)+' %';if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+ bars.forEach(b=>io.observe(b))}
+// créditos: animales asoman al entrar en pantalla
+{const r=document.querySelector('.ty2__right');if(r){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){r.classList.add('in');io.disconnect()}},{threshold:.35});io.observe(r)}}
+// señalética
+const sen=[
+ ['plano','mapas','Plano del lugar · Mapa del jardín','var(--blue)'],
+ ['bienvenida','senal','Cartel de bienvenida','var(--blue)'],
+ ['direcciones','senal','Señalética de direcciones','var(--blue)'],
+ ['territorio-puerto','senal','Territorios · Puerto sustentable','var(--verde-d)'],
+ ['territorio-mareas','senal','Territorios · Mareas creativas','var(--celeste-d)'],
+ ['territorio-muelle','senal','Territorios · Muelle de juegos','var(--amarillo-d)'],
+ ['territorio-faro','senal','Territorios · Faro de historias','var(--coral)'],
+ ['puertas','senal','Carteles de puerta · Espacios comunes','var(--blue)'],
+ ['banos','senal','Carteles de baño','var(--blue)'],
+ ['entrada-lila','senal','Cartel de entrada · Salita Lila','var(--lila-d)'],
+ ['entrada-celeste','senal','Cartel de entrada · Salita Celeste','var(--celeste-d)'],
+ ['entrada-verde','senal','Cartel de entrada · Salita Verde','var(--verde-d)'],
+ ['sala-lila','murales','Interior de la sala · Salita Lila','var(--lila-d)'],
+ ['sala-celeste','murales','Interior de la sala · Salita Celeste','var(--celeste-d)'],
+ ['sala-verde','murales','Interior de la sala · Salita Verde','var(--verde-d)']];
+const cats=[['mapas','Mapa','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['senal','Señalética','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['murales','Gráfica ambiental y murales','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184']];
+const viewer=(root,items,cats,src)=>{const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
+tabs.innerHTML=cats.map(([k,n,tb,pb,tc],i)=>`<button class="sg__tab" role="tab" type="button" data-k="${k}" aria-selected="${i===0}" style="--tb:${tb};--tc:${tc}">${esc(n)} <i>${items.filter(x=>x[1]===k).length}</i></button>`).join('');
+const pick=i=>{ci=(i+cur.length)%cur.length;const [f,,cap]=cur[ci];const v=q('.sg__view'),im=v.querySelector('img');
+  im.src=src(f);im.alt=cap;v.dataset.full=im.src;v.dataset.cap=cap;q('.sg__cap').textContent=cap;
+  q('.sg__count').textContent=`${String(ci+1).padStart(2,'0')} / ${String(cur.length).padStart(2,'0')}`;
+  thumbs.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',k===ci));
+  const ds=cur.length>1;q('.sg__prev').hidden=!ds;q('.sg__next').hidden=!ds;thumbs.hidden=!ds;};
+const showCat=k=>{const c=cats.find(x=>x[0]===k);cur=items.filter(x=>x[1]===k);
+  tabs.querySelectorAll('.sg__tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.k===k));
+  root.dataset.cat=k;root.style.setProperty('--pb',c[3]);root.style.setProperty('--tc',c[4]);
+  thumbs.innerHTML=cur.map(([f,,cap],i)=>`<button type="button" data-i="${i}" aria-label="${esc(cap)}"><img src="${src(f)}" alt="" loading="lazy"></button>`).join('');pick(0);};
+tabs.addEventListener('click',e=>{const t=e.target.closest('.sg__tab');if(t)showCat(t.dataset.k)});
+thumbs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
+q('.sg__prev').addEventListener('click',()=>pick(ci-1));q('.sg__next').addEventListener('click',()=>pick(ci+1));
+showCat(cats[0][0]);};
+viewer($('#sg'),sen,cats,f=>`assets/s-${f}.jpg`);
+
+
+// redes
+const red=[
+ ...[[135,'Carrusel · Descubrir, explorar, compartir'],[136,'Carrusel · Sala Lila'],[137,'Carrusel · Sala Celeste'],[138,'Carrusel · Sala Verde']].map(([f,c])=>[f,'car',c]),
+ ...[[139,'Posteo · ¡Qué bueno encontrarnos!'],[140,'Posteo · Muelle de juegos'],[141,'Posteo · Faro de historias'],[142,'Posteo · Mareas creativas'],[143,'Posteo · Muelle de juegos'],[144,'Posteo · Puerto sustentable'],[145,'Posteo · Las 3 R'],[149,'Posteo · Día del respeto a la diversidad cultural'],[150,'Posteo · Inscripciones 2027'],[146,'Plantilla · Título del aviso'],[147,'Plantilla · Título del evento'],[148,'Plantilla · Efeméride']].map(([f,c])=>[f,'pos',c]),
+ ...[[151,'Historia · Aviso importante'],[152,'Historia · Reunión de familias'],[153,'Historia · Inscripciones abiertas'],[154,'Historia · Mirá lo que creamos (Sala Lila)'],[155,'Historia · Mirá lo que creamos (Sala Celeste)'],[156,'Historia · Mirá lo que creamos (Sala Verde)'],[157,'Historia · Inscripciones 2027']].map(([f,c])=>[f,'his',c]),
+ ...[[158,'Perfil de Instagram · modo claro'],[159,'Vista del feed · modo claro'],[161,'Perfil de Instagram · modo oscuro'],[162,'Vista del feed · modo oscuro']].map(([f,c])=>[f,'fee',c])];
+viewer($('#rs'),red,[['car','Carruseles','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['pos','Posteos individuales','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['his','Historias','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184'],['fee','Vista del feed','rgba(255,161,144,.2)','rgba(255,161,144,.2)','#e07f6c']],f=>`assets/r${f}.jpg`);
+
+// web
+viewer($('#wb'),[
+ ...[[203,'Inicio'],[204,'Nuestras salas'],[205,'Aprender jugando'],[206,'Contacto']].map(([f,c])=>[f,'pc','Vista escritorio · '+c]),
+ ...[[198,'Inicio'],[199,'Nuestro jardín'],[200,'Nuestras salas'],[201,'Aprender jugando'],[202,'Información para las familias']].map(([f,c])=>[f,'mob','Vista celular · '+c])],
+ [['pc','PC','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['mob','Mobile','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf']],f=>`assets/w${f}.jpg`);
+
+// rails
+document.querySelectorAll('.railnav button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rail);r.scrollBy({left:+b.dataset.dir*r.clientWidth*.8,behavior:'smooth'})}));
+
+// lightbox
+const lb=$('#lb'),li=$('#lb-img'),lc=$('#lb-cap'),ln=$('#lb-count');let group=[],idx=0;
+const show=i=>{idx=(i+group.length)%group.length;const b=group[idx];li.src=b.dataset.full;li.alt=b.dataset.cap;lc.textContent=b.dataset.cap;ln.textContent=group.length>1?`${idx+1} / ${group.length}`:''};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-full]');if(!b||lb.contains(b))return;
+  const box=b.closest('.gallery,.feed,.rail,.finds,.profiles')||b;group=[...box.querySelectorAll('[data-full]')].filter(x=>!x.hidden);if(!group.length)group=[b];
+  show(group.indexOf(b));try{lb.showModal()}catch(_){lb.setAttribute('open','')}});
+lb.querySelector('.lb-close').addEventListener('click',()=>lb.close());
+lb.querySelector('.lb-prev').addEventListener('click',()=>show(idx-1));
+lb.querySelector('.lb-next').addEventListener('click',()=>show(idx+1));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('is-open')){closeNav();burger.focus()}});
+}
+</script>
+<style>
+/* Burbujas al hacer clic: partículas pequeñas que rodean el elemento y se elevan */
+.bub-layer{position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden}
+.bub{position:absolute;border-radius:50%;will-change:transform,opacity;
+  background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.95) 0 14%,rgba(255,255,255,.25) 30%,color-mix(in srgb,var(--b) 35%,transparent) 62%,color-mix(in srgb,var(--b) 80%,transparent) 100%);
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--b) 85%,#fff 0%),0 0 4px color-mix(in srgb,var(--b) 40%,transparent)}
+.bub--solid{background:var(--b);box-shadow:none}
+</style>
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const colors=['#81c9ef','#67a1bf','#d5aaf0','#8f77bf','#7ad0be','#ffa190','#f3af3d','#185d9f'];
+let layer=null;
+const R=(a,b)=>a+Math.random()*(b-a);
+function burst(el){
+  if(reduce.matches||!el.getBoundingClientRect)return;
+  if(!layer){layer=document.createElement('div');layer.className='bub-layer';layer.setAttribute('aria-hidden','true');document.body.appendChild(layer)}
+  const r=el.getBoundingClientRect(); if(!r.width&&!r.height)return;
+  const cx=r.left+r.width/2, cy=r.top+r.height/2, pad=4;
+  const per=2*(r.width+r.height), n=Math.round(Math.min(26,Math.max(12,per/22)));
+  for(let i=0;i<n;i++){
+    // punto al azar sobre el contorno del elemento
+    let t=Math.random()*per,x,y;
+    if(t<r.width){x=r.left+t;y=r.top-pad}
+    else if((t-=r.width)<r.height){x=r.right+pad;y=r.top+t}
+    else if((t-=r.height)<r.width){x=r.right-t;y=r.bottom+pad}
+    else{t-=r.width;x=r.left-pad;y=r.bottom-t}
+    const s=R(4,10), solid=Math.random()<.3, b=document.createElement('span');
+    b.className='bub'+(solid?' bub--solid':'');
+    b.style.cssText=`left:${x-s/2}px;top:${y-s/2}px;width:${s}px;height:${s}px;--b:${colors[i%colors.length]}`;
+    layer.appendChild(b);
+    // dirección hacia afuera desde el centro, con deriva hacia arriba y bamboleo
+    let dx=x-cx, dy=y-cy; const len=Math.hypot(dx,dy)||1; dx/=len; dy/=len;
+    const dist=R(10,34), rise=R(10,30), wob=R(-8,8), dur=R(900,1600), delay=R(0,220);
+    const ex=dx*dist, ey=dy*dist*.7-rise;
+    b.animate([
+      {transform:'translate(0,0) scale(.2)',opacity:0},
+      {transform:`translate(${ex*.35+wob}px,${ey*.35}px) scale(1)`,opacity:1,offset:.25},
+      {transform:`translate(${ex*.7-wob}px,${ey*.7}px) scale(.95)`,opacity:.85,offset:.65},
+      {transform:`translate(${ex+wob*.5}px,${ey}px) scale(${solid?.4:1.25})`,opacity:0}
+    ],{duration:dur,delay,easing:'cubic-bezier(.2,.7,.3,1)',fill:'both'}).onfinish=()=>b.remove();
+  }
+}
+document.addEventListener('click',e=>{
+  const el=e.target.closest('a,button,[role="button"],summary,label,.chip,.pill,[data-full]');
+  if(el&&!el.closest('dialog'))burst(el);
+},true);
+}
+</script>
+</body>
+</html>
