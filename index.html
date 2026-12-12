@@ -66,8 +66,8 @@ section{position:relative}
 .logo{flex:none;display:flex;align-items:center;height:48px}
 .logo img{height:48px;width:auto}
 .nav__bar{flex:1;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;border-radius:999px;padding:0 18px;min-height:42px;box-shadow:var(--shadow)}
-.nav__links{flex:1;display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#5d6670}
-.nav__links a{white-space:nowrap;padding:10px 0;transition:color .2s}.nav__links a b{flex:none}.nav__links a b{font-weight:800;color:var(--amarillo-d);}.mobile-menu a b{color:var(--amarillo-d)}
+.nav__links{flex:1;display:flex;justify-content:space-between;gap:0;font-size:12.4px;color:#5d6670}
+.nav__links a{white-space:nowrap;padding:10px 0;transition:color .2s;position:relative;flex:none}.nav__links i{flex:none;align-self:center;width:3px;height:3px;border-radius:50%;background:var(--amarillo);opacity:.8}.nav__links a b{flex:none}.nav__links a b{font-weight:800;color:var(--amarillo-d);}.mobile-menu a b{color:var(--amarillo-d)}
 .nav__links a:hover,.nav__links a:focus-visible{color:var(--blue)}
 .nav__meta{display:none;gap:6px;align-items:center;font-size:12.5px;color:#3d4752;white-space:nowrap;border-left:1.5px solid #e6edf3;padding-left:24px;align-self:stretch}
 .nav .btn{flex:none;min-height:42px;padding:0 24px;font-size:12px;text-transform:none;letter-spacing:.01em}
@@ -93,14 +93,14 @@ section{position:relative}
         <nav class="nav" id="nav" aria-label="Navegación principal">
           <div class="nav__bar">
             <div class="nav__links">
-              <a href="#tema">Tema</a>
-              <a href="#referencia">Marco referencial</a>
-              <a href="#marco">Marco teórico</a>
-              <a href="#diagnostico">Diagnóstico</a>
-              <a href="#partido">Partido conceptual</a>
-              <a href="#marca">Rediseño</a>
-              <a href="#senaletica">Señalética</a>
-              <a href="#redes">Redes sociales</a>
+              <a href="#tema">Tema</a><i aria-hidden="true"></i>
+              <a href="#referencia">Marco referencial</a><i aria-hidden="true"></i>
+              <a href="#marco">Marco teórico</a><i aria-hidden="true"></i>
+              <a href="#diagnostico">Diagnóstico</a><i aria-hidden="true"></i>
+              <a href="#partido">Partido conceptual</a><i aria-hidden="true"></i>
+              <a href="#marca">Rediseño</a><i aria-hidden="true"></i>
+              <a href="#senaletica">Señalética</a><i aria-hidden="true"></i>
+              <a href="#redes">Redes sociales</a><i aria-hidden="true"></i>
               <a href="#web">Página web</a>
             </div>
             <div class="nav__meta"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.9V17h2V9z" fill="#f3af3d"/><path d="M5 13.2v4L12 21l7-3.8v-4L12 17z" fill="#185d9f"/></svg>Universidad de Morón · ESAyD</div>
