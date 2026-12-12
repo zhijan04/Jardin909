@@ -626,7 +626,7 @@ section{position:relative}
 .sg__tool[aria-pressed=true]{background:var(--blue);color:#fff}
 .sg__ficha{position:absolute;inset:0;display:grid;place-items:center;background:rgba(247,241,231,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:fxIn .35s ease both}
 .sg__ficha[hidden]{display:none}
-.sg__view img.is-mk{animation:fxIn .35s ease both,fxUp .45s cubic-bezier(.22,1,.36,1) both}
+.fx__mk{position:absolute;inset:0;margin:auto;max-width:92%;max-height:90%;width:auto;height:auto;display:block;border-radius:10px;box-shadow:var(--shadow);animation:fxUp .45s cubic-bezier(.22,1,.36,1) both}
 @keyframes fxIn{from{opacity:0}to{opacity:1}}
 .fx{position:relative;width:min(520px,86%);margin-top:30px;animation:fxUp .45s cubic-bezier(.22,1,.36,1) both}
 @keyframes fxUp{from{transform:translateY(14px)}to{transform:none}}
@@ -935,11 +935,11 @@ tabs.innerHTML=cats.map(([k,n,tb,pb,tc],i)=>`<button class="sg__tab" role="tab" 
 let mode='pieza';
 const tools=q('.sg__tools'),ficha=q('.sg__ficha');
 const render=()=>{const [f,,cap,meta]=cur[ci];const v=q('.sg__view'),im=v.querySelector('img');
-  const file=meta&&mode==='mock'?meta.m:f,c=meta&&mode==='mock'?cap+' · Mockup en Instagram':cap;
-  im.src=src(file);im.alt=c;im.classList.remove('is-mk');if(meta&&mode==='mock'){void im.offsetWidth;im.classList.add('is-mk')}v.dataset.full=im.src;v.dataset.cap=c;q('.sg__cap').textContent=cap;
+  const file=f,c=cap;
+  im.src=src(file);im.alt=c;v.dataset.full=im.src;v.dataset.cap=c;q('.sg__cap').textContent=cap;
   root.dataset.mode=meta?mode:'pieza';
   if(tools){tools.hidden=!meta;tools.querySelectorAll('.sg__tool').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.mode===mode);if(b.dataset.mode==='mock')b.hidden=!(meta&&meta.m)})}
-  if(ficha){ficha.hidden=!(meta&&mode==='ficha');if(meta)ficha.innerHTML=`<div class="fx"><span class="fx__tab">Ficha técnica</span><table class="fx__t"><tbody>${[['Pieza',meta.pieza],['Medida',meta.medida],['Escala',meta.escala]].map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</tbody></table></div>`}};
+  if(ficha){ficha.hidden=!(meta&&(mode==='ficha'||mode==='mock'));if(meta&&mode==='mock')ficha.innerHTML=`<img class="fx__mk" src="${src(meta.m)}" alt="${esc(cap)} · Mockup en Instagram">`;else if(meta)ficha.innerHTML=`<div class="fx"><span class="fx__tab">Ficha técnica</span><table class="fx__t"><tbody>${[['Pieza',meta.pieza],['Medida',meta.medida],['Escala',meta.escala]].map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</tbody></table></div>`}};
 if(tools)tools.addEventListener('click',e=>{const b=e.target.closest('.sg__tool');if(!b)return;mode=mode===b.dataset.mode?'pieza':b.dataset.mode;render()});
 const pick=i=>{ci=(i+cur.length)%cur.length;const cap=cur[ci][2];mode='pieza';render();
   q('.sg__count').textContent=`${String(ci+1).padStart(2,'0')} / ${String(cur.length).padStart(2,'0')}`;
