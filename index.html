@@ -932,7 +932,7 @@ const sen=[
  ['sala-lila','murales','Interior de la sala · Salita Lila','var(--lila-d)'],
  ['sala-celeste','murales','Interior de la sala · Salita Celeste','var(--celeste-d)'],
  ['sala-verde','murales','Interior de la sala · Salita Verde','var(--verde-d)']];
-const cats=[['mapas','Mapa','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['senal','Señalética','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['murales','Gráfica ambiental y murales','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184'],['afi','Afiches','rgba(243,175,61,.2)','rgba(243,175,61,.2)','#c98a1e']];
+const cats=[['mapas','Mapa','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['senal','Señalética','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['murales','Gráfica ambiental y murales','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184'],['afi','Afiches','rgba(255,161,144,.2)','rgba(255,161,144,.2)','#e07f6c']];
 const viewer=(root,items,cats,src)=>{const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
 tabs.innerHTML=cats.map(([k,n,tb,pb,tc],i)=>`<button class="sg__tab" role="tab" type="button" data-k="${k}" aria-selected="${i===0}" style="--tb:${tb};--tc:${tc}">${esc(n)} <i>${items.filter(x=>x[1]===k).length}</i></button>`).join('');
 let mode='pieza';
