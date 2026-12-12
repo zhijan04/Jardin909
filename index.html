@@ -633,7 +633,7 @@ section{position:relative}
 .fx__tab{position:absolute;left:0;bottom:100%;background:var(--pb);color:var(--blue);font:800 12px var(--display);letter-spacing:.06em;text-transform:uppercase;padding:11px 20px 8px;border-radius:14px 14px 0 0}
 .fx__t{width:100%;border-collapse:separate;border-spacing:0;background:var(--pb);border-radius:0 var(--r-md) var(--r-md) var(--r-md);padding:14px}
 .fx__t tbody{display:block;background:#fff;border-radius:14px;padding:4px 22px;box-shadow:var(--shadow)}
-.fx__t tr{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1.5px dashed rgba(129,201,239,.7)}
+.fx__t tr{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 0;border-bottom:1.5px dashed rgba(129,201,239,.7)}
 .fx__t tr:last-child{border:0}
 .fx__t th{text-align:left;font:800 11.5px/1.7 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--tc)}
 .fx__t td{font:400 16px/1.4 var(--display);color:var(--ink)}
@@ -653,7 +653,7 @@ section{position:relative}
 .sg__thumbs button[aria-current="true"]{border-color:var(--tc)}
 .sg__thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
 #rs .sg__thumbs button{width:96px}#rs .sg__thumbs img{aspect-ratio:4/5;object-position:top}
-#rs .sg__view{background:#fff}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
+#rs .sg__view{background:#fff}#sg[data-cat=afi] .sg__view{background:#fff}#sg[data-cat=afi] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
 @media (max-width:640px){.sg__panel{padding:12px}.sg__thumbs button{width:110px}.sg__main figcaption{flex-direction:column;align-items:flex-start}}
 @media (max-width:900px){.gallery{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.gallery{grid-template-columns:1fr}}
@@ -669,8 +669,11 @@ section{position:relative}
           <div class="sg__tabs" role="tablist" aria-label="Categorías de piezas"></div>
           <div class="sg__panel" role="tabpanel">
             <figure class="sg__main">
-              <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
-              <figcaption><span class="sg__cap"></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
+              <div class="sg__stage">
+                <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
+                <div class="sg__ficha" hidden></div>
+              </div>
+              <figcaption><span class="sg__cap"></span><span class="sg__tools" hidden><button type="button" class="sg__tool" data-mode="mock" aria-pressed="false">Mockup</button><button type="button" class="sg__tool" data-mode="ficha" aria-pressed="false">Ficha técnica</button></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
             </figure>
             <div class="sg__thumbs"></div>
           </div>
@@ -929,17 +932,17 @@ const sen=[
  ['sala-lila','murales','Interior de la sala · Salita Lila','var(--lila-d)'],
  ['sala-celeste','murales','Interior de la sala · Salita Celeste','var(--celeste-d)'],
  ['sala-verde','murales','Interior de la sala · Salita Verde','var(--verde-d)']];
-const cats=[['mapas','Mapa','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['senal','Señalética','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['murales','Gráfica ambiental y murales','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184']];
+const cats=[['mapas','Mapa','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['senal','Señalética','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['murales','Gráfica ambiental y murales','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184'],['afi','Afiches','rgba(243,175,61,.2)','rgba(243,175,61,.2)','#c98a1e']];
 const viewer=(root,items,cats,src)=>{const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
 tabs.innerHTML=cats.map(([k,n,tb,pb,tc],i)=>`<button class="sg__tab" role="tab" type="button" data-k="${k}" aria-selected="${i===0}" style="--tb:${tb};--tc:${tc}">${esc(n)} <i>${items.filter(x=>x[1]===k).length}</i></button>`).join('');
 let mode='pieza';
 const tools=q('.sg__tools'),ficha=q('.sg__ficha');
-const render=()=>{const [f,,cap,meta]=cur[ci];const v=q('.sg__view'),im=v.querySelector('img');
+const render=()=>{const [f,,cap,m4]=cur[ci],meta=m4&&typeof m4==='object'?m4:null;const v=q('.sg__view'),im=v.querySelector('img');
   const file=f,c=cap;
   im.src=src(file);im.alt=c;v.dataset.full=im.src;v.dataset.cap=c;q('.sg__cap').textContent=cap;
   root.dataset.mode=meta?mode:'pieza';
   if(tools){tools.hidden=!meta;tools.querySelectorAll('.sg__tool').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.mode===mode);if(b.dataset.mode==='mock')b.hidden=!(meta&&meta.m)})}
-  if(ficha){ficha.hidden=!(meta&&(mode==='ficha'||mode==='mock'));if(meta&&mode==='mock')ficha.innerHTML=`<img class="fx__mk" src="${src(meta.m)}" alt="${esc(cap)} · Mockup en Instagram">`;else if(meta)ficha.innerHTML=`<div class="fx"><span class="fx__tab">Ficha técnica</span><table class="fx__t"><tbody>${[['Pieza',meta.pieza],['Medida',meta.medida],['Escala',meta.escala]].map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</tbody></table></div>`}};
+  if(ficha){ficha.hidden=!(meta&&(mode==='ficha'||mode==='mock'));if(meta&&mode==='mock')ficha.innerHTML=`<img class="fx__mk" src="${src(meta.m)}" alt="${esc(cap)} · Mockup en Instagram">`;else if(meta)ficha.innerHTML=`<div class="fx"><span class="fx__tab">Ficha técnica</span><table class="fx__t"><tbody>${(meta.rows||[['Pieza',meta.pieza],['Medida',meta.medida],['Escala',meta.escala]]).map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</tbody></table></div>`}};
 if(tools)tools.addEventListener('click',e=>{const b=e.target.closest('.sg__tool');if(!b)return;mode=mode===b.dataset.mode?'pieza':b.dataset.mode;render()});
 const pick=i=>{ci=(i+cur.length)%cur.length;const cap=cur[ci][2];mode='pieza';render();
   q('.sg__count').textContent=`${String(ci+1).padStart(2,'0')} / ${String(cur.length).padStart(2,'0')}`;
@@ -953,7 +956,9 @@ tabs.addEventListener('click',e=>{const t=e.target.closest('.sg__tab');if(t)show
 thumbs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
 q('.sg__prev').addEventListener('click',()=>pick(ci-1));q('.sg__next').addEventListener('click',()=>pick(ci+1));
 showCat(cats[0][0]);};
-viewer($('#sg'),sen,cats,f=>`assets/s-${f}.jpg`);
+sen.push(...[['insc','Inscripciones 2027','Lona','Impresión digital sobre lona'],['menu','Menú semanal','Lona','Impresión digital sobre lona'],['3r','Las 3 «R»','Vinilo autoadhesivo + laminado mate','Impresión látex / ecosolvente']]
+  .map(([k,n,sop,met],i,a)=>[`af-${k}-p`,'afi',`Afiche ${i+1}/${a.length} · ${n}`,{m:`af-${k}-m`,rows:[['Pieza',`Afiche «${n}»`],['Medidas','29,7 × 42 cm (A3)'],['Soporte',sop],['Método de impresión',met],['Escala','1:1']]}]));
+viewer($('#sg'),sen,cats,f=>f.startsWith('af-')?`assets/${f}.jpg`:`assets/s-${f}.jpg`);
 
 
 // redes
