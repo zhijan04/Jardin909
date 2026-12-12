@@ -654,7 +654,7 @@ section{position:relative}
 .sg__thumbs button[aria-current="true"]{border-color:var(--tc)}
 .sg__thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
 #rs .sg__thumbs button{width:96px}#rs .sg__thumbs img{aspect-ratio:4/5;object-position:top}
-#rs .sg__view{background:#fff}#sg[data-cat=afi] .sg__view,#sg[data-cat=mapas] .sg__view{background:#fff}#sg[data-cat=afi] .sg__view img,#sg[data-cat=mapas] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=mapas] .sg__thumbs button{width:84px}#sg[data-cat=mapas] .sg__thumbs img{aspect-ratio:3/4}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
+#rs .sg__view{background:#fff}#sg[data-cat=afi] .sg__view,#sg[data-cat=mapas] .sg__view,#sg[data-cat=senal] .sg__view{background:#fff}#sg[data-cat=senal] .sg__view img{padding:18px 0}#sg[data-cat=afi] .sg__view img,#sg[data-cat=mapas] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=mapas] .sg__thumbs button{width:84px}#sg[data-cat=mapas] .sg__thumbs img{aspect-ratio:3/4}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
 @media (max-width:640px){.sg__panel{padding:12px}.sg__thumbs button{width:110px}.sg__main figcaption{flex-direction:column;align-items:flex-start}}
 @media (max-width:900px){.gallery{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.gallery{grid-template-columns:1fr}}
@@ -918,7 +918,8 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 {const r=document.querySelector('.ty2__right');if(r){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){r.classList.add('in');io.disconnect()}},{threshold:.35});io.observe(r)}}
 // señalética
 const sen=[
- ['af-mapa-p','mapas','Plano del lugar · Mapa del jardín',{m:'af-mapa-m',rows:[['Pieza','Plano del lugar'],['Medida','54 × 59,4 cm'],['Soporte','Placa PVC espumado 3 mm 122 × 244 cm · Sintra blanco'],['Método de impresión','Vinilo autoadhesivo (látex / ecosolvente) + laminado mate']]}]];
+ ['af-mapa-p','mapas','Plano del lugar · Mapa del jardín',{m:'af-mapa-m',rows:[['Pieza','Plano del lugar'],['Medida','54 × 59,4 cm'],['Soporte','Placa PVC espumado 3 mm 122 × 244 cm · Sintra blanco'],['Método de impresión','Vinilo autoadhesivo (látex / ecosolvente) + laminado mate']]}],
+ ['se-manos-p','senal','Cartel de baño · Lavarse las manos',{m:'se-manos-m',rows:[['Pieza','Cartel de baño (Lavarse las manos)'],['Medida','22 × 12 cm'],['Soporte','Placa PVC espumado 3 mm 122 × 244 cm · Sintra blanco'],['Método de impresión','Vinilo autoadhesivo (látex / ecosolvente) + laminado mate']]}]];
 const cats=[['mapas','Mapa','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['senal','Señalética','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['murales','Gráfica ambiental y murales','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184'],['afi','Afiches','rgba(255,161,144,.2)','rgba(255,161,144,.2)','#e07f6c']];
 const viewer=(root,items,cats,src)=>{const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
 tabs.innerHTML=cats.map(([k,n,tb,pb,tc],i)=>`<button class="sg__tab" role="tab" type="button" data-k="${k}" aria-selected="${i===0}" style="--tb:${tb};--tc:${tc}">${esc(n)} <i>${items.filter(x=>x[1]===k).length}</i></button>`).join('');
@@ -945,7 +946,7 @@ q('.sg__prev').addEventListener('click',()=>pick(ci-1));q('.sg__next').addEventL
 showCat(cats[0][0]);};
 sen.push(...[['insc','Inscripciones 2027','Lona','Impresión digital sobre lona'],['menu','Menú semanal','Lona','Impresión digital sobre lona'],['3r','Las 3 «R»','Vinilo autoadhesivo + laminado mate','Impresión látex / ecosolvente']]
   .map(([k,n,sop,met],i,a)=>[`af-${k}-p`,'afi',`Afiche ${i+1}/${a.length} · ${n}`,{m:`af-${k}-m`,rows:[['Pieza',`Afiche «${n}»`],['Medidas','29,7 × 42 cm (A3)'],['Soporte',sop],['Método de impresión',met],['Escala','1:1']]}]));
-viewer($('#sg'),sen,cats,f=>f.startsWith('af-')?`assets/${f}.jpg`:`assets/s-${f}.jpg`);
+viewer($('#sg'),sen,cats,f=>/^(af|se)-/.test(f)?`assets/${f}.jpg`:`assets/s-${f}.jpg`);
 
 
 // redes
