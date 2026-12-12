@@ -40,6 +40,18 @@ section{position:relative}
 .surface{position:relative;z-index:1;max-width:1220px;margin:0 auto;background:var(--arena);border-radius:30px 30px 0 0;overflow:hidden;isolation:isolate}
 .wrap{max-width:1000px;margin:0 auto;padding:0 40px;position:relative}
 .sec{padding:20px 0 80px}
+/* pantalla completa por sección (como el manual de Balton): cada sección ocupa el alto de la ventana y el scroll encaja de a una */
+@media (min-width:901px) and (min-height:620px){
+  html{scroll-snap-type:y mandatory}
+  .header{scroll-snap-align:start}
+  .hero{min-height:calc(100svh - var(--hh,64px));display:flex;flex-direction:column;justify-content:center}
+  .hero>*,.sec>*,.criteria>*,.ty2>*{width:100%}
+  .sec,.criteria,.ty2{min-height:100svh;display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start;scroll-snap-stop:always}
+  .footer{scroll-snap-align:end}
+  .sec{padding:32px 0 32px}
+  .sg__view img{max-height:max(300px,calc(100svh - 590px))}
+}
+
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:800 12px var(--display);color:var(--blue);background:#fff;border-radius:999px;padding:6px 14px 6px 8px;margin-bottom:30px;box-shadow:var(--shadow)}
 .eyebrow b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--amarillo);color:#2a2010;font-size:11px}
 .h2{font:800 clamp(26px,3vw,38px)/1.15 var(--display);color:var(--ink);text-wrap:balance}
