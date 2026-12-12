@@ -654,7 +654,7 @@ section{position:relative}
 .sg__thumbs button[aria-current="true"]{border-color:var(--tc)}
 .sg__thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
 #rs .sg__thumbs button{width:96px}#rs .sg__thumbs img{aspect-ratio:4/5;object-position:top}
-#rs .sg__view{background:#fff}#sg[data-cat=afi] .sg__view,#sg[data-cat=mapas] .sg__view,#sg[data-cat=senal] .sg__view,#sg[data-cat=celeste] .sg__view,#sg[data-cat=verde] .sg__view,#sg[data-cat=lila] .sg__view{background:#fff}#sg[data-cat=celeste] .sg__view img,#sg[data-cat=verde] .sg__view img,#sg[data-cat=lila] .sg__view img{padding:18px 0}#sg[data-cat=celeste] .sg__thumbs img,#sg[data-cat=verde] .sg__thumbs img,#sg[data-cat=lila] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=senal] .sg__view img{padding:18px 0}#sg[data-cat=senal] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=afi] .sg__view img,#sg[data-cat=mapas] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=mapas] .sg__thumbs button{width:84px}#sg[data-cat=mapas] .sg__thumbs img{aspect-ratio:3/4}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
+#rs .sg__view,#wb .sg__view{background:#fff}#sg[data-cat=afi] .sg__view,#sg[data-cat=mapas] .sg__view,#sg[data-cat=senal] .sg__view,#sg[data-cat=celeste] .sg__view,#sg[data-cat=verde] .sg__view,#sg[data-cat=lila] .sg__view{background:#fff}#sg[data-cat=celeste] .sg__view img,#sg[data-cat=verde] .sg__view img,#sg[data-cat=lila] .sg__view img{padding:18px 0}#sg[data-cat=celeste] .sg__thumbs img,#sg[data-cat=verde] .sg__thumbs img,#sg[data-cat=lila] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=senal] .sg__view img{padding:18px 0}#sg[data-cat=senal] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=afi] .sg__view img,#sg[data-cat=mapas] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=mapas] .sg__thumbs button{width:84px}#sg[data-cat=mapas] .sg__thumbs img{aspect-ratio:3/4}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
 @media (max-width:640px){.sg__panel{padding:12px}.sg__thumbs button{width:110px}.sg__main figcaption{flex-direction:column;align-items:flex-start}}
 @media (max-width:900px){.gallery{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.gallery{grid-template-columns:1fr}}
@@ -751,8 +751,11 @@ section{position:relative}
           <a class="btn sg__live" href="https://jardin-909.vercel.app/#inicio" target="_blank" rel="noopener">Visitar el sitio ↗</a>
           <div class="sg__panel" role="tabpanel">
             <figure class="sg__main">
-              <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
-              <figcaption><span class="sg__cap"></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
+              <div class="sg__stage">
+                <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
+                <div class="sg__ficha" hidden></div>
+              </div>
+              <figcaption><span class="sg__cap"></span><span class="sg__tools" hidden><button type="button" class="sg__tool" data-mode="mock" aria-pressed="false">Mockup</button><button type="button" class="sg__tool" data-mode="ficha" aria-pressed="false">Ficha técnica</button></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
             </figure>
             <div class="sg__thumbs"></div>
           </div>
@@ -995,9 +998,18 @@ viewer($('#rs'),red,[['car','Carruseles','rgba(129,201,239,.2)','rgba(129,201,23
 
 // web
 viewer($('#wb'),[
- ...[[203,'Inicio'],[204,'Nuestras salas'],[205,'Aprender jugando'],[206,'Contacto']].map(([f,c])=>[f,'pc','Vista escritorio · '+c]),
- ...[[198,'Inicio'],[199,'Nuestro jardín'],[200,'Nuestras salas'],[201,'Aprender jugando'],[202,'Información para las familias']].map(([f,c])=>[f,'mob','Vista celular · '+c])],
- [['pc','PC','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['mob','Mobile','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf']],f=>`assets/w${f}.jpg`);
+ ['wb-inicio-pc-p','pc','Escritorio · Inicio',{m:'wb-inicio-pc-m',pieza:'Página web · Inicio (escritorio)',medida:'1440 × 900 px',escala:'1:1 en pantalla'}],
+ ['wb-jardin-pc-p','pc','Escritorio · El jardín · Nuestra historia',{m:'wb-jardin-pc-m',pieza:'Página web · El jardín · Nuestra historia (escritorio)',medida:'1440 × 1057 px',escala:'1:1 en pantalla'}],
+ ['wb-salas-pc-p','pc','Escritorio · Salas',{m:'wb-salas-pc-m',pieza:'Página web · Salas (escritorio)',medida:'1440 × 900 px',escala:'1:1 en pantalla'}],
+ ['wb-novedades-pc-p','pc','Escritorio · Novedades · Información para las familias',{m:'wb-novedades-pc-m',pieza:'Página web · Novedades · Información para las familias (escritorio)',medida:'1440 × 900 px',escala:'1:1 en pantalla'}],
+ ['wb-contacto-pc-p','pc','Escritorio · Contacto',{m:'wb-contacto-pc-m',pieza:'Página web · Contacto (escritorio)',medida:'1440 × 1842 px',escala:'1:1 en pantalla'}],
+ ['wb-inicio-mob-p','mob','Mobile · Inicio',{m:'wb-inicio-mob-m',pieza:'Página web · Inicio (mobile)',medida:'390 × 664 px',escala:'1:1 en pantalla'}],
+ ['wb-jardin-mob-p','mob','Mobile · El jardín · Nuestra historia',{m:'wb-jardin-mob-m',pieza:'Página web · El jardín · Nuestra historia (mobile)',medida:'390 × 1294 px',escala:'1:1 en pantalla'}],
+ ['wb-salas-mob-p','mob','Mobile · Salas',{m:'wb-salas-mob-m',pieza:'Página web · Salas (mobile)',medida:'390 × 664 px',escala:'1:1 en pantalla'}],
+ ['wb-novedades-mob-p','mob','Mobile · Novedades · Información para las familias',{m:'wb-novedades-mob-m',pieza:'Página web · Novedades · Información para las familias (mobile)',medida:'390 × 664 px',escala:'1:1 en pantalla'}],
+ ['wb-contacto-mob-p','mob','Mobile · Contacto',{m:'wb-contacto-mob-m',pieza:'Página web · Contacto (mobile)',medida:'390 × 1934 px',escala:'1:1 en pantalla'}],
+ ],
+ [['pc','PC','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['mob','Mobile','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf']],f=>`assets/${f}.jpg`);
 
 // rails
 document.querySelectorAll('.railnav button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rail);r.scrollBy({left:+b.dataset.dir*r.clientWidth*.8,behavior:'smooth'})}));
