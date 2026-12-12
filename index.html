@@ -619,6 +619,25 @@ section{position:relative}
 .sg__tab[aria-selected="true"]{opacity:1}
 .sg__tab i{font:800 11px/1 var(--font);font-style:normal;color:var(--tc);background:#fff;border-radius:999px;padding:4px 8px}
 .sg__panel{background:var(--pb);border-radius:0 22px 22px 22px;padding:18px;transition:background .35s}
+.sg__stage{position:relative}
+.sg__tools{display:flex;gap:8px;margin-left:auto}.sg__tools[hidden]{display:none}
+.sg__tool{border:0;cursor:pointer;font:800 12px var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--tc);background:var(--pb);padding:10px 16px;border-radius:999px;transition:background .2s,color .2s,transform .2s}
+.sg__tool:hover{transform:translateY(-1px)}
+.sg__tool[aria-pressed=true]{background:var(--blue);color:#fff}
+.sg__ficha{position:absolute;inset:0;display:grid;place-items:center;background:rgba(247,241,231,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:fxIn .35s ease both}
+.sg__ficha[hidden]{display:none}
+@keyframes fxIn{from{opacity:0}to{opacity:1}}
+.fx{position:relative;width:min(520px,86%);margin-top:30px;animation:fxUp .45s cubic-bezier(.22,1,.36,1) both}
+@keyframes fxUp{from{transform:translateY(14px)}to{transform:none}}
+.fx__tab{position:absolute;left:0;bottom:100%;background:var(--pb);color:var(--blue);font:800 12px var(--display);letter-spacing:.06em;text-transform:uppercase;padding:11px 20px 8px;border-radius:14px 14px 0 0}
+.fx__t{width:100%;border-collapse:separate;border-spacing:0;background:var(--pb);border-radius:0 var(--r-md) var(--r-md) var(--r-md);padding:14px}
+.fx__t tbody{display:block;background:#fff;border-radius:14px;padding:4px 22px;box-shadow:var(--shadow)}
+.fx__t tr{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1.5px dashed rgba(129,201,239,.7)}
+.fx__t tr:last-child{border:0}
+.fx__t th{text-align:left;font:800 11.5px/1.7 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--tc)}
+.fx__t td{font:400 16px/1.4 var(--display);color:var(--ink)}
+.fx__t small{display:block;font:600 13px/1.5 var(--font);color:var(--muted);margin-top:2px}
+@media (max-width:640px){.sg__main figcaption{flex-wrap:wrap}.sg__tools{order:3;width:100%;margin:0}.fx__t tr{grid-template-columns:1fr;gap:2px}}
 .sg__main{margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
 .sg__view{display:block;width:100%;border:0;padding:0;cursor:zoom-in;background:#fbfaf7}
 .sg__view img{width:100%;aspect-ratio:16/8.4;object-fit:contain;transition:opacity .25s}
@@ -685,8 +704,11 @@ section{position:relative}
           <div class="sg__tabs" role="tablist" aria-label="Categorías de piezas de redes"></div>
           <div class="sg__panel" role="tabpanel">
             <figure class="sg__main">
-              <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
-              <figcaption><span class="sg__cap"></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
+              <div class="sg__stage">
+                <button class="sg__view" type="button" data-full="" data-cap=""><img src="" alt=""></button>
+                <div class="sg__ficha" hidden></div>
+              </div>
+              <figcaption><span class="sg__cap"></span><span class="sg__tools" hidden><button type="button" class="sg__tool" data-mode="mock" aria-pressed="false">Mockup</button><button type="button" class="sg__tool" data-mode="ficha" aria-pressed="false">Ficha técnica</button></span><span class="sg__nav"><button type="button" class="sg__prev" aria-label="Pieza anterior">←</button><span class="sg__count"></span><button type="button" class="sg__next" aria-label="Pieza siguiente">→</button></span></figcaption>
             </figure>
             <div class="sg__thumbs"></div>
           </div>
@@ -909,8 +931,16 @@ const sen=[
 const cats=[['mapas','Mapa','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['senal','Señalética','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['murales','Gráfica ambiental y murales','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184']];
 const viewer=(root,items,cats,src)=>{const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
 tabs.innerHTML=cats.map(([k,n,tb,pb,tc],i)=>`<button class="sg__tab" role="tab" type="button" data-k="${k}" aria-selected="${i===0}" style="--tb:${tb};--tc:${tc}">${esc(n)} <i>${items.filter(x=>x[1]===k).length}</i></button>`).join('');
-const pick=i=>{ci=(i+cur.length)%cur.length;const [f,,cap]=cur[ci];const v=q('.sg__view'),im=v.querySelector('img');
-  im.src=src(f);im.alt=cap;v.dataset.full=im.src;v.dataset.cap=cap;q('.sg__cap').textContent=cap;
+let mode='pieza';
+const tools=q('.sg__tools'),ficha=q('.sg__ficha');
+const render=()=>{const [f,,cap,meta]=cur[ci];const v=q('.sg__view'),im=v.querySelector('img');
+  const file=meta&&mode==='mock'?meta.m:f,c=meta&&mode==='mock'?cap+' · Mockup en Instagram':cap;
+  im.src=src(file);im.alt=c;v.dataset.full=im.src;v.dataset.cap=c;q('.sg__cap').textContent=cap;
+  root.dataset.mode=meta?mode:'pieza';
+  if(tools){tools.hidden=!meta;tools.querySelectorAll('.sg__tool').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode))}
+  if(ficha){ficha.hidden=!(meta&&mode==='ficha');if(meta)ficha.innerHTML=`<div class="fx"><span class="fx__tab">Ficha técnica</span><table class="fx__t"><tbody>${[['Pieza',meta.pieza],['Medida',meta.medida],['Escala',meta.escala]].map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</tbody></table></div>`}};
+if(tools)tools.addEventListener('click',e=>{const b=e.target.closest('.sg__tool');if(!b)return;mode=mode===b.dataset.mode?'pieza':b.dataset.mode;render()});
+const pick=i=>{ci=(i+cur.length)%cur.length;const cap=cur[ci][2];mode='pieza';render();
   q('.sg__count').textContent=`${String(ci+1).padStart(2,'0')} / ${String(cur.length).padStart(2,'0')}`;
   thumbs.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',k===ci));
   const ds=cur.length>1;q('.sg__prev').hidden=!ds;q('.sg__next').hidden=!ds;thumbs.hidden=!ds;};
@@ -927,11 +957,14 @@ viewer($('#sg'),sen,cats,f=>`assets/s-${f}.jpg`);
 
 // redes
 const red=[
- ...[[135,'Carrusel · Descubrir, explorar, compartir'],[136,'Carrusel · Sala Lila'],[137,'Carrusel · Sala Celeste'],[138,'Carrusel · Sala Verde']].map(([f,c])=>[f,'car',c]),
- ...[[139,'Posteo · ¡Qué bueno encontrarnos!'],[140,'Posteo · Muelle de juegos'],[141,'Posteo · Faro de historias'],[142,'Posteo · Mareas creativas'],[143,'Posteo · Muelle de juegos'],[144,'Posteo · Puerto sustentable'],[145,'Posteo · Las 3 R'],[149,'Posteo · Día del respeto a la diversidad cultural'],[150,'Posteo · Inscripciones 2027'],[146,'Plantilla · Título del aviso'],[147,'Plantilla · Título del evento'],[148,'Plantilla · Efeméride']].map(([f,c])=>[f,'pos',c]),
+ ...[['c1',['Portada','Sala Lila','Sala Celeste','Sala Verde'],'Nuestras salas'],['c2',['Portada','Faro de historias','Mareas creativas','Muelle de juegos','Puerto sustentable'],'Territorios pedagógicos']]
+   .flatMap(([id,sl,t])=>sl.map((n,i)=>[`${id}-${i+1}p`,'car',`«${t}» · Lámina ${i+1}/${sl.length} · ${n}`,{m:`${id}-${i+1}m`,
+     pieza:`Carrusel «${t}»`,medida:`1080 × 1350 px`,escala:`1:1 en pantalla`}])),
+ ...[['bienvenida','¡Qué bueno encontrarnos!'],['diversidad','Día del respeto a la diversidad cultural'],['exploradores','Pequeños exploradores'],['museo','Visita al museo'],['experiencias','Experiencias que nos hacen crecer'],['walsh','Casa Museo María Elena Walsh'],['inscripciones','Inscripciones 2027'],['3r','Las 3 «R»'],['soberania','Día de la soberanía nacional'],['botanico','Exploradores de la naturaleza']]
+   .map(([k,n],i,a)=>[`po-${k}-p`,'pos',`Posteo ${i+1}/${a.length} · ${n}`,{m:`po-${k}-m`,pieza:`Posteo «${n}»`,medida:`1080 × 1350 px`,escala:`1:1 en pantalla`}]),
  ...[[151,'Historia · Aviso importante'],[152,'Historia · Reunión de familias'],[153,'Historia · Inscripciones abiertas'],[154,'Historia · Mirá lo que creamos (Sala Lila)'],[155,'Historia · Mirá lo que creamos (Sala Celeste)'],[156,'Historia · Mirá lo que creamos (Sala Verde)'],[157,'Historia · Inscripciones 2027']].map(([f,c])=>[f,'his',c]),
  ...[[158,'Perfil de Instagram · modo claro'],[159,'Vista del feed · modo claro'],[161,'Perfil de Instagram · modo oscuro'],[162,'Vista del feed · modo oscuro']].map(([f,c])=>[f,'fee',c])];
-viewer($('#rs'),red,[['car','Carruseles','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['pos','Posteos individuales','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['his','Historias','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184'],['fee','Vista del feed','rgba(255,161,144,.2)','rgba(255,161,144,.2)','#e07f6c']],f=>`assets/r${f}.jpg`);
+viewer($('#rs'),red,[['car','Carruseles','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['pos','Posteos','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['his','Historias','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184'],['fee','Vista del feed','rgba(255,161,144,.2)','rgba(255,161,144,.2)','#e07f6c']],f=>typeof f==='string'?`assets/${f}.jpg`:`assets/r${f}.jpg`);
 
 // web
 viewer($('#wb'),[
