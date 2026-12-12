@@ -965,7 +965,7 @@ const red=[
    .map(([k,n],i,a)=>[`po-${k}-p`,'pos',`Posteo ${i+1}/${a.length} · ${n}`,{m:`po-${k}-m`,pieza:`Posteo «${n}»`,medida:`1080 × 1350 px`,escala:`1:1 en pantalla`}]),
  ...[['insc2027','Inscripciones 2027'],['abiertas','Inscripciones abiertas'],['aviso','Aviso importante'],['reunion','Reunión de familias'],['lila','Mirá lo que creamos · Sala Lila'],['celeste','Mirá lo que creamos · Sala Celeste'],['verde','Mirá lo que creamos · Sala Verde']]
    .map(([k,n],i,a)=>[`hi-${k}-p`,'his',`Historia ${i+1}/${a.length} · ${n}`,{m:`hi-${k}-m`,pieza:`Historia «${n}»`,medida:`1080 × 1920 px`,escala:`1:1 en pantalla`}]),
- ...[[158,'Perfil de Instagram · modo claro'],[159,'Vista del feed · modo claro'],[161,'Perfil de Instagram · modo oscuro'],[162,'Vista del feed · modo oscuro']].map(([f,c])=>[f,'fee',c])];
+ ...[[158,'Perfil de Instagram · modo claro'],[159,'Vista del feed · modo claro']].map(([f,c])=>[f,'fee',c])];
 viewer($('#rs'),red,[['car','Carruseles','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['pos','Posteos','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf'],['his','Historias','rgba(122,208,190,.2)','rgba(122,208,190,.2)','#569184'],['fee','Vista del feed','rgba(255,161,144,.2)','rgba(255,161,144,.2)','#e07f6c']],f=>typeof f==='string'?`assets/${f}.jpg`:`assets/r${f}.jpg`);
 
 // web
