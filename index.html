@@ -685,6 +685,10 @@ section{position:relative}
 #marca .types{gap:10px;margin-top:10px}
 #marca .tgrid{margin-top:16px!important;gap:16px}
 }
+#marca .sw-row{overflow:visible}
+#marca .sw{position:relative;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s,border-radius .25s;cursor:default}
+#marca .sw:first-child{border-radius:12px 0 0 12px}#marca .sw:last-child{border-radius:0 12px 12px 0}
+#marca .sw:hover{transform:scale(1.14);z-index:2;border-radius:10px;box-shadow:0 10px 22px rgba(24,93,159,.25)}
 #marca .tgrid .tab-card{display:flex;flex-direction:row;align-items:center;gap:12px;padding:10px 10px 10px 20px;min-height:0;border-radius:999px;cursor:pointer;animation:none;overflow:hidden}
 #marca .tgrid .tab-card::after{display:none}
 #marca .tgrid .tab-card__tab{position:static;background:none;padding:0;border-radius:0;font-size:12.5px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
