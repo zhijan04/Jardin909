@@ -393,13 +393,10 @@ section{position:relative}
         </div>
         <div class="evidence">
           <div class="stat">
-            <h3>Respuesta a la sobrecarga visual</h3>
-            <p>Respuestas correctas según el entorno del aula (Fisher et al., 2014)</p>
-            <div class="bar"><span>Aula despejada</span><span class="bar__track"><span class="bar__fill" style="--w:55%;background:var(--amarillo)"></span></span><b data-v="55">55 %</b></div>
-            <div class="bar"><span>Aula muy decorada</span><span class="bar__track"><span class="bar__fill" style="--w:42%;background:#81c9ef"></span></span><b data-v="42">42 %</b></div>
-          </div>
-          <div class="quote">
-            <p>No se trata de vaciar los espacios, sino de <span>organizar la riqueza visual.</span></p>
+            <div class="stat__txt"><h3>Respuesta a la sobrecarga visual</h3>
+            <p>Respuestas correctas según el entorno del aula <span style="white-space:nowrap">(Fisher et al., 2014)</span></p></div>
+            <div class="stat__bars"><div class="bar"><span>Aula despejada</span><span class="bar__track"><span class="bar__fill" style="--w:55%;background:var(--amarillo)"></span></span><b data-v="55">55 %</b></div>
+            <div class="bar"><span>Aula muy decorada</span><span class="bar__track"><span class="bar__fill" style="--w:42%;background:#81c9ef"></span></span><b data-v="42">42 %</b></div></div>
           </div>
         </div>
       </div>
@@ -513,8 +510,12 @@ section{position:relative}
 #marco .refs b{font-size:13.5px}
 #marco .refs em{font-size:10px;margin-top:2px}
 #marco .ref-go{width:28px;height:28px;font-size:13px}
-#marco .evidence{margin-top:20px}
-#marco .stat{padding:20px 22px}
+#marco .evidence{margin-top:20px;grid-template-columns:1fr}
+#marco .stat{display:grid;grid-template-columns:.9fr 1.1fr;gap:8px 36px;align-items:center}
+#marco .stat__txt p{margin-bottom:0}
+#marco .stat__bars .bar:last-child{margin-bottom:0}
+@media (max-width:760px){#marco .stat{grid-template-columns:1fr}}
+#marco .stat{padding:18px 26px}
 #marco .stat p{margin-bottom:10px}
 #marco .bar{grid-template-columns:152px 1fr 52px;margin-bottom:8px}
 #marco .quote p{font-size:clamp(17px,1.7vw,20px)}
