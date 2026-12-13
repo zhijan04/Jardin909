@@ -813,7 +813,6 @@ section{position:relative}
 .sysf__chip:hover{background:#fff}
 .sysf__chip[aria-selected=true]{background:var(--c);color:#fff}
 .sysf__chip[aria-selected=true] i{background:rgba(255,255,255,.25)}
-.sysf[data-on=dig] .sysf__chip[data-g="*"]{--c:var(--lila-d)}
 .sys__it[hidden]{display:none}
 .sys__blk[hidden]{display:none}
 .sys__flow{--h:118px;display:flex;flex-wrap:wrap;gap:8px}
@@ -1257,12 +1256,12 @@ viewer($('#wb'),[
  const list=(id,pre,g)=>{const v=__SYS[id];if(!v)return[];const cn=Object.fromEntries(v.cats.map(c=>[c[0],c[1]]));return v.items.map(([f,k,cap])=>[v.src(f),(pre||'')+cn[k]+' · '+cap,g||k])};
  const tile=([u,cap,g])=>{const m=PM[u]||[1,1,0,0,1,1],bw=m[4]-m[2],bh=m[5]-m[3],ar=(m[0]*bw)/(m[1]*bh);
   return `<button type="button" class="sys__it" data-g="${g}" style="--ar:${ar.toFixed(3)}" data-full="${u}" data-cap="${esc(cap)}"><i style="padding-bottom:${(100/ar).toFixed(2)}%"><img src="${u}" alt="${esc(cap)}" loading="lazy" style="width:${(100/bw).toFixed(2)}%;height:${(100/bh).toFixed(2)}%;left:${(-m[2]/bw*100).toFixed(2)}%;top:${(-m[3]/bh*100).toFixed(2)}%"></i><span>${esc(cap)}</span></button>`};
- const chips=(groups,items)=>`<div class="sysf__chips" role="tablist"><button type="button" class="sysf__chip" data-g="*" aria-selected="true">Todas <i>${items.length}</i></button>${groups.map(([k,n,c])=>{const q=items.filter(x=>x[2]===k).length;return q?`<button type="button" class="sysf__chip" data-g="${k}" aria-selected="false" style="--c:${c}">${esc(n)} <i>${q}</i></button>`:''}).join('')}</div>`;
+ const chips=(groups,items)=>`<div class="sysf__chips" role="tablist">${groups.filter(([k])=>items.some(x=>x[2]===k)).map(([k,n,c],j)=>{const q=items.filter(x=>x[2]===k).length;return q?`<button type="button" class="sysf__chip" data-g="${k}" aria-selected="${j===0}" style="--c:${c}">${esc(n)} <i>${q}</i></button>`:''}).join('')}</div>`;
  const blk=(k,items,on,groups)=>`<div class="sys__blk" data-sp="${k}"${on?'':' hidden'}>${chips(groups,items)}<div class="sys__flow">${items.map(tile).join('')}</div></div>`;
  const an=list('sg'),dg=[...list('rs','Instagram · ','rs'),...list('wb','Web · ','wb')];
  const ga=(__SYS.sg?__SYS.sg.cats:[]).map(c=>[c[0],c[1],c[4]]),gd=[['rs','Redes sociales','#67a1bf'],['wb','Página web','#8f77bf']];
  box.innerHTML=`<div class="sysf" data-on="ana"><div class="sysf__tabs" role="tablist"><button type="button" role="tab" class="sysf__tab" data-k="ana" aria-selected="true">Analógicas <i>${an.length}</i></button><button type="button" role="tab" class="sysf__tab" data-k="dig" aria-selected="false">Digitales <i>${dg.length}</i></button></div>`+blk('ana',an,1,ga)+blk('dig',dg,0,gd)+'</div>';
- const f=box.querySelector('.sysf');f.querySelectorAll('.sys__blk').forEach(bk=>bk.querySelectorAll('.sysf__chip').forEach(ch=>ch.addEventListener('click',()=>{bk.querySelectorAll('.sysf__chip').forEach(x=>x.setAttribute('aria-selected',x===ch));const g=ch.dataset.g;bk.querySelectorAll('.sys__it').forEach(t=>t.hidden=!(g==='*'||t.dataset.g===g))})));f.querySelectorAll('.sysf__tab').forEach(t=>t.addEventListener('click',()=>{const k=t.dataset.k;f.dataset.on=k;f.querySelectorAll('.sysf__tab').forEach(x=>x.setAttribute('aria-selected',x===t));f.querySelectorAll('[data-sp]').forEach(b=>b.hidden=b.dataset.sp!==k);f.querySelectorAll('[data-for]').forEach(b=>b.hidden=b.dataset.for!==k)}));}}
+ const f=box.querySelector('.sysf');f.querySelectorAll('.sys__blk').forEach(bk=>{const g=bk.querySelector('.sysf__chip').dataset.g;bk.querySelectorAll('.sys__it').forEach(t=>t.hidden=t.dataset.g!==g)});f.querySelectorAll('.sys__blk').forEach(bk=>bk.querySelectorAll('.sysf__chip').forEach(ch=>ch.addEventListener('click',()=>{bk.querySelectorAll('.sysf__chip').forEach(x=>x.setAttribute('aria-selected',x===ch));const g=ch.dataset.g;bk.querySelectorAll('.sys__it').forEach(t=>t.hidden=!(g==='*'||t.dataset.g===g))})));f.querySelectorAll('.sysf__tab').forEach(t=>t.addEventListener('click',()=>{const k=t.dataset.k;f.dataset.on=k;f.querySelectorAll('.sysf__tab').forEach(x=>x.setAttribute('aria-selected',x===t));f.querySelectorAll('[data-sp]').forEach(b=>b.hidden=b.dataset.sp!==k);f.querySelectorAll('[data-for]').forEach(b=>b.hidden=b.dataset.for!==k)}));}}
 // rails
 document.querySelectorAll('.railnav button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rail);r.scrollBy({left:+b.dataset.dir*r.clientWidth*.8,behavior:'smooth'})}));
 
