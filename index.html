@@ -667,6 +667,24 @@ section{position:relative}
 #marca .tf__cap b{display:block;font-size:12px}
 #marca .tf__cap b+i{display:none}
 }
+
+/* aire + marcas ampliables */
+.brand-zoom{display:block;margin:auto 0;width:100%;display:flex;justify-content:center}
+@media (min-width:901px){
+#marca{padding-bottom:40px}
+#marca .head{margin-bottom:24px}
+#marca .brand{gap:16px}
+#marca .brand__old,#marca .brand__new{padding:22px 24px}
+#marca .brand__old .brand-zoom img{max-width:200px}
+#marca .brand-zoom--new{grid-column:1;grid-row:2;justify-self:center;width:auto}
+#marca .brand-zoom--new img{width:min(100%,330px)!important}
+#marca .versions{gap:14px}
+#marca .gfx{gap:16px;margin-top:16px}
+#marca .gfx>div{padding:18px 22px 20px}
+#marca .swatches{gap:16px;margin-top:10px}
+#marca .types{gap:10px;margin-top:10px}
+#marca .tgrid{margin-top:16px!important;gap:16px}
+}
 #marca .tgrid .tab-card{display:flex;flex-direction:row;align-items:center;gap:12px;padding:10px 10px 10px 20px;min-height:0;border-radius:999px;cursor:pointer;animation:none;overflow:hidden}
 #marca .tgrid .tab-card::after{display:none}
 #marca .tgrid .tab-card__tab{position:static;background:none;padding:0;border-radius:0;font-size:12.5px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
@@ -691,11 +709,11 @@ section{position:relative}
         <div class="brand">
           <div class="brand__old water" style="--c:#81c9ef">
             <div class="cap"><h4>Marca madre</h4></div>
-            <img src="assets/marca-madre.png" alt="Marca madre del jardín: escudo circular con las Islas Malvinas e ilustraciones infantiles">
+            <button type="button" class="ver-zoom brand-zoom" data-full="assets/marca-madre-full.png" data-cap="Marca madre" aria-label="Ampliar marca madre"><img src="assets/marca-madre.png" alt="Marca madre del jardín: escudo circular con las Islas Malvinas e ilustraciones infantiles"></button>
           </div>
           <div class="brand__new water" style="--c:#67a1bf">
             <div class="cap"><h4>Marca rediseñada</h4></div>
-            <img src="assets/logo.svg" alt="Marca rediseñada: pingüino geométrico y logotipo Jardín de Infantes N° 909, Malvinas Argentinas, Morón DGCYE">
+            <button type="button" class="ver-zoom brand-zoom brand-zoom--new" data-full="assets/logo-full.png" data-cap="Marca rediseñada" aria-label="Ampliar marca rediseñada"><img src="assets/logo.svg" alt="Marca rediseñada: pingüino geométrico y logotipo Jardín de Infantes N° 909, Malvinas Argentinas, Morón DGCYE"></button>
             <div class="versions">
               <figure><button type="button" class="ver-zoom" data-full="assets/logo-sin-full.png" data-cap="Versión autorizada · De uso cotidiano" aria-label="Ampliar versión autorizada de uso cotidiano"><img src="assets/logo-sin.svg" alt=""></button><figcaption class="cap"><h4>Versión autorizada</h4></figcaption></figure>
               <figure><button type="button" class="ver-zoom" data-full="assets/penguin-full.png" data-cap="Versión autorizada · Para avatares" aria-label="Ampliar versión autorizada para avatares"><img src="assets/penguin.svg" alt=""></button><figcaption class="cap"><h4>Versión autorizada</h4></figcaption></figure>
