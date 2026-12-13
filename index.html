@@ -808,22 +808,22 @@ section{position:relative}
 .ty2__tab{position:absolute;left:0;bottom:100%;background:rgba(129,201,239,.2);color:var(--blue);font:800 13px var(--display);letter-spacing:.06em;text-transform:uppercase;padding:14px 26px 10px;border-radius:16px 16px 0 0}
 .ty2__left{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
 .ty2__left{position:relative;padding-bottom:30px}
-.ty2__pg{height:190px;width:auto;align-self:flex-start;margin-left:-6px;transform-origin:50% 100%;animation:pgLook 9s ease-in-out infinite}
+.ty2__pg{height:162px;width:auto;align-self:flex-start;margin-left:-6px;transform-origin:50% 100%;animation:pgLook 9s ease-in-out infinite}
 @keyframes pgLook{0%,100%{transform:rotate(0)}10%,18%{transform:rotate(4deg)}40%,50%{transform:rotate(6deg) translateY(-6px)}70%,80%{transform:rotate(3deg)}}
-.ty2__right{position:relative}
+.ty2__right{position:relative;align-self:start}
 .ty2__peeks{position:absolute;left:-140px;right:0;top:0;bottom:0;overflow:hidden;z-index:0;pointer-events:none}
 .ty2__peek{position:absolute;left:140px;width:auto;translate:0 0;animation:peekOut 1.4s cubic-bezier(.22,1,.36,1) both,peekIdle 5s ease-in-out infinite;animation-play-state:paused,running}
 .ty2__right.in .ty2__peek{animation-play-state:running,running}
-.ty2__st{top:23px;height:92px;--x:-70px;--r:-8deg;animation-delay:1.6s,0s}
+.ty2__st{top:16px;height:92px;--x:-70px;--r:-8deg;animation-delay:1.6s,0s}
 .ty2__sh{top:calc(50% - 59px);left:205px;height:148px;--x:-116px;--r:38deg;scale:1 -1;transform:rotate(-90deg);animation-delay:.2s,-1.6s}
-.ty2__dl{top:calc(100% - 106px);height:110px;--x:-86px;--r:-6deg;scale:-1 1;animation-delay:.9s,-3.3s}
+.ty2__dl{top:calc(100% - 100px);height:110px;--x:-86px;--r:-6deg;scale:-1 1;animation-delay:.9s,-3.3s}
 @keyframes peekOut{from{translate:0 0}to{translate:var(--x) 0}}
 @keyframes peekIdle{0%,100%{rotate:var(--r)}50%{rotate:calc(var(--r) - 6deg)}}
 .ty2__list{position:relative;z-index:1;margin:0;background:#fff;border-radius:var(--r-md);padding:6px 28px;box-shadow:var(--shadow)}
 .ty2__car{padding:26px 0 22px}
 .ty2__msg{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
 .ty2__msg::-webkit-scrollbar{display:none}
-.ty2__msg li{scroll-snap-align:start;display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:start;padding:4px 2px}
+.ty2__msg li{scroll-snap-align:start;display:block;align-items:start;padding:4px 2px}
 .ty2__ctl{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;padding-top:18px;border-top:1.5px dashed rgba(129,201,239,.6)}
 .ty2__dots{display:flex;gap:8px}
 .ty2__dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#d6e6f0;cursor:pointer;transition:width .25s,background .25s}
@@ -846,7 +846,7 @@ section{position:relative}
 .ty2__people>div+div{border-top:1.5px dashed rgba(129,201,239,.7)}
 .ty2__people dd{margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px 24px;font:800 16px/1.5 var(--display);color:var(--ink)}
 .ty2__list small{display:block;font:600 13px/1.5 var(--font);color:var(--muted);margin-top:2px}
-@media (max-width:820px){.ty2__folder{grid-template-columns:1fr;padding:30px 22px}.ty2__pg{height:200px}.ty2__list dl>div,.ty2__people>div{grid-template-columns:1fr;gap:4px}.ty2__people{padding:6px 22px}.ty2__msg li{grid-template-columns:1fr;gap:10px}.ty2__msg p{text-align:left;font-size:15px}.ty2__list{padding:6px 20px}.ty2__people dd{grid-template-columns:1fr}}
+@media (max-width:820px){.ty2__folder{grid-template-columns:1fr;padding:30px 22px}.ty2__pg{height:200px}.ty2__list dl>div,.ty2__people>div{grid-template-columns:1fr;gap:4px}.ty2__people{padding:6px 22px}.ty2__msg p{text-align:left;font-size:15px}.ty2__list{padding:6px 20px}.ty2__people dd{grid-template-columns:1fr}}
 
 .footer{padding:0 0 34px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;font-size:13px;color:#6b7480}
 .footer img{height:44px;width:auto}
@@ -869,12 +869,12 @@ section{position:relative}
             </div>
             <div class="ty2__list">
               <div class="ty2__car"><ol class="ty2__msg">
-                <li style="--c:#185d9f;--t:#e2f2fb"><span class="ty2__ic"><svg viewBox="0 0 20 20"><path d="M3 17 17 17 17 3z" fill="currentColor"/></svg></span><div><h3>Docentes</h3><p>Queremos agradecer, en primer lugar, a nuestros docentes de Proyecto Final de Tesis, <b>Ricardo Daniel Tomasello</b> y <b>María Julia Buñol</b>, por el acompañamiento, las correcciones y la confianza a lo largo de todo el proceso.</p></div></li>
-                <li style="--c:#67a1bf;--t:#e2f2fb"><span class="ty2__ic"><svg viewBox="0 0 20 20"><rect x="4" y="4" width="12" height="12" transform="rotate(45 10 10)" fill="currentColor"/></svg></span><div><h3>Universidad</h3><p>A la <b>Escuela Superior de Arquitectura y Diseño</b> de la Universidad de Morón y a cada docente que nos acompañó durante la carrera.</p></div></li>
-                <li style="--c:#e49a1d;--t:#fdecd0"><span class="ty2__ic"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="currentColor"/></svg></span><div><h3>El jardín</h3><p>Al <b>Jardín de Infantes N.º 909 “Malvinas Argentinas”</b> y a su directora, <b>Gabriela</b>, por abrirnos las puertas de la institución y facilitar la información necesaria para este trabajo.</p></div></li>
-                <li style="--c:#8f77bf;--t:#f1e5fa"><span class="ty2__ic"><svg viewBox="0 0 20 20"><path d="M3 17 17 17 17 3z" fill="currentColor"/></svg></span><div><h3>Especialistas</h3><p>A la inspectora de Nivel Inicial, <b>Lic. Marina Sperani</b>, y a la <b>Lic. Daiana Palacios</b>, por sus aportes, que orientaron muchas de las decisiones de este proyecto.</p></div></li>
-                <li style="--c:#e07f6c;--t:#ffe7e2"><span class="ty2__ic"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="currentColor"/></svg></span><div><h3>Familias</h3><p>A nuestras <b>familias, amigas y amigos</b>, por su paciencia y su apoyo incondicional.</p></div></li>
-                <li style="--c:#569184;--t:#dff4ef"><span class="ty2__ic"><svg viewBox="0 0 20 20"><rect x="4" y="4" width="12" height="12" transform="rotate(45 10 10)" fill="currentColor"/></svg></span><div><h3>El equipo</h3><p>Y a cada integrante de <b>este equipo</b>, por el compromiso, el trabajo compartido y la travesía que hicimos juntos.</p></div></li>
+                <li style="--c:#185d9f;--t:#e2f2fb"><div><h3>Docentes</h3><p>Queremos agradecer, en primer lugar, a nuestros docentes de Proyecto Final de Tesis, <b>Ricardo Daniel Tomasello</b> y <b>María Julia Buñol</b>, por el acompañamiento, las correcciones y la confianza a lo largo de todo el proceso.</p></div></li>
+                <li style="--c:#67a1bf;--t:#e2f2fb"><div><h3>Universidad</h3><p>A la <b>Escuela Superior de Arquitectura y Diseño</b> de la Universidad de Morón y a cada docente que nos acompañó durante la carrera.</p></div></li>
+                <li style="--c:#e49a1d;--t:#fdecd0"><div><h3>El jardín</h3><p>Al <b>Jardín de Infantes N.º 909 “Malvinas Argentinas”</b> y a su directora, <b>Gabriela</b>, por abrirnos las puertas de la institución y facilitar la información necesaria para este trabajo.</p></div></li>
+                <li style="--c:#8f77bf;--t:#f1e5fa"><div><h3>Especialistas</h3><p>A la inspectora de Nivel Inicial, <b>Lic. Marina Sperani</b>, y a la <b>Lic. Daiana Palacios</b>, por sus aportes, que orientaron muchas de las decisiones de este proyecto.</p></div></li>
+                <li style="--c:#e07f6c;--t:#ffe7e2"><div><h3>Familias</h3><p>A nuestras <b>familias, amigas y amigos</b>, por su paciencia y su apoyo incondicional.</p></div></li>
+                <li style="--c:#569184;--t:#dff4ef"><div><h3>El equipo</h3><p>Y a cada integrante de <b>este equipo</b>, por el compromiso, el trabajo compartido y la travesía que hicimos juntos.</p></div></li>
               </ol>
                 <div class="ty2__ctl"><button type="button" class="ty2__arw" data-d="-1" aria-label="Anterior">‹</button><div class="ty2__dots"></div><button type="button" class="ty2__arw" data-d="1" aria-label="Siguiente">›</button></div>
               </div>
