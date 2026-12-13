@@ -820,7 +820,7 @@ section{position:relative}
 @keyframes peekOut{from{translate:0 0}to{translate:var(--x) 0}}
 @keyframes peekIdle{0%,100%{rotate:var(--r)}50%{rotate:calc(var(--r) - 6deg)}}
 .ty2__list{position:relative;z-index:1;margin:0;background:#fff;border-radius:var(--r-md);padding:6px 28px;box-shadow:var(--shadow)}
-.ty2__msg{padding:22px 0 18px;border-bottom:1.5px dashed rgba(129,201,239,.7)}
+.ty2__msg{padding:24px 0}
 .ty2__msg p{font:500 14.5px/1.65 var(--font);color:var(--ink);text-wrap:pretty}
 .ty2__msg p+p{margin-top:10px}
 .ty2__list dl{margin:0}
@@ -829,7 +829,8 @@ section{position:relative}
 .ty2__list dt,.ty2__people dt{font:800 11.5px/1.6 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#67a1bf}
 .ty2__list dd{margin:0;font:800 16px/1.55 var(--display);color:var(--ink)}
 .ty2__people{margin:22px 0 0;background:#fff;border-radius:var(--r-lg);padding:6px 36px;box-shadow:var(--shadow)}
-.ty2__people>div{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:baseline;padding:18px 0}
+.ty2__people dd.one{display:block}.ty2__people small{display:block;font:600 13px/1.5 var(--font);color:var(--muted);margin-top:2px}
+.ty2__people>div{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:baseline;padding:18px 0}
 .ty2__people>div+div{border-top:1.5px dashed rgba(129,201,239,.7)}
 .ty2__people dd{margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px 24px;font:800 16px/1.5 var(--display);color:var(--ink)}
 .ty2__list small{display:block;font:600 13px/1.5 var(--font);color:var(--muted);margin-top:2px}
@@ -860,16 +861,14 @@ section{position:relative}
                 <p>Al Jardín de Infantes N.º 909 “Malvinas Argentinas” y a su directora, Gabriela, por abrirnos las puertas de la institución y facilitar la información necesaria para este trabajo. A la inspectora de Nivel Inicial, Lic. Marina Sperani, y a la Lic. Daiana Palacios, por sus aportes, que orientaron muchas de las decisiones de este proyecto.</p>
                 <p>A nuestras familias, amigas y amigos, por su paciencia y su apoyo incondicional. Y a cada integrante de este equipo, por el compromiso, el trabajo compartido y la travesía que hicimos juntos.</p>
               </div>
-              <dl>
-                <div><dt>Carrera<br>e institución</dt><dd>Diseño Gráfico<small>Escuela Superior de Arquitectura y Diseño, Universidad de Morón</small></dd></div>
-                <div><dt>Proyecto final<br>de tesis</dt><dd>Diciembre de 2026</dd></div>
-              </dl>
             </div>
             </div>
         </div>
         <dl class="ty2__people">
           <div><dt>Autoras</dt><dd><span>Debora L. Alarcón</span><span>Kareline Fernández Barrios</span><span>Lucila Y. Ingla</span><span>Ornella L. Preziuso</span><span>Yamil S. Voscoboinicov</span></dd></div>
           <div><dt>Tutores</dt><dd><span>Ricardo D. Tomasello</span><span>María J. Buñol</span></dd></div>
+        <div><dt>Carrera<br>e institución</dt><dd class="one">Diseño Gráfico<small>Escuela Superior de Arquitectura y Diseño, Universidad de Morón</small></dd></div>
+          <div><dt>Proyecto final<br>de tesis</dt><dd class="one">Diciembre de 2026</dd></div>
         </dl>
       </div>
     </section>
