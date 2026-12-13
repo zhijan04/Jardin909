@@ -342,14 +342,23 @@ section{position:relative}
     </section>
 
 <style>
-.pob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;padding-top:20px;position:relative}
-.pob__c{position:relative;background:#fff;border:2px solid var(--celeste);border-radius:var(--r-md);padding:44px 28px 28px;box-shadow:var(--shadow)}
-.pob__c h3{position:absolute;top:-20px;left:22px;right:22px;margin:0;background:var(--celeste);color:#fff;border-radius:12px;padding:9px 12px;font:900 18px/1.1 var(--display);letter-spacing:.06em;text-transform:uppercase;text-align:center}
-.pob__c+.pob__c::before{content:"";position:absolute;left:-27px;top:50%;width:20px;height:20px;margin-top:-10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3af3d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat}
-.pob__c ul li{position:relative;padding-left:16px;margin-bottom:8px;font-size:15px;line-height:1.45;color:var(--ink)}
-.pob__c ul li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:2px;background:var(--amarillo);transform:rotate(45deg)}
-.pob__c--obj p{font:800 clamp(19px,1.7vw,23px)/1.25 var(--display);color:var(--blue)}
-@media (max-width:900px){.pob{grid-template-columns:1fr;gap:44px}.pob__c+.pob__c::before{left:50%;top:-38px;margin:0 0 0 -10px;transform:rotate(90deg)}}
+.pob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.pob .tcol{padding:70px 15px 15px;display:flex;flex-direction:column}
+.pob .badge{transform:scale(.82);transform-origin:top right}
+.pob__l{display:flex;flex-direction:column;gap:8px}
+.pob__l li{background:rgba(255,255,255,.78);border-radius:14px;padding:11px 15px;font:700 14px/1.35 var(--display);color:var(--ink);transition:background .3s,transform .3s}
+.pob__l li:hover{background:#fff;transform:translateX(3px)}
+.pob__obj{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;background:#fff;border-radius:14px;padding:22px 20px}
+.pob__obj p{font:800 clamp(20px,1.8vw,25px)/1.2 var(--display);color:var(--ink);text-wrap:balance}
+.pob__obj p span{color:var(--c)}
+.pob .tcol{overflow:hidden}
+.pob .tcol>:not(.tab-card__tab):not(.badge):not(.pob__wm){position:relative;z-index:1}.pob .tcol>.tab-card__tab,.pob .tcol>.badge{z-index:1}
+.pob__wm{position:absolute!important;z-index:0!important;right:-34px;bottom:-34px;width:190px;height:190px;background:var(--c);opacity:.13;pointer-events:none}
+.pob .tcol:nth-child(1) .pob__wm{clip-path:polygon(50% 8%,96% 92%,4% 92%);bottom:-46px}
+.pob .tcol:nth-child(2) .pob__wm{border-radius:34px;transform:rotate(45deg) scale(.82);right:-30px;bottom:-30px}
+.pob .tcol:nth-child(3) .pob__wm{border-radius:50%}
+.pob__obj{background:rgba(255,255,255,.78)}
+@media (max-width:900px){.pob{grid-template-columns:1fr}}
 </style>
     <section class="sec" id="planteo" aria-labelledby="planteo-title">
       <div class="wrap">
@@ -358,18 +367,21 @@ section{position:relative}
           <h2 class="h2" id="planteo-title">Problema, oportunidad<br><span class="accent">y objetivo</span></h2>
         </div>
         <div class="pob">
-          <article class="pob__c">
-            <h3>Problema</h3>
-            <ul><li>Sobrecarga visual</li><li>Falta de organización y jerarquía de la información</li><li>Falta de unidad visual</li><li>Señalética poco accesible</li><li>Dispersión de la información dirigida a las familias</li></ul>
-          </article>
-          <article class="pob__c">
-            <h3>Oportunidad</h3>
-            <ul><li>Identidad institucional fuerte</li><li>Sin un sistema visual unificado</li></ul>
-          </article>
-          <article class="pob__c pob__c--obj">
-            <h3>Objetivo</h3>
-            <p>Sistema Integral de Identidad y Comunicación Visual</p>
-          </article>
+          <article class="tab-card tcol" style="background:rgba(129,201,239,.2);--c:#67a1bf">
+            <div class="tab-card__tab">Problema<small>5 puntos</small></div>
+            <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 19L12 5l8 14z" fill="currentColor"/></svg></span>
+            <ul class="pob__l"><li>Sobrecarga visual</li><li>Falta de organización y jerarquía de la información</li><li>Falta de unidad visual</li><li>Señalética poco accesible</li><li>Dispersión de la información dirigida a las familias</li></ul>
+          <span class="pob__wm" aria-hidden="true"></span></article>
+          <article class="tab-card tcol" style="background:rgba(213,170,240,.2);--c:#8f77bf">
+            <div class="tab-card__tab">Oportunidad<small>2 puntos</small></div>
+            <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><rect x="5.5" y="5.5" width="13" height="13" rx="3" transform="rotate(45 12 12)" fill="currentColor"/></svg></span>
+            <ul class="pob__l"><li>Identidad institucional fuerte</li><li>Sin un sistema visual unificado</li></ul>
+          <span class="pob__wm" aria-hidden="true"></span></article>
+          <article class="tab-card tcol" style="background:rgba(122,208,190,.2);--c:#569184">
+            <div class="tab-card__tab">Objetivo<small>Propuesta</small></div>
+            <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg></span>
+            <div class="pob__obj"><p>Sistema Integral de <span>Identidad y Comunicación Visual</span></p></div>
+          <span class="pob__wm" aria-hidden="true"></span></article>
         </div>
       </div>
     </section>
