@@ -784,12 +784,12 @@ section{position:relative}
     </section>
 
 <style>
-.sg__tabs{display:flex;gap:6px;padding-left:4px;overflow-x:auto;scrollbar-width:none}
-.sg__tab{flex:none;display:flex;align-items:center;gap:8px;border:0;cursor:pointer;background:var(--tb);color:var(--ink);font:800 13px var(--display);padding:8px 16px 6px;border-radius:13px 13px 0 0;opacity:.55;transition:opacity .25s}
+.sg__tabs{display:flex;gap:6px;padding-left:4px;overflow-x:auto;scrollbar-width:none;margin-bottom:5px}
+.sg__tab{flex:none;display:flex;align-items:center;gap:8px;border:0;cursor:pointer;background:var(--tb);color:var(--ink);font:800 13px var(--display);padding:7px 16px;border-radius:13px;opacity:.55;transition:opacity .25s}
 .sg__tab:hover{opacity:.85}
 .sg__tab[aria-selected="true"]{opacity:1}
 .sg__tab i{font:800 10.5px/1 var(--font);font-style:normal;color:var(--tc);background:#fff;border-radius:999px;padding:3px 7px}
-.sg__panel{background:var(--pb);border-radius:0 22px 22px 22px;padding:18px;transition:background .35s}
+.sg__panel{background:var(--pb);border-radius:22px;padding:18px;transition:background .35s}
 .sg__stage{position:relative}
 .sg.is-empty .sg__view,.sg.is-empty .sg__thumbs,.sg.is-empty figcaption{display:none}.sg.is-empty .sg__stage{min-height:360px;display:grid;place-items:center}.sg.is-empty .sg__stage::before{content:"Próximamente";font:800 14px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--tc);background:var(--pb);padding:12px 22px;border-radius:999px}
 .sg__tools{display:flex;gap:8px;margin-left:auto}.sg__tools[hidden],.sg__tool[hidden]{display:none}
