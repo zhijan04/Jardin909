@@ -70,7 +70,7 @@ section{position:relative}
 .logo{flex:none;display:flex;align-items:center;height:48px}
 .logo img{height:48px;width:auto}
 .nav__bar{flex:1;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;border-radius:999px;padding:0 18px;min-height:42px;box-shadow:var(--shadow)}
-.nav__links{flex:1;display:flex;justify-content:space-between;gap:0;font-size:12.4px;color:#5d6670}
+.nav__links{flex:1;display:flex;justify-content:space-between;gap:0;font-size:11.7px;color:#5d6670}
 .nav__links a{white-space:nowrap;padding:10px 0;transition:color .2s;position:relative;flex:none}.nav__links i{flex:none;align-self:center;width:3px;height:3px;border-radius:50%;background:var(--amarillo);opacity:.8}.nav__links a b{flex:none}.nav__links a b{font-weight:800;color:var(--amarillo-d);}.mobile-menu a b{color:var(--amarillo-d)}
 .nav__links a:hover,.nav__links a:focus-visible{color:var(--blue)}
 .nav__meta{display:none;gap:6px;align-items:center;font-size:12.5px;color:#3d4752;white-space:nowrap;border-left:1.5px solid #e6edf3;padding-left:24px;align-self:stretch}
@@ -103,6 +103,7 @@ section{position:relative}
               <a href="#diagnostico">Diagnóstico</a><i aria-hidden="true"></i>
               <a href="#partido">Partido conceptual</a><i aria-hidden="true"></i>
               <a href="#marca">Rediseño</a><i aria-hidden="true"></i>
+              <a href="#sistema">Sistema</a><i aria-hidden="true"></i>
               <a href="#senaletica">Señalética</a><i aria-hidden="true"></i>
               <a href="#redes">Redes sociales</a><i aria-hidden="true"></i>
               <a href="#web">Página web</a>
@@ -113,7 +114,7 @@ section{position:relative}
           <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú"><span></span></button>
         </nav>
         <div class="mobile-menu" id="mobile-menu">
-          <a href="#tema">Tema</a><a href="#referencia">Marco referencial</a><a href="#marco">Marco teórico</a><a href="#diagnostico">Diagnóstico</a><a href="#partido">Partido conceptual</a><a href="#marca">Rediseño</a><a href="#senaletica">Señalética</a><a href="#redes">Redes sociales</a><a href="#web">Página web</a>
+          <a href="#tema">Tema</a><a href="#referencia">Marco referencial</a><a href="#marco">Marco teórico</a><a href="#diagnostico">Diagnóstico</a><a href="#partido">Partido conceptual</a><a href="#marca">Rediseño</a><a href="#sistema">Sistema</a><a href="#senaletica">Señalética</a><a href="#redes">Redes sociales</a><a href="#web">Página web</a>
           <a href="#equipo" class="btn">Equipo</a>
         </div>
       </div>
@@ -680,13 +681,42 @@ section{position:relative}
 #rs .sg__thumbs button{width:96px}#rs .sg__thumbs img{aspect-ratio:4/5;object-position:top}
 #rs .sg__view,#wb .sg__view{background:#fff}#sg[data-cat=afi] .sg__view,#sg[data-cat=mapas] .sg__view,#sg[data-cat=senal] .sg__view,#sg[data-cat=celeste] .sg__view,#sg[data-cat=verde] .sg__view,#sg[data-cat=lila] .sg__view{background:#fff}#sg[data-cat=celeste] .sg__view img,#sg[data-cat=verde] .sg__view img,#sg[data-cat=lila] .sg__view img{padding:18px 0}#sg[data-cat=celeste] .sg__thumbs img,#sg[data-cat=verde] .sg__thumbs img,#sg[data-cat=lila] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=senal] .sg__view img{padding:18px 0}#sg[data-cat=senal] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=afi] .sg__view img,#sg[data-cat=mapas] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=mapas] .sg__thumbs button{width:84px}#sg[data-cat=mapas] .sg__thumbs img{aspect-ratio:3/4}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
 @media (max-width:640px){.sg__panel{padding:12px}.sg__thumbs button{width:110px}.sg__main figcaption{flex-direction:column;align-items:flex-start}}
+.sys{display:flex;flex-direction:column;gap:46px}
+.sys__blk{background:#fff;border-radius:var(--r-lg);padding:28px 28px 30px;box-shadow:var(--shadow)}
+.sys__hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:6px}
+.sys__hd h3{font:800 22px/1.2 var(--display);color:var(--ink)}
+.sys__hd h3 span{color:var(--blue)}
+.sys__hd small{font:800 12px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sys__cat{display:flex;align-items:center;gap:10px;font:800 11.5px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:24px 0 12px}
+.sys__cat::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
+.sys__cat::after{content:"";flex:1;border-top:1.5px dashed var(--c);opacity:.35}
+.sys__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.sys__it{border:0;padding:0;background:#f4f1ea;border-radius:12px;overflow:hidden;cursor:zoom-in;aspect-ratio:1;position:relative;transition:transform .25s,box-shadow .25s}
+.sys__it img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.sys__dig .sys__it{background:#fff;outline:1.5px solid #eef2f5;outline-offset:-1.5px}
+.sys__dig .sys__it img{object-fit:contain}
+.sys__it:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(24,93,159,.14)}
+.sys__it:hover img{transform:scale(1.04)}
+.sys__it span{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:8px;padding:5px 8px;font:700 11px/1.3 var(--font);color:var(--ink);text-align:left;opacity:0;transform:translateY(4px);transition:.25s}
+.sys__it:hover span,.sys__it:focus-visible span{opacity:1;transform:none}
+@media (max-width:640px){.sys__blk{padding:20px 16px}.sys__grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.gallery{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.gallery{grid-template-columns:1fr}}
 </style>
+    <section class="sec" id="sistema" aria-labelledby="sys-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>7</b>Sistema</span>
+          <h2 class="h2" id="sys-title">Todas las piezas,<br><span class="accent">un mismo sistema</span></h2>
+          <p class="lead">Vista general de cada pieza aplicada en su contexto real: piezas analógicas para el espacio físico del jardín y piezas digitales para Instagram y la página web.</p>
+        </div>
+        <div class="sys" id="sys"></div>
+      </div>
+    </section>
     <section class="sec" id="senaletica" aria-labelledby="sen-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>7</b>Señalética</span>
+          <span class="eyebrow"><b>8</b>Señalética</span>
           <h2 class="h2" id="sen-title">Señalética<br><span class="accent">y gráfica ambiental</span></h2>
           <p class="lead">Identificación por salas: puertas de ingreso y espacios comunes (preceptoría, baños, biblioteca y salas de colores), mapas, territorios y murales a la escala de las infancias.</p>
         </div>
@@ -725,7 +755,7 @@ section{position:relative}
     <section class="sec" id="redes" aria-labelledby="redes-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>8</b>Redes sociales</span>
+          <span class="eyebrow"><b>9</b>Redes sociales</span>
           <h2 class="h2" id="redes-title">Redes sociales<br><span class="accent">Instagram</span></h2>
           <p class="lead">Carruseles, posteos individuales, plantillas e historias que unifican la comunicación del jardín con su comunidad.</p>
         </div>
@@ -767,7 +797,7 @@ section{position:relative}
     <section class="sec" id="web" aria-labelledby="web-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>9</b>Página web</span>
+          <span class="eyebrow"><b>10</b>Página web</span>
           <h2 class="h2" id="web-title">Página web<br><span class="accent">PC y mobile</span></h2>
         </div>
         <div class="sg" id="wb">
@@ -1040,7 +1070,7 @@ const escala=(meta,im)=>{const rows=meta.rows||[['Medida',meta.medida]];const md
   const k=Math.min((r.width-pl)/im.naturalWidth,(r.height-pt)/im.naturalHeight),dw=im.naturalWidth*k*(b[2]-b[0]),dh=im.naturalHeight*k*(b[3]-b[1]);
   let d=Math.max(dw,dh);if(u==='cm')d=d*2.54/96;const n=Math.max(rw,rh)/d;
   return n>=1?`1:${Math.round(n)}`:`${Math.round(1/n)}:1`};
-const viewer=(root,items,cats,src)=>{const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
+const SYS={};const viewer=(root,items,cats,src)=>{SYS[root.id]={items,cats,src};const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
 tabs.innerHTML=cats.map(([k,n,tb,pb,tc],i)=>`<button class="sg__tab" role="tab" type="button" data-k="${k}" aria-selected="${i===0}" style="--tb:${tb};--tc:${tc}">${esc(n)} <i>${items.filter(x=>x[1]===k).length}</i></button>`).join('');
 let mode='pieza';
 const tools=q('.sg__tools'),ficha=q('.sg__ficha');
@@ -1096,6 +1126,15 @@ viewer($('#wb'),[
  ],
  [['pc','PC','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['mob','Mobile','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf']],f=>`assets/${f}.jpg`);
 
+
+// sistema: todas las piezas en mockup
+{const box=document.getElementById('sys');if(box){const blk=(title,sub,cls,groups)=>{let h=`<div class="sys__blk ${cls}"><div class="sys__hd"><h3>${title}</h3><small>${sub}</small></div>`;
+ groups.forEach(([n,c,list])=>{if(!list.length)return;h+=`<div class="sys__cat" style="--c:${c}">${esc(n)} · ${list.length}</div><div class="sys__grid">`+list.map(([u,cap])=>`<button type="button" class="sys__it" data-full="${u}" data-cap="${esc(cap)}"><img src="${u}" alt="${esc(cap)} · mockup" loading="lazy"><span>${esc(cap)}</span></button>`).join('')+'</div>'});
+ return h+'</div>'};
+ const grp=(id,keys)=>{const v=SYS[id];if(!v)return[];return v.cats.filter(c=>!keys||keys.includes(c[0])).map(([k,n,,,tc])=>{const seen=new Set();return[n,tc,v.items.filter(x=>x[1]===k).map(([f,,cap,m])=>[v.src(m&&m.m?m.m:f),cap]).filter(([u])=>!seen.has(u)&&seen.add(u))]})};
+ const an=grp('sg'),dg=[...grp('rs').map(g=>['Instagram · '+g[0],g[1],g[2]]),...grp('wb').map(g=>['Página web · '+g[0],g[1],g[2]])];
+ const cnt=a=>a.reduce((t,g)=>t+g[2].length,0);
+ box.innerHTML=blk('Piezas <span>analógicas</span>',`Físicas · ${cnt(an)} piezas`,'sys__ana',an)+blk('Piezas <span>digitales</span>',`Instagram y web · ${cnt(dg)} piezas`,'sys__dig',dg);}}
 // rails
 document.querySelectorAll('.railnav button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rail);r.scrollBy({left:+b.dataset.dir*r.clientWidth*.8,behavior:'smooth'})}));
 
@@ -1103,7 +1142,7 @@ document.querySelectorAll('.railnav button').forEach(b=>b.addEventListener('clic
 const lb=$('#lb'),li=$('#lb-img'),lc=$('#lb-cap'),ln=$('#lb-count');let group=[],idx=0;
 const show=i=>{idx=(i+group.length)%group.length;const b=group[idx];li.src=b.dataset.full;li.alt=b.dataset.cap;lc.textContent=b.dataset.cap;ln.textContent=group.length>1?`${idx+1} / ${group.length}`:'';lb.querySelector('.lb-prev').hidden=lb.querySelector('.lb-next').hidden=group.length<2};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-full]');if(!b||lb.contains(b))return;
-  const box=b.closest('.gallery,.feed,.rail,.finds,.profiles')||b;group=[...box.querySelectorAll('[data-full]')].filter(x=>!x.hidden);if(!group.length)group=[b];
+  const box=b.closest('.gallery,.feed,.rail,.finds,.profiles,.sys__blk')||b;group=[...box.querySelectorAll('[data-full]')].filter(x=>!x.hidden);if(!group.length)group=[b];
   show(group.indexOf(b));try{lb.showModal()}catch(_){lb.setAttribute('open','')}});
 lb.querySelector('.lb-close').addEventListener('click',()=>lb.close());
 lb.querySelector('.lb-prev').addEventListener('click',()=>show(idx-1));
