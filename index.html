@@ -533,6 +533,8 @@ section{position:relative}
 .refpop h3{font:800 24px/1.2 var(--display);color:var(--ink)}
 .refpop__sub{font:800 12.5px/1.4 var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--c);margin:6px 0 14px}
 .refpop p{font:500 15.5px/1.6 var(--font);color:var(--ink)}
+.refpop__img{display:block;height:150px;width:auto;margin:6px auto 18px;animation:tcBob 2.6s ease-in-out infinite}
+.refpop__img[hidden],.refpop [hidden]{display:none}
 .refpop__x{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:0;background:var(--t);color:var(--c);font-size:16px;cursor:pointer}
 .tree .refs b{font-size:15px;margin-bottom:4px}
 .tree .refs p{font-size:13.5px}
@@ -665,10 +667,10 @@ section{position:relative}
 #marca .tf__cap b{display:block;font-size:12px}
 #marca .tf__cap b+i{display:none}
 }
-#marca .tgrid .tab-card{grid-template-columns:50px 1fr auto}
-#marca .tgrid .tab-card p{display:none}
+#marca .tgrid .tab-card{display:flex;justify-content:flex-end;align-items:center;padding:16px 16px 16px;min-height:86px}
+#marca .tgrid .tab-card p,#marca .tgrid .tab-card>img{display:none}
 #marca .sal-name{font:800 15px/1.2 var(--display);color:var(--ink)}
-#marca .tgrid .ref-go{background:#fff}
+#marca .tgrid .ref-go{background:#fff;margin-left:auto}
 }
 @media (max-width:760px){.types{grid-template-columns:1fr}}
 @media (max-width:900px){.brand{grid-template-columns:1fr}.gfx{grid-template-columns:1fr 1fr}}
@@ -1069,7 +1071,7 @@ section{position:relative}
 .lb-prev{left:-22px}.lb-next{right:-22px}
 @media (max-width:640px){.lb-prev{left:4px}.lb-next{right:4px}.lb-close{right:4px;top:4px}}
 </style>
-<dialog class="refpop" id="refpop" aria-labelledby="refpop-t"><div class="refpop__box"><button type="button" class="refpop__x" aria-label="Cerrar">✕</button><span class="refpop__area"></span><h3 id="refpop-t"></h3><div class="refpop__sub"></div><p></p></div></dialog>
+<dialog class="refpop" id="refpop" aria-labelledby="refpop-t"><div class="refpop__box"><button type="button" class="refpop__x" aria-label="Cerrar">✕</button><img class="refpop__img" alt="" hidden><span class="refpop__area"></span><h3 id="refpop-t"></h3><div class="refpop__sub"></div><p></p></div></dialog>
 <dialog class="lightbox" id="lb" aria-label="Imagen ampliada">
   <figure><img id="lb-img" src="" alt=""><figcaption><span id="lb-cap"></span><span id="lb-count" style="color:#7a838c;font-weight:600;white-space:nowrap"></span></figcaption></figure>
   <button class="lb-btn lb-close" type="button" aria-label="Cerrar">✕</button>
@@ -1313,15 +1315,15 @@ c.addEventListener('mouseenter',stop);c.addEventListener('mouseleave',()=>{stop(
 {const d=document.getElementById('refpop');if(d){const box=d.querySelector('.refpop__box');
 document.querySelectorAll('#marco .tcol .refs li').forEach(li=>{const b=document.createElement('button');b.type='button';b.className='ref-go';b.textContent='→';b.setAttribute('aria-label','Ver aporte de '+li.querySelector('b').textContent);li.append(b);
  b.addEventListener('click',()=>{const col=li.closest('.tcol'),c=getComputedStyle(col).getPropertyValue('--c').trim();box.style.setProperty('--c',c);box.style.setProperty('--t',col.style.background||'#eef5fa');
+  d.querySelector('.refpop__img').hidden=true;d.querySelector('.refpop__area').hidden=false;d.querySelector('.refpop__sub').hidden=false;
   d.querySelector('.refpop__area').textContent=col.querySelector('.tab-card__tab').firstChild.textContent.trim();
   d.querySelector('h3').textContent=li.querySelector('b').textContent;d.querySelector('.refpop__sub').textContent=li.querySelector('em').textContent;d.querySelector('p').textContent=li.querySelector('p').textContent;d.showModal()})});
 d.querySelector('.refpop__x').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})}}
 {const d=document.getElementById('refpop');if(d){const box=d.querySelector('.refpop__box');
 document.querySelectorAll('#marca .tgrid .tab-card').forEach(card=>{const p=card.querySelector('p'),b=p.querySelector('b'),name=b.textContent.replace(/\.$/,''),txt=p.textContent.replace(b.textContent,'').trim(),tab=card.querySelector('.tab-card__tab'),area=tab.firstChild.textContent.trim(),sub=tab.querySelector('small').textContent;
- const n=document.createElement('span');n.className='sal-name';n.textContent=name;p.before(n);
  const go=document.createElement('button');go.type='button';go.className='ref-go';go.textContent='→';go.setAttribute('aria-label','Ver '+area);card.append(go);
  go.addEventListener('click',()=>{const cs=getComputedStyle(card);box.style.setProperty('--c',cs.getPropertyValue('--c').trim());box.style.setProperty('--t',cs.backgroundColor);
-  d.querySelector('.refpop__area').textContent=area;d.querySelector('h3').textContent=name;d.querySelector('.refpop__sub').textContent=sub;d.querySelector('p').textContent=txt;d.showModal()})})}}
+  const im=d.querySelector('.refpop__img'),ci=card.querySelector('img');im.src=ci.src;im.alt=ci.alt;im.hidden=false;d.querySelector('.refpop__area').hidden=true;d.querySelector('.refpop__sub').hidden=true;d.querySelector('h3').textContent=name;d.querySelector('p').textContent=txt;d.showModal()})})}}
 </script>
 </body>
 </html>
