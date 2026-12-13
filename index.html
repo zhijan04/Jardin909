@@ -346,17 +346,13 @@ section{position:relative}
 .pob .tcol{padding:70px 15px 15px;display:flex;flex-direction:column}
 .pob .badge{transform:scale(.82);transform-origin:top right}
 .pob__l{display:flex;flex-direction:column;gap:8px}
-.pob__l li{background:rgba(255,255,255,.78);border-radius:14px;padding:11px 15px;font:700 14px/1.35 var(--display);color:var(--ink);transition:background .3s,transform .3s}
+.pob__l li{background:rgba(255,255,255,.78);border-radius:14px;padding:11px 15px;font:400 14px/1.35 var(--display);color:var(--ink);transition:background .3s,transform .3s}
 .pob__l li:hover{background:#fff;transform:translateX(3px)}
 .pob__obj{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;background:#fff;border-radius:14px;padding:22px 20px}
-.pob__obj p{font:800 clamp(20px,1.8vw,25px)/1.2 var(--display);color:var(--ink);text-wrap:balance}
+.pob__obj p{font:400 clamp(20px,1.8vw,25px)/1.2 var(--display);color:var(--ink);text-wrap:balance}
 .pob__obj p span{color:var(--c)}
 .pob .tcol{overflow:hidden}
 .pob .tcol>:not(.tab-card__tab):not(.badge):not(.pob__wm){position:relative;z-index:1}.pob .tcol>.tab-card__tab,.pob .tcol>.badge{z-index:1}
-.pob__wm{position:absolute!important;z-index:0!important;right:-34px;bottom:-34px;width:190px;height:190px;background:var(--c);opacity:.13;pointer-events:none}
-.pob .tcol:nth-child(1) .pob__wm{clip-path:polygon(50% 8%,96% 92%,4% 92%);bottom:-46px}
-.pob .tcol:nth-child(2) .pob__wm{border-radius:34px;transform:rotate(45deg) scale(.82);right:-30px;bottom:-30px}
-.pob .tcol:nth-child(3) .pob__wm{border-radius:50%}
 .pob__obj{background:rgba(255,255,255,.78)}
 @media (max-width:900px){.pob{grid-template-columns:1fr}}
 </style>
@@ -371,17 +367,17 @@ section{position:relative}
             <div class="tab-card__tab">Problema<small>5 puntos</small></div>
             <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 19L12 5l8 14z" fill="currentColor"/></svg></span>
             <ul class="pob__l"><li>Sobrecarga visual</li><li>Falta de organización y jerarquía de la información</li><li>Falta de unidad visual</li><li>Señalética poco accesible</li><li>Dispersión de la información dirigida a las familias</li></ul>
-          <span class="pob__wm" aria-hidden="true"></span></article>
+          </article>
           <article class="tab-card tcol" style="background:rgba(213,170,240,.2);--c:#8f77bf">
             <div class="tab-card__tab">Oportunidad<small>2 puntos</small></div>
             <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><rect x="5.5" y="5.5" width="13" height="13" rx="3" transform="rotate(45 12 12)" fill="currentColor"/></svg></span>
             <ul class="pob__l"><li>Identidad institucional fuerte</li><li>Sin un sistema visual unificado</li></ul>
-          <span class="pob__wm" aria-hidden="true"></span></article>
+          </article>
           <article class="tab-card tcol" style="background:rgba(122,208,190,.2);--c:#569184">
             <div class="tab-card__tab">Objetivo<small>Propuesta</small></div>
             <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg></span>
             <div class="pob__obj"><p>Sistema Integral de <span>Identidad y Comunicación Visual</span></p></div>
-          <span class="pob__wm" aria-hidden="true"></span></article>
+          </article>
         </div>
       </div>
     </section>
