@@ -99,6 +99,7 @@ section{position:relative}
             <div class="nav__links">
               <a href="#tema">Tema</a><i aria-hidden="true"></i>
               <a href="#referencia">Marco referencial</a><i aria-hidden="true"></i>
+              <a href="#planteo">Planteo</a><i aria-hidden="true"></i>
               <a href="#marco">Marco teórico</a><i aria-hidden="true"></i>
               <a href="#diagnostico">Diagnóstico</a><i aria-hidden="true"></i>
               <a href="#partido">Partido conceptual</a><i aria-hidden="true"></i>
@@ -114,7 +115,7 @@ section{position:relative}
           <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú"><span></span></button>
         </nav>
         <div class="mobile-menu" id="mobile-menu">
-          <a href="#tema">Tema</a><a href="#referencia">Marco referencial</a><a href="#marco">Marco teórico</a><a href="#diagnostico">Diagnóstico</a><a href="#partido">Partido conceptual</a><a href="#marca">Rediseño</a><a href="#sistema">Sistema</a><a href="#senaletica">Señalética</a><a href="#redes">Redes sociales</a><a href="#web">Página web</a>
+          <a href="#tema">Tema</a><a href="#referencia">Marco referencial</a><a href="#planteo">Planteo</a><a href="#marco">Marco teórico</a><a href="#diagnostico">Diagnóstico</a><a href="#partido">Partido conceptual</a><a href="#marca">Rediseño</a><a href="#sistema">Sistema</a><a href="#senaletica">Señalética</a><a href="#redes">Redes sociales</a><a href="#web">Página web</a>
           <a href="#equipo" class="btn">Equipo</a>
         </div>
       </div>
@@ -341,6 +342,39 @@ section{position:relative}
     </section>
 
 <style>
+.pob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;padding-top:20px;position:relative}
+.pob__c{position:relative;background:#fff;border:2px solid var(--celeste);border-radius:var(--r-md);padding:44px 28px 28px;box-shadow:var(--shadow)}
+.pob__c h3{position:absolute;top:-20px;left:22px;right:22px;margin:0;background:var(--celeste);color:#fff;border-radius:12px;padding:9px 12px;font:900 18px/1.1 var(--display);letter-spacing:.06em;text-transform:uppercase;text-align:center}
+.pob__c+.pob__c::before{content:"";position:absolute;left:-27px;top:50%;width:20px;height:20px;margin-top:-10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3af3d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat}
+.pob__c ul li{position:relative;padding-left:16px;margin-bottom:8px;font-size:15px;line-height:1.45;color:var(--ink)}
+.pob__c ul li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:2px;background:var(--amarillo);transform:rotate(45deg)}
+.pob__c--obj p{font:800 clamp(19px,1.7vw,23px)/1.25 var(--display);color:var(--blue)}
+@media (max-width:900px){.pob{grid-template-columns:1fr;gap:44px}.pob__c+.pob__c::before{left:50%;top:-38px;margin:0 0 0 -10px;transform:rotate(90deg)}}
+</style>
+    <section class="sec" id="planteo" aria-labelledby="planteo-title">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow"><b>3</b>Planteo</span>
+          <h2 class="h2" id="planteo-title">Problema, oportunidad<br><span class="accent">y objetivo</span></h2>
+        </div>
+        <div class="pob">
+          <article class="pob__c">
+            <h3>Problema</h3>
+            <ul><li>Sobrecarga visual</li><li>Falta de organización y jerarquía de la información</li><li>Falta de unidad visual</li><li>Señalética poco accesible</li><li>Dispersión de la información dirigida a las familias</li></ul>
+          </article>
+          <article class="pob__c">
+            <h3>Oportunidad</h3>
+            <ul><li>Identidad institucional fuerte</li><li>Sin un sistema visual unificado</li></ul>
+          </article>
+          <article class="pob__c pob__c--obj">
+            <h3>Objetivo</h3>
+            <p>Sistema Integral de Identidad y Comunicación Visual</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<style>
 .theory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
 .tcol{padding:84px 16px 16px}
 .tcol .badge{color:var(--c)}
@@ -371,7 +405,7 @@ section{position:relative}
     <section class="sec" id="marco" aria-labelledby="marco-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>3</b>Marco teórico</span>
+          <span class="eyebrow"><b>4</b>Marco teórico</span>
           <h2 class="h2" id="marco-title">Pedagogía, comunicación<br><span class="accent">y diseño en diálogo</span></h2>
         </div>
         <div class="theory">
@@ -467,7 +501,7 @@ section{position:relative}
     <section class="sec" id="diagnostico" aria-labelledby="diag-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>4</b>Diagnóstico</span>
+          <span class="eyebrow"><b>5</b>Diagnóstico</span>
           <h2 class="h2" id="diag-title">Sobrecarga visual<br><span class="accent">en el entorno escolar</span></h2>
         </div>
         <div class="diag-top">
@@ -542,7 +576,7 @@ section{position:relative}
     <section class="sec" id="partido" aria-labelledby="partido-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>5</b>Partido conceptual</span>
+          <span class="eyebrow"><b>6</b>Partido conceptual</span>
           <h2 class="h2" id="partido-title">Las niñas y los niños<br><span class="accent">como sujetos de aprendizaje</span></h2>
         </div>
         <div class="tree">
@@ -703,7 +737,7 @@ section{position:relative}
     <section class="sec" id="marca" aria-labelledby="marca-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>6</b>Rediseño</span>
+          <span class="eyebrow"><b>7</b>Rediseño</span>
           <h2 class="h2" id="marca-title">De la marca madre<br><span class="accent">a una identidad como sistema</span></h2>
         </div>
         <div class="brand">
@@ -826,7 +860,7 @@ section{position:relative}
     <section class="sec" id="sistema" aria-labelledby="sys-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>7</b>Sistema</span>
+          <span class="eyebrow"><b>8</b>Sistema</span>
           <h2 class="h2" id="sys-title">Todas las piezas,<br><span class="accent">un mismo sistema</span></h2>
           <p class="lead">Vista general de todas las piezas gráficas del sistema: analógicas para el espacio físico del jardín y digitales para Instagram y la página web.</p>
         </div>
@@ -836,7 +870,7 @@ section{position:relative}
     <section class="sec" id="senaletica" aria-labelledby="sen-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>8</b>Señalética</span>
+          <span class="eyebrow"><b>9</b>Señalética</span>
           <h2 class="h2" id="sen-title">Señalética<br><span class="accent">y gráfica ambiental</span></h2>
           <p class="lead">Identificación por salas: puertas de ingreso y espacios comunes (preceptoría, baños, biblioteca y salas de colores), mapas, territorios y murales a la escala de las infancias.</p>
         </div>
@@ -875,7 +909,7 @@ section{position:relative}
     <section class="sec" id="redes" aria-labelledby="redes-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>9</b>Redes sociales</span>
+          <span class="eyebrow"><b>10</b>Redes sociales</span>
           <h2 class="h2" id="redes-title">Redes sociales<br><span class="accent">Instagram</span></h2>
           <p class="lead">Carruseles, posteos individuales, plantillas e historias que unifican la comunicación del jardín con su comunidad.</p>
         </div>
@@ -917,7 +951,7 @@ section{position:relative}
     <section class="sec" id="web" aria-labelledby="web-title">
       <div class="wrap">
         <div class="head">
-          <span class="eyebrow"><b>10</b>Página web</span>
+          <span class="eyebrow"><b>11</b>Página web</span>
           <h2 class="h2" id="web-title">Página web<br><span class="accent">PC y mobile</span></h2>
         </div>
         <div class="sg" id="wb">
