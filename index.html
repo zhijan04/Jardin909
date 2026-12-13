@@ -820,9 +820,14 @@ section{position:relative}
 @keyframes peekOut{from{translate:0 0}to{translate:var(--x) 0}}
 @keyframes peekIdle{0%,100%{rotate:var(--r)}50%{rotate:calc(var(--r) - 6deg)}}
 .ty2__list{position:relative;z-index:1;margin:0;background:#fff;border-radius:var(--r-md);padding:6px 28px;box-shadow:var(--shadow)}
-.ty2__msg{padding:24px 0}
-.ty2__msg p{font:500 14.5px/1.65 var(--font);color:var(--ink);text-align:justify;hyphens:auto}
-.ty2__msg p+p{margin-top:10px}
+.ty2__msg{list-style:none;margin:0;padding:22px 0;display:grid;gap:0}
+.ty2__msg li{display:grid;grid-template-columns:40px 1fr;gap:16px;align-items:start;padding:14px 0}
+.ty2__msg li+li{border-top:1.5px dashed rgba(129,201,239,.6)}
+.ty2__ic{width:40px;height:40px;border-radius:12px;background:var(--t);color:var(--c);display:grid;place-items:center}
+.ty2__ic svg{width:20px;height:20px}
+.ty2__msg h3{font:800 11.5px/1.4 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:2px 0 5px}
+.ty2__msg p{font:500 14.5px/1.6 var(--font);color:var(--ink);text-align:justify;hyphens:auto}
+.ty2__msg b{font-weight:800;color:var(--blue)}
 .ty2__list dl{margin:0}
 .ty2__list dl>div{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:18px 0;border-bottom:1.5px dashed rgba(129,201,239,.7)}
 .ty2__list dl>div:last-child{border:0}
@@ -856,11 +861,14 @@ section{position:relative}
               <img class="ty2__peek ty2__dl" src="assets/dolphin.svg" alt="">
             </div>
             <div class="ty2__list">
-              <div class="ty2__msg">
-                <p>Queremos agradecer, en primer lugar, a nuestros docentes de Proyecto Final de Tesis, Ricardo Daniel Tomasello y María Julia Buñol, por el acompañamiento, las correcciones y la confianza a lo largo de todo el proceso. A la Escuela Superior de Arquitectura y Diseño de la Universidad de Morón y a cada docente que nos acompañó durante la carrera.</p>
-                <p>Al Jardín de Infantes N.º 909 “Malvinas Argentinas” y a su directora, Gabriela, por abrirnos las puertas de la institución y facilitar la información necesaria para este trabajo. A la inspectora de Nivel Inicial, Lic. Marina Sperani, y a la Lic. Daiana Palacios, por sus aportes, que orientaron muchas de las decisiones de este proyecto.</p>
-                <p>A nuestras familias, amigas y amigos, por su paciencia y su apoyo incondicional. Y a cada integrante de este equipo, por el compromiso, el trabajo compartido y la travesía que hicimos juntos.</p>
-              </div>
+              <ol class="ty2__msg">
+                <li style="--c:#185d9f;--t:#e2f2fb"><span class="ty2__ic"><svg viewBox="0 0 20 20"><path d="M3 17 17 17 17 3z" fill="currentColor"/></svg></span><div><h3>Docentes</h3><p>Queremos agradecer, en primer lugar, a nuestros docentes de Proyecto Final de Tesis, <b>Ricardo Daniel Tomasello</b> y <b>María Julia Buñol</b>, por el acompañamiento, las correcciones y la confianza a lo largo de todo el proceso.</p></div></li>
+                <li style="--c:#67a1bf;--t:#e2f2fb"><span class="ty2__ic"><svg viewBox="0 0 20 20"><rect x="4" y="4" width="12" height="12" transform="rotate(45 10 10)" fill="currentColor"/></svg></span><div><h3>Universidad</h3><p>A la <b>Escuela Superior de Arquitectura y Diseño</b> de la Universidad de Morón y a cada docente que nos acompañó durante la carrera.</p></div></li>
+                <li style="--c:#e49a1d;--t:#fdecd0"><span class="ty2__ic"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="currentColor"/></svg></span><div><h3>El jardín</h3><p>Al <b>Jardín de Infantes N.º 909 “Malvinas Argentinas”</b> y a su directora, <b>Gabriela</b>, por abrirnos las puertas de la institución y facilitar la información necesaria para este trabajo.</p></div></li>
+                <li style="--c:#8f77bf;--t:#f1e5fa"><span class="ty2__ic"><svg viewBox="0 0 20 20"><path d="M3 17 17 17 17 3z" fill="currentColor"/></svg></span><div><h3>Especialistas</h3><p>A la inspectora de Nivel Inicial, <b>Lic. Marina Sperani</b>, y a la <b>Lic. Daiana Palacios</b>, por sus aportes, que orientaron muchas de las decisiones de este proyecto.</p></div></li>
+                <li style="--c:#e07f6c;--t:#ffe7e2"><span class="ty2__ic"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="currentColor"/></svg></span><div><h3>Familias</h3><p>A nuestras <b>familias, amigas y amigos</b>, por su paciencia y su apoyo incondicional.</p></div></li>
+                <li style="--c:#569184;--t:#dff4ef"><span class="ty2__ic"><svg viewBox="0 0 20 20"><rect x="4" y="4" width="12" height="12" transform="rotate(45 10 10)" fill="currentColor"/></svg></span><div><h3>El equipo</h3><p>Y a cada integrante de <b>este equipo</b>, por el compromiso, el trabajo compartido y la travesía que hicimos juntos.</p></div></li>
+              </ol>
             </div>
             </div>
         </div>
