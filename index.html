@@ -643,6 +643,10 @@ section{position:relative}
 #marca .tab-card>img{height:50px!important;margin:0!important;justify-self:center}
 #marca .tab-card p{font-size:11.5px;line-height:1.38}
 #marca .tab-card__tab{font-size:12px;padding:5px 20px 9px 9px}
+#marca .tgrid .tab-card{grid-template-columns:50px 1fr auto}
+#marca .tgrid .tab-card p{display:none}
+#marca .sal-name{font:800 15px/1.2 var(--display);color:var(--ink)}
+#marca .tgrid .ref-go{background:#fff}
 }
 @media (max-width:760px){.types{grid-template-columns:1fr}}
 @media (max-width:900px){.brand{grid-template-columns:1fr}.gfx{grid-template-columns:1fr 1fr}}
@@ -1290,6 +1294,12 @@ document.querySelectorAll('#marco .tcol .refs li').forEach(li=>{const b=document
   d.querySelector('.refpop__area').textContent=col.querySelector('.tab-card__tab').firstChild.textContent.trim();
   d.querySelector('h3').textContent=li.querySelector('b').textContent;d.querySelector('.refpop__sub').textContent=li.querySelector('em').textContent;d.querySelector('p').textContent=li.querySelector('p').textContent;d.showModal()})});
 d.querySelector('.refpop__x').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})}}
+{const d=document.getElementById('refpop');if(d){const box=d.querySelector('.refpop__box');
+document.querySelectorAll('#marca .tgrid .tab-card').forEach(card=>{const p=card.querySelector('p'),b=p.querySelector('b'),name=b.textContent.replace(/\.$/,''),txt=p.textContent.replace(b.textContent,'').trim(),tab=card.querySelector('.tab-card__tab'),area=tab.firstChild.textContent.trim(),sub=tab.querySelector('small').textContent;
+ const n=document.createElement('span');n.className='sal-name';n.textContent=name;p.before(n);
+ const go=document.createElement('button');go.type='button';go.className='ref-go';go.textContent='→';go.setAttribute('aria-label','Ver '+area);card.append(go);
+ go.addEventListener('click',()=>{const cs=getComputedStyle(card);box.style.setProperty('--c',cs.getPropertyValue('--c').trim());box.style.setProperty('--t',cs.backgroundColor);
+  d.querySelector('.refpop__area').textContent=area;d.querySelector('h3').textContent=name;d.querySelector('.refpop__sub').textContent=sub;d.querySelector('p').textContent=txt;d.showModal()})})}}
 </script>
 </body>
 </html>
