@@ -681,25 +681,21 @@ section{position:relative}
 #rs .sg__thumbs button{width:96px}#rs .sg__thumbs img{aspect-ratio:4/5;object-position:top}
 #rs .sg__view,#wb .sg__view{background:#fff}#sg[data-cat=afi] .sg__view,#sg[data-cat=mapas] .sg__view,#sg[data-cat=senal] .sg__view,#sg[data-cat=celeste] .sg__view,#sg[data-cat=verde] .sg__view,#sg[data-cat=lila] .sg__view{background:#fff}#sg[data-cat=celeste] .sg__view img,#sg[data-cat=verde] .sg__view img,#sg[data-cat=lila] .sg__view img{padding:18px 0}#sg[data-cat=celeste] .sg__thumbs img,#sg[data-cat=verde] .sg__thumbs img,#sg[data-cat=lila] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=senal] .sg__view img{padding:18px 0}#sg[data-cat=senal] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=afi] .sg__view img,#sg[data-cat=mapas] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=mapas] .sg__thumbs button{width:84px}#sg[data-cat=mapas] .sg__thumbs img{aspect-ratio:3/4}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
 @media (max-width:640px){.sg__panel{padding:12px}.sg__thumbs button{width:110px}.sg__main figcaption{flex-direction:column;align-items:flex-start}}
-.sys{display:flex;flex-direction:column;gap:46px}
-.sys__blk{background:#fff;border-radius:var(--r-lg);padding:28px 28px 30px;box-shadow:var(--shadow)}
-.sys__hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:6px}
+.sys{display:flex;flex-direction:column;gap:28px}
+.sys__blk{background:#fff;border-radius:var(--r-lg);padding:24px 24px 26px;box-shadow:var(--shadow)}
+.sys__hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px}
 .sys__hd h3{font:800 22px/1.2 var(--display);color:var(--ink)}
 .sys__hd h3 span{color:var(--blue)}
 .sys__hd small{font:800 12px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.sys__cat{display:flex;align-items:center;gap:10px;font:800 11.5px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:24px 0 12px}
-.sys__cat::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
-.sys__cat::after{content:"";flex:1;border-top:1.5px dashed var(--c);opacity:.35}
-.sys__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.sys__it{border:0;padding:0;background:#f4f1ea;border-radius:12px;overflow:hidden;cursor:zoom-in;aspect-ratio:1;position:relative;transition:transform .25s,box-shadow .25s}
-.sys__it img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-.sys__dig .sys__it{background:#fff;outline:1.5px solid #eef2f5;outline-offset:-1.5px}
-.sys__dig .sys__it img{object-fit:contain}
-.sys__it:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(24,93,159,.14)}
-.sys__it:hover img{transform:scale(1.04)}
-.sys__it span{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:8px;padding:5px 8px;font:700 11px/1.3 var(--font);color:var(--ink);text-align:left;opacity:0;transform:translateY(4px);transition:.25s}
+.sys__flow{--h:118px;display:flex;flex-wrap:wrap;gap:8px}
+.sys__flow::after{content:"";flex:999 1 0}
+.sys__it{flex:calc(var(--ar)*100) 1 calc(var(--ar)*var(--h));border:0;padding:0;background:#fff;border-radius:8px;overflow:hidden;cursor:zoom-in;position:relative;box-shadow:0 0 0 1px #edf0f3;transition:transform .25s,box-shadow .25s}
+.sys__it i{display:block;position:relative;overflow:hidden}
+.sys__it img{position:absolute;max-width:none;transition:transform .5s}
+.sys__it:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #e2e8ee,0 10px 22px rgba(24,93,159,.16);z-index:1}
+.sys__it span{position:absolute;left:6px;right:6px;bottom:6px;background:rgba(255,255,255,.94);border-radius:7px;padding:4px 7px;font:700 10.5px/1.3 var(--font);color:var(--ink);text-align:left;opacity:0;transform:translateY(4px);transition:.25s;pointer-events:none}
 .sys__it:hover span,.sys__it:focus-visible span{opacity:1;transform:none}
-@media (max-width:640px){.sys__blk{padding:20px 16px}.sys__grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.sys__blk{padding:18px 14px}.sys__flow{--h:84px;gap:6px}}
 @media (max-width:900px){.gallery{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.gallery{grid-template-columns:1fr}}
 </style>
@@ -708,7 +704,7 @@ section{position:relative}
         <div class="head">
           <span class="eyebrow"><b>7</b>Sistema</span>
           <h2 class="h2" id="sys-title">Todas las piezas,<br><span class="accent">un mismo sistema</span></h2>
-          <p class="lead">Vista general de cada pieza aplicada en su contexto real: piezas analógicas para el espacio físico del jardín y piezas digitales para Instagram y la página web.</p>
+          <p class="lead">Vista general de todas las piezas gráficas del sistema: analógicas para el espacio físico del jardín y digitales para Instagram y la página web.</p>
         </div>
         <div class="sys" id="sys"></div>
       </div>
@@ -1070,7 +1066,7 @@ const escala=(meta,im)=>{const rows=meta.rows||[['Medida',meta.medida]];const md
   const k=Math.min((r.width-pl)/im.naturalWidth,(r.height-pt)/im.naturalHeight),dw=im.naturalWidth*k*(b[2]-b[0]),dh=im.naturalHeight*k*(b[3]-b[1]);
   let d=Math.max(dw,dh);if(u==='cm')d=d*2.54/96;const n=Math.max(rw,rh)/d;
   return n>=1?`1:${Math.round(n)}`:`${Math.round(1/n)}:1`};
-const SYS={};const viewer=(root,items,cats,src)=>{SYS[root.id]={items,cats,src};const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
+const SYS=window.__SYS={};const viewer=(root,items,cats,src)=>{SYS[root.id]={items,cats,src};const tabs=root.querySelector('.sg__tabs'),thumbs=root.querySelector('.sg__thumbs'),q=c=>root.querySelector(c);let cur=[],ci=0;
 tabs.innerHTML=cats.map(([k,n,tb,pb,tc],i)=>`<button class="sg__tab" role="tab" type="button" data-k="${k}" aria-selected="${i===0}" style="--tb:${tb};--tc:${tc}">${esc(n)} <i>${items.filter(x=>x[1]===k).length}</i></button>`).join('');
 let mode='pieza';
 const tools=q('.sg__tools'),ficha=q('.sg__ficha');
@@ -1127,14 +1123,14 @@ viewer($('#wb'),[
  [['pc','PC','rgba(129,201,239,.2)','rgba(129,201,239,.2)','#67a1bf'],['mob','Mobile','rgba(213,170,240,.2)','rgba(213,170,240,.2)','#8f77bf']],f=>`assets/${f}.jpg`);
 
 
-// sistema: todas las piezas en mockup
-{const box=document.getElementById('sys');if(box){const blk=(title,sub,cls,groups)=>{let h=`<div class="sys__blk ${cls}"><div class="sys__hd"><h3>${title}</h3><small>${sub}</small></div>`;
- groups.forEach(([n,c,list])=>{if(!list.length)return;h+=`<div class="sys__cat" style="--c:${c}">${esc(n)} · ${list.length}</div><div class="sys__grid">`+list.map(([u,cap])=>`<button type="button" class="sys__it" data-full="${u}" data-cap="${esc(cap)}"><img src="${u}" alt="${esc(cap)} · mockup" loading="lazy"><span>${esc(cap)}</span></button>`).join('')+'</div>'});
- return h+'</div>'};
- const grp=(id,keys)=>{const v=SYS[id];if(!v)return[];return v.cats.filter(c=>!keys||keys.includes(c[0])).map(([k,n,,,tc])=>{const seen=new Set();return[n,tc,v.items.filter(x=>x[1]===k).map(([f,,cap,m])=>[v.src(m&&m.m?m.m:f),cap]).filter(([u])=>!seen.has(u)&&seen.add(u))]})};
- const an=grp('sg'),dg=[...grp('rs').map(g=>['Instagram · '+g[0],g[1],g[2]]),...grp('wb').map(g=>['Página web · '+g[0],g[1],g[2]])];
- const cnt=a=>a.reduce((t,g)=>t+g[2].length,0);
- box.innerHTML=blk('Piezas <span>analógicas</span>',`Físicas · ${cnt(an)} piezas`,'sys__ana',an)+blk('Piezas <span>digitales</span>',`Instagram y web · ${cnt(dg)} piezas`,'sys__dig',dg);}}
+// sistema: todas las piezas (pieza gráfica) en grilla justificada
+{const box=document.getElementById('sys');if(box){const PM={"assets/af-mapa-p.jpg":[1130,1600,0.048,0.178,0.958,0.884],"assets/se-bienvenidos-p.jpg":[1600,466,0.016,0.055,0.984,0.945],"assets/se-direccional-p.jpg":[2538,1556,0.03,0.049,0.97,0.951],"assets/se-ident-p.jpg":[2010,702,0.038,0.109,0.962,0.891],"assets/se-faro-p.jpg":[1130,1600,0.034,0.036,0.966,0.964],"assets/se-mareas-p.jpg":[1130,1600,0.034,0.142,0.966,0.89],"assets/se-muelle-p.jpg":[1130,1600,0.034,0.036,0.966,0.964],"assets/se-puerto-p.jpg":[1600,657,0.026,0.059,0.976,0.941],"assets/sc-barco-p.jpg":[1600,1600,0.072,0.08,0.996,0.978],"assets/sc-cal-p.jpg":[1131,1600,0.034,0.036,0.966,0.964],"assets/sc-bano-p.jpg":[1600,1083,0.028,0.036,0.974,0.964],"assets/sc-entrada-p.jpg":[1400,1400,0.1,0.1,0.9,0.9],"assets/sc-colores-p.jpg":[1131,1600,0.0,0.0,1.0,1.0],"assets/sc-coral-p.jpg":[971,1600,0.023,0.078,0.977,0.99],"assets/sc-estrella-p.jpg":[1133,1600,0.0,0.0,1.0,1.0],"assets/sc-ciclo-p.jpg":[1600,1143,0.0,0.0,1.0,1.0],"assets/sv-barco-p.jpg":[1600,1546,0.04,0.041,0.958,0.959],"assets/sv-cal-p.jpg":[1131,1600,0.0,0.0,1.0,1.0],"assets/sv-bano-p.jpg":[1600,1067,0.0,0.0,1.0,1.0],"assets/sv-entrada-p.jpg":[1400,1400,0.056,0.056,0.944,0.944],"assets/sv-colores-p.jpg":[1131,1600,0.0,0.0,1.0,1.0],"assets/sv-coral-p.jpg":[1014,1600,0.0,0.0,1.0,1.0],"assets/sv-delfin-p.jpg":[1133,1600,0.0,0.0,1.0,1.0],"assets/sv-normas-p.jpg":[1600,1144,0.0,0.0,1.0,1.0],"assets/sl-barco-p.jpg":[1600,1547,0.042,0.041,0.958,0.957],"assets/sl-tangram-p.jpg":[1131,1600,0.0,0.0,1.0,1.0],"assets/sl-bano-p.jpg":[1600,1067,0.0,0.0,1.0,1.0],"assets/sl-entrada-p.jpg":[1400,1400,0.056,0.056,0.944,0.944],"assets/sl-colores-p.jpg":[1224,1600,0.0,0.0,1.0,1.0],"assets/sl-coral-p.jpg":[1014,1600,0.0,0.0,1.0,1.0],"assets/sl-caballito-p.jpg":[1133,1600,0.0,0.0,1.0,1.0],"assets/sl-formas-p.jpg":[1143,1600,0.0,0.0,1.0,1.0],"assets/se-manos-p.jpg":[1600,917,0.03,0.038,0.974,0.937],"assets/se-cartelera-p.jpg":[1598,1600,0.072,0.026,0.926,0.974],"assets/af-insc-p.jpg":[1131,1600,0.0,0.0,1.0,1.0],"assets/af-menu-p.jpg":[1131,1600,0.0,0.0,1.0,1.0],"assets/af-3r-p.jpg":[1131,1600,0.0,0.0,1.0,1.0],"assets/c1-1p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/c1-2p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/c1-3p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/c1-4p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/c2-1p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/c2-2p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/c2-3p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/c2-4p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/c2-5p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-bienvenida-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-diversidad-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-exploradores-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-museo-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-experiencias-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-walsh-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-inscripciones-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-3r-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-soberania-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/po-botanico-p.jpg":[1280,1600,0.0,0.0,1.0,1.0],"assets/hi-insc2027-p.jpg":[900,1600,0.0,0.0,1.0,1.0],"assets/hi-abiertas-p.jpg":[900,1600,0.0,0.0,1.0,1.0],"assets/hi-aviso-p.jpg":[900,1600,0.0,0.0,1.0,1.0],"assets/hi-reunion-p.jpg":[900,1600,0.0,0.0,1.0,1.0],"assets/hi-lila-p.jpg":[900,1600,0.0,0.0,1.0,1.0],"assets/hi-celeste-p.jpg":[900,1600,0.0,0.0,1.0,1.0],"assets/hi-verde-p.jpg":[900,1600,0.0,0.0,1.0,1.0],"assets/r158.jpg":[700,1517,0.0,0.026,1.0,1.0],"assets/r159.jpg":[700,1517,0.0,0.026,1.0,0.904],"assets/wb-inicio-pc-p.jpg":[1600,1000,0.0,0.016,1.0,1.0],"assets/wb-jardin-pc-p.jpg":[1600,1174,0.0,0.014,1.0,1.0],"assets/wb-salas-pc-p.jpg":[1600,1000,0.0,0.016,1.0,1.0],"assets/wb-novedades-pc-p.jpg":[1600,1000,0.0,0.016,1.0,1.0],"assets/wb-contacto-pc-p.jpg":[1600,2047,0.0,0.008,1.0,1.0],"assets/wb-inicio-mob-p.jpg":[900,1532,0.0,0.01,1.0,1.0],"assets/wb-jardin-mob-p.jpg":[900,2986,0.0,0.006,1.0,1.0],"assets/wb-salas-mob-p.jpg":[900,1532,0.0,0.01,1.0,1.0],"assets/wb-novedades-mob-p.jpg":[900,1532,0.0,0.01,1.0,1.0],"assets/wb-contacto-mob-p.jpg":[900,4463,0.0,0.004,1.0,1.0]};
+ const list=(id,pre)=>{const v=__SYS[id];if(!v)return[];const cn=Object.fromEntries(v.cats.map(c=>[c[0],c[1]]));return v.items.map(([f,k,cap])=>[v.src(f),(pre||'')+cn[k]+' · '+cap])};
+ const tile=([u,cap])=>{const m=PM[u]||[1,1,0,0,1,1],bw=m[4]-m[2],bh=m[5]-m[3],ar=(m[0]*bw)/(m[1]*bh);
+  return `<button type="button" class="sys__it" style="--ar:${ar.toFixed(3)}" data-full="${u}" data-cap="${esc(cap)}"><i style="padding-bottom:${(100/ar).toFixed(2)}%"><img src="${u}" alt="${esc(cap)}" loading="lazy" style="width:${(100/bw).toFixed(2)}%;height:${(100/bh).toFixed(2)}%;left:${(-m[2]/bw*100).toFixed(2)}%;top:${(-m[3]/bh*100).toFixed(2)}%"></i><span>${esc(cap)}</span></button>`};
+ const blk=(t,sub,items)=>`<div class="sys__blk"><div class="sys__hd"><h3>${t}</h3><small>${sub} · ${items.length} piezas</small></div><div class="sys__flow">${items.map(tile).join('')}</div></div>`;
+ const an=list('sg'),dg=[...list('rs','Instagram · '),...list('wb','Web · ')];
+ box.innerHTML=blk('Piezas <span>analógicas</span>','Físicas',an)+blk('Piezas <span>digitales</span>','Instagram y web',dg);}}
 // rails
 document.querySelectorAll('.railnav button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rail);r.scrollBy({left:+b.dataset.dir*r.clientWidth*.8,behavior:'smooth'})}));
 
