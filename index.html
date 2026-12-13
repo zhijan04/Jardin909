@@ -47,7 +47,7 @@ section{position:relative}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:800 12px var(--display);color:var(--blue);background:#fff;border-radius:999px;padding:6px 14px 6px 8px;margin-bottom:30px;box-shadow:var(--shadow)}
 .eyebrow b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--amarillo);color:#2a2010;font-size:11px}
 .h2{font:800 clamp(26px,3vw,38px)/.98 var(--display);color:var(--ink);text-wrap:balance}
-.h2 + .lead{margin-top:20px}
+.h2 + .lead{margin-top:25px}
 .lead{font-size:15px;line-height:1.6;color:#3b4652;max-width:640px}
 .head{margin-bottom:25px}
 .subhead{font:800 16px var(--display);color:var(--blue);margin:44px 0 16px;display:flex;align-items:center;gap:10px}
@@ -500,9 +500,7 @@ section{position:relative}
 .tree__branches{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;padding-top:0;margin-top:0}
 /* marco teórico compacto: entra completo en pantalla */
 #marco{padding-bottom:36px}
-#sistema{padding-top:6px;padding-bottom:30px}#sistema .head{margin-bottom:0}#sistema .eyebrow{margin-bottom:14px}
-#marco .head{margin-bottom:26px}
-#marco .eyebrow{margin-bottom:16px}
+#sistema{padding-top:6px;padding-bottom:30px}
 #marco .tcol{padding:70px 15px 15px}
 #marco .tab-card__tab{font-size:12px;padding:5px 20px 10px 9px}
 #marco .badge{transform:scale(.82);transform-origin:top right}
@@ -611,8 +609,6 @@ section{position:relative}
 /* rediseño compacto: entra completo en pantalla */
 @media (min-width:901px){
 #marca{padding-top:6px;padding-bottom:14px}
-#marca .head{margin-bottom:14px}
-#marca .eyebrow{margin-bottom:10px}
 #marca .brand{grid-template-columns:.62fr 2fr;gap:12px}
 #marca .brand__old{padding:14px 16px;gap:8px}
 #marca .brand__old img{width:100%;max-width:118px}
@@ -673,7 +669,6 @@ section{position:relative}
 .brand-zoom{display:block;margin:auto 0;width:100%;display:flex;justify-content:center}
 @media (min-width:901px){
 #marca{padding-bottom:40px}
-#marca .head{margin-bottom:24px}
 #marca .brand{gap:16px}
 #marca .brand__old,#marca .brand__new{padding:22px 24px}
 #marca .brand__old .brand-zoom img{max-width:200px}
@@ -797,7 +792,7 @@ section{position:relative}
 #rs .sg__thumbs button{width:96px}#rs .sg__thumbs img{aspect-ratio:4/5;object-position:top}
 #rs .sg__view,#wb .sg__view{background:#fff}#sg[data-cat=afi] .sg__view,#sg[data-cat=mapas] .sg__view,#sg[data-cat=senal] .sg__view,#sg[data-cat=celeste] .sg__view,#sg[data-cat=verde] .sg__view,#sg[data-cat=lila] .sg__view{background:#fff}#sg[data-cat=celeste] .sg__view img,#sg[data-cat=verde] .sg__view img,#sg[data-cat=lila] .sg__view img{padding:18px 0}#sg[data-cat=celeste] .sg__thumbs img,#sg[data-cat=verde] .sg__thumbs img,#sg[data-cat=lila] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=senal] .sg__view img{padding:18px 0}#sg[data-cat=senal] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=afi] .sg__view img,#sg[data-cat=mapas] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=mapas] .sg__thumbs button{width:84px}#sg[data-cat=mapas] .sg__thumbs img{aspect-ratio:3/4}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
 @media (max-width:640px){.sg__panel{padding:12px}.sg__thumbs button{width:110px}.sg__main figcaption{flex-direction:column;align-items:flex-start}}
-.sys{margin-top:52px}
+.sys{margin-top:66px}
 .sysf{position:relative;background:rgba(129,201,239,.2);border-radius:0 var(--r-lg) var(--r-lg) var(--r-lg);padding:20px 22px 22px;transition:background .3s}
 .sysf[data-on=dig]{background:rgba(213,170,240,.2)}
 .sysf__tabs{position:absolute;left:0;bottom:100%;display:flex;gap:6px}
@@ -816,10 +811,10 @@ section{position:relative}
 .sysf__chip[aria-selected=true] i{background:rgba(255,255,255,.25)}
 .sys__it[hidden]{display:none}
 .sys__blk[hidden]{display:none}
-.sys__flow{--h:92px;display:flex;flex-wrap:wrap;gap:8px}
-.sys__flow::after{content:"";flex:999 1 0}
-.sys__it{flex:calc(var(--ar)*100) 1 calc(var(--ar)*var(--h));border:0;padding:0;background:#fff;border-radius:8px;overflow:hidden;cursor:zoom-in;position:relative;box-shadow:0 2px 6px rgba(24,93,159,.06);transition:transform .25s,box-shadow .25s}
-.sys__it i{display:block;position:relative;overflow:hidden}
+.sys__flow{--h:104px;display:flex;flex-wrap:wrap;gap:8px}
+.sys__flow::after{display:none}
+.sys__it{flex:none;border:0;padding:0;background:#fff;border-radius:8px;overflow:hidden;cursor:zoom-in;position:relative;box-shadow:0 2px 6px rgba(24,93,159,.06);transition:transform .25s,box-shadow .25s}
+.sys__it i{display:block;position:relative;overflow:hidden;width:100%;height:100%;padding:0!important}
 .sys__it img{position:absolute;max-width:none;transition:transform .5s}
 .sys__it:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #e2e8ee,0 10px 22px rgba(24,93,159,.16);z-index:1}
 .sys__it span{position:absolute;left:6px;right:6px;bottom:6px;background:rgba(255,255,255,.94);border-radius:7px;padding:4px 7px;font:700 10.5px/1.3 var(--font);color:var(--ink);text-align:left;opacity:0;transform:translateY(4px);transition:.25s;pointer-events:none}
@@ -1261,8 +1256,13 @@ viewer($('#wb'),[
  const blk=(k,items,on,groups)=>`<div class="sys__blk" data-sp="${k}"${on?'':' hidden'}>${chips(groups,items)}<div class="sys__flow">${items.map(tile).join('')}</div></div>`;
  const an=list('sg'),dg=[...list('rs','Instagram · ','rs'),...list('wb','Web · ','wb')];
  const ga=(__SYS.sg?__SYS.sg.cats:[]).map(c=>[c[0],c[1],c[4]]),gd=[['rs','Redes sociales','#67a1bf'],['wb','Página web','#8f77bf']];
+
+ const lay=bk=>{const fl=bk.querySelector('.sys__flow');if(!fl||bk.hidden)return;const W=fl.clientWidth,g=8,H=parseFloat(getComputedStyle(fl).getPropertyValue('--h'))||100,mx=H*1.3,its=[...fl.querySelectorAll('.sys__it:not([hidden])')];let row=[],sum=0;
+  const put=(r,h)=>r.forEach(t=>{const a=+t.style.getPropertyValue('--ar');t.style.width=(a*h).toFixed(1)+'px';t.style.height=h.toFixed(1)+'px'});
+  its.forEach(t=>{const a=+t.style.getPropertyValue('--ar');row.push(t);sum+=a;if(sum*H+g*(row.length-1)>=W){const h=Math.min(mx,(W-g*(row.length-1))/sum);put(row,h);row=[];sum=0}});if(row.length)put(row,H)};
+ const relay=()=>box.querySelectorAll('.sys__blk').forEach(lay);
  box.innerHTML=`<div class="sysf" data-on="ana"><div class="sysf__tabs" role="tablist"><button type="button" role="tab" class="sysf__tab" data-k="ana" aria-selected="true">Analógicas <i>${an.length}</i></button><button type="button" role="tab" class="sysf__tab" data-k="dig" aria-selected="false">Digitales <i>${dg.length}</i></button></div>`+blk('ana',an,1,ga)+blk('dig',dg,0,gd)+'</div>';
- const f=box.querySelector('.sysf');f.querySelectorAll('.sys__blk').forEach(bk=>{const g=bk.querySelector('.sysf__chip').dataset.g;bk.querySelectorAll('.sys__it').forEach(t=>t.hidden=t.dataset.g!==g)});f.querySelectorAll('.sys__blk').forEach(bk=>bk.querySelectorAll('.sysf__chip').forEach(ch=>ch.addEventListener('click',()=>{bk.querySelectorAll('.sysf__chip').forEach(x=>x.setAttribute('aria-selected',x===ch));const g=ch.dataset.g;bk.querySelectorAll('.sys__it').forEach(t=>t.hidden=!(g==='*'||t.dataset.g===g))})));f.querySelectorAll('.sysf__tab').forEach(t=>t.addEventListener('click',()=>{const k=t.dataset.k;f.dataset.on=k;f.querySelectorAll('.sysf__tab').forEach(x=>x.setAttribute('aria-selected',x===t));f.querySelectorAll('[data-sp]').forEach(b=>b.hidden=b.dataset.sp!==k);f.querySelectorAll('[data-for]').forEach(b=>b.hidden=b.dataset.for!==k)}));}}
+ const f=box.querySelector('.sysf');f.querySelectorAll('.sys__blk').forEach(bk=>{const g=bk.querySelector('.sysf__chip').dataset.g;bk.querySelectorAll('.sys__it').forEach(t=>t.hidden=t.dataset.g!==g)});f.querySelectorAll('.sys__blk').forEach(bk=>bk.querySelectorAll('.sysf__chip').forEach(ch=>ch.addEventListener('click',()=>{bk.querySelectorAll('.sysf__chip').forEach(x=>x.setAttribute('aria-selected',x===ch));const g=ch.dataset.g;bk.querySelectorAll('.sys__it').forEach(t=>t.hidden=!(g==='*'||t.dataset.g===g));lay(bk)})));relay();addEventListener('resize',relay);f.querySelectorAll('.sysf__tab').forEach(t=>t.addEventListener('click',()=>{const k=t.dataset.k;f.dataset.on=k;f.querySelectorAll('.sysf__tab').forEach(x=>x.setAttribute('aria-selected',x===t));f.querySelectorAll('[data-sp]').forEach(b=>b.hidden=b.dataset.sp!==k);f.querySelectorAll('[data-for]').forEach(b=>b.hidden=b.dataset.for!==k);relay()}));}}
 // rails
 document.querySelectorAll('.railnav button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rail);r.scrollBy({left:+b.dataset.dir*r.clientWidth*.8,behavior:'smooth'})}));
 
