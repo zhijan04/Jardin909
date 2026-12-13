@@ -1094,7 +1094,10 @@ const R=(a,b)=>a+Math.random()*(b-a);
 function burst(el){
   if(reduce.matches||!el.getBoundingClientRect)return;
   if(!layer){layer=document.createElement('div');layer.className='bub-layer';layer.setAttribute('aria-hidden','true');document.body.appendChild(layer)}
-  const r=el.getBoundingClientRect(); if(!r.width&&!r.height)return;
+  // con zoom en <html>, getBoundingClientRect puede venir en px visuales: se convierte a px CSS de la capa
+  const lr=layer.getBoundingClientRect(),f=(lr.width/(layer.offsetWidth||lr.width))||1,q=el.getBoundingClientRect();
+  if(!q.width&&!q.height)return;
+  const r={left:(q.left-lr.left)/f,top:(q.top-lr.top)/f,width:q.width/f,height:q.height/f};r.right=r.left+r.width;r.bottom=r.top+r.height;
   const cx=r.left+r.width/2, cy=r.top+r.height/2, pad=4;
   const per=2*(r.width+r.height), n=Math.round(Math.min(26,Math.max(12,per/22)));
   for(let i=0;i<n;i++){
