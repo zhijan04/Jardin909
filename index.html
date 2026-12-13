@@ -603,6 +603,45 @@ section{position:relative}
 .tf__cap{margin-top:auto;padding-top:22px;font:400 12.5px var(--font);color:var(--ink)}
 .tf__cap b{font-weight:700}
 .tf__cap i{font-style:normal;margin:0 6px;color:var(--muted)}
+/* rediseño compacto: entra completo en pantalla */
+@media (min-width:901px){
+#marca{padding-top:6px;padding-bottom:14px}
+#marca .head{margin-bottom:14px}
+#marca .eyebrow{margin-bottom:10px}
+#marca .brand{grid-template-columns:.62fr 2fr;gap:12px}
+#marca .brand__old{padding:14px 16px;gap:8px}
+#marca .brand__old img{width:100%;max-width:118px}
+#marca .brand__new{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto 1fr;gap:4px 16px;padding:14px 16px;align-items:center}
+#marca .brand__new>.cap{grid-column:1}
+#marca .brand__new>img{grid-column:1;grid-row:2;width:min(100%,200px);justify-self:center}
+#marca .versions{grid-column:2;grid-row:1/3;grid-template-columns:1fr;gap:8px;align-self:stretch}
+#marca .versions figure{padding:6px 12px;gap:4px;flex-direction:row;align-items:center}
+#marca .versions figcaption{flex:1}
+#marca .versions .cap h4{font-size:12.5px;margin-bottom:2px}#marca .versions .cap p{font-size:11.5px}
+#marca .versions img{height:30px}
+#marca .ver-zoom{padding:3px}
+#marca .gfx{grid-template-columns:2fr 1fr;gap:10px;margin-top:10px}
+#marca .gfx>div{grid-column:auto;padding:12px 16px}
+#marca .gfx h4{margin-bottom:2px}
+#marca .swatches{gap:10px;margin-top:8px}
+#marca .sw-group h5{margin-bottom:6px}
+#marca .sw{padding:4px 10px}
+#marca .sw:first-child{padding-top:7px}
+#marca .sw:hover{padding-block:8px}
+#marca .sw b{font-size:12px}
+#marca .sw em{font-size:9.5px}
+#marca .sw small{margin-top:2px;font-size:8.6px;letter-spacing:-.1px;white-space:nowrap}
+#marca .types{grid-template-columns:1fr;gap:6px;margin-top:6px}
+#marca .tf{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+#marca .tf__aa{font-size:42px;margin:0}
+#marca .tf__set span{font-size:10px;line-height:1.22}
+#marca .tf__cap{grid-column:1/-1;padding-top:4px;font-size:10.5px}
+#marca .tgrid{margin-top:10px!important;gap:10px}
+#marca .tab-card{padding:48px 14px 10px;display:grid;grid-template-columns:50px 1fr;gap:14px;align-items:center}
+#marca .tab-card>img{height:50px!important;margin:0!important;justify-self:center}
+#marca .tab-card p{font-size:11.5px;line-height:1.38}
+#marca .tab-card__tab{font-size:12px;padding:5px 20px 9px 9px}
+}
 @media (max-width:760px){.types{grid-template-columns:1fr}}
 @media (max-width:900px){.brand{grid-template-columns:1fr}.gfx{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.gfx,.versions{grid-template-columns:1fr}.brand__new{padding:26px 18px}}
