@@ -296,6 +296,9 @@ section{position:relative}
 .bgrid .tall{grid-row:span 2;display:flex;flex-direction:column}
 .bgrid .tall img,.bgrid .tall .pg{display:block;width:52%;margin:auto auto 0;padding-top:20px;overflow:visible}
 .bgrid .wide{grid-column:span 2}
+@media (min-width:901px){.refg .tall{grid-row:span 3}}
+.refg__tags{margin-top:8px;font:700 13px/1.4 var(--display)!important;color:var(--blue)!important}
+@media (min-width:901px){.refg .card{padding:22px 26px 22px}.refg .num{margin-bottom:6px}.refg .card h3{margin-bottom:8px}.refg .card p{line-height:1.5}.refg .dims{margin-top:10px}.refg .dims div{padding:10px 14px}.refg .tall .pg{width:46%}}
 .dims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
 .dims div{background:var(--t-celeste);border-radius:14px;padding:14px}
 .dims b{display:block;font:800 14px var(--display);color:var(--blue);margin-bottom:4px}
@@ -309,31 +312,36 @@ section{position:relative}
           <span class="eyebrow"><b>2</b>Marco referencial</span>
           <h2 class="h2" id="ref-title">El jardín como espacio<br><span class="accent">de aprendizaje e identidad</span></h2>
         </div>
-        <div class="bgrid">
+        <div class="bgrid refg">
           <article class="card card--white tall water" style="--c:#81c9ef">
-            <span class="num">01</span>
-            <h3>Contexto institucional</h3>
-            <p>El Nivel Inicial conforma un espacio de aprendizaje, socialización y construcción de identidad.</p>
+            <span class="num">01 · Contexto</span>
+            <h3>Institución educativa</h3>
+            <p>Espacio social y cultural donde se construyen vínculos, aprendizajes e identidades.</p>
             <svg class="pg" viewBox="128 46 100 178" aria-hidden="true"><path d="M158.22 78.16L200.61 118.63L200.61 69.38L158.22 78.16" fill="#6fc6ee"/><path d="M157.78 73.92L178.17 53.53C178.87 52.84 179.94 52.70 180.78 53.20L200.64 65.08L157.78 73.92" fill="#1265a5"/><path d="M204.89 69.34L204.89 91.73L224.21 82.79C225.84 82.03 225.87 79.72 224.26 78.92L204.89 69.34" fill="#f2ac47"/><path d="M157.89 141.30L157.79 83.57L182.71 107.40L182.76 122.38L157.89 141.30" fill="#1265a5"/><path d="M186.99 111.48L186.97 212.19L215.15 190.74C215.68 190.33 215.99 189.71 215.99 189.04L216.07 141.07C216.08 139.70 215.52 138.40 214.53 137.47L186.99 111.48" fill="#6fc6ee"/><path class="wing" d="M133.66 192.90L140.92 161.53C141.26 160.06 142.10 158.76 143.30 157.84L182.71 127.76L182.75 160.98L137.49 195.38C135.68 196.75 133.15 195.11 133.66 192.90" fill="#1265a5"/><path d="M186.95 217.51L204.72 203.98L221.09 213.51C222.98 214.62 222.20 217.51 220.01 217.51C208.03 217.51 186.77 217.51 186.95 217.51" fill="#1265a5"/><path d="M182.72 212.24L182.73 166.35L157.83 185.30L157.82 202.26L182.72 212.24" fill="#1265a5"/><path d="M184.49 217.52L157.82 206.85L147.31 213.52C145.53 214.70 146.36 217.51 148.49 217.51C160.40 217.47 184.57 217.44 184.49 217.52" fill="#1265a5"/><path d="M194.35 80.86C194.35 82.87 192.72 84.50 190.71 84.50C188.70 84.50 187.07 82.87 187.07 80.86C187.07 78.85 188.70 77.22 190.71 77.22C192.72 77.22 194.35 78.85 194.35 80.86" fill="#f3ecdf"/></svg>
             <span class="drop d1" aria-hidden="true"></span><span class="drop d2" aria-hidden="true"></span><span class="drop d3" aria-hidden="true"></span>
           </article>
           <article class="card card--white water" style="--c:#81c9ef">
-            <span class="num">02</span>
-            <h3>Marco normativo</h3>
-            <ul><li>Ley Provincial de Educación N.º 13.688</li><li>Diseño Curricular para la Educación Inicial (DGCyE, 2022a)</li><li>Derecho a la educación, inclusión, participación y cuidado.</li></ul>
+            <span class="num">02 · Caso de estudio</span>
+            <h3>Jardín N.º 909</h3>
+            <p>«Malvinas Argentinas» · Morón, Buenos Aires.</p>
           </article>
           <article class="card card--white water" style="--c:#81c9ef">
-            <span class="num">03</span>
-            <h3>Comunicación institucional</h3>
-            <p>El jardín se relaciona con niñas, niños, docentes, directivos, familias y comunidad mediante espacios, mensajes y recursos visuales.</p>
+            <span class="num">03 · Marco normativo</span>
+            <h3>Fundamentos</h3>
+            <p>Ley 13.688 y Diseño Curricular para la Educación Inicial.</p>
+            <p class="refg__tags">Inclusión · Igualdad · Cuidado · Educación</p>
           </article>
           <article class="card card--white wide water" style="--c:#81c9ef">
-            <h3>La institución comunica siempre</h3>
-            <p>Carteles y piezas son parte de la trama comunicacional, no decoración. Esa comunicación se da en tres dimensiones:</p>
+            <span class="num">04 · Problemática</span>
+            <h3>Comunicación visual</h3>
+            <p>Sobrecarga visual y organización de la información en el entorno escolar.</p>
+          </article>
+          <article class="card card--white wide water" style="--c:#81c9ef">
+            <h3>¿Dónde se centra el análisis?</h3>
             <div class="dims">
-              <div><b>Interna</b><span>Personal del jardín</span></div>
-              <div><b>Interinstitucional</b><span>Inspección y DGCyE</span></div>
-              <div><b>Sociedad</b><span>Familias y comunidad</span></div>
+              <div><b>Espacios físicos</b><span>Carteles y recursos visuales.</span></div>
+              <div><b>Familias</b><span>Comunicación institucional.</span></div>
+              <div><b>Pedagogía</b><span>Presentación de recursos.</span></div>
             </div>
           </article>
         </div>
