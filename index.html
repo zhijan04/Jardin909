@@ -1256,7 +1256,7 @@ thumbs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick
 q('.sg__prev').addEventListener('click',()=>pick(ci-1));q('.sg__next').addEventListener('click',()=>pick(ci+1));
 showCat(cats[0][0]);};
 sen.push(...[['insc','Inscripciones 2027','Lona','Impresión digital sobre lona'],['menu','Menú semanal','Lona','Impresión digital sobre lona'],['3r','Las 3 «R»','Vinilo autoadhesivo + laminado mate','Impresión látex / ecosolvente']]
-  .map(([k,n,sop,met],i,a)=>[`af-${k}-p`,'afi',`Afiche ${i+1}/${a.length} · ${n}`,{m:`af-${k}-m`,rows:[['Pieza',`Afiche «${n}»`],['Medidas','29,7 × 42 cm (A3)'],['Soporte',sop],['Método de impresión',met],['Escala','1:1']]}]));
+  .map(([k,n,sop,met],i,a)=>[`af-${k}-p`,'afi',`Afiche ${i+1}/${a.length} · ${n}`,{m:`af-${k}-m${k==='menu'?'':'2'}`,rows:[['Pieza',`Afiche «${n}»`],['Medidas','29,7 × 42 cm (A3)'],['Soporte',sop],['Método de impresión',met],['Escala','1:1']]}]));
 viewer($('#sg'),sen,cats,f=>/^(af|se|sc|sv|sl)-/.test(f)?`assets/${f}.jpg`:`assets/s-${f}.jpg`);
 
 
