@@ -827,7 +827,7 @@ section{position:relative}
 .sg__nav{display:flex;align-items:center;gap:10px;font:700 12px var(--font);color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .sg__nav button{width:36px;height:36px;border-radius:50%;border:0;background:var(--pb);color:var(--blue);font-size:15px;cursor:pointer;transition:filter .2s}
 .sg__nav button:hover{filter:brightness(.92)}
-.sg__thumbs{display:flex;gap:10px;margin-top:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+.sg__thumbs{position:relative;display:flex;gap:10px;margin-top:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
 .sg__thumbs button{flex:none;width:150px;scroll-snap-align:start;border:2px solid transparent;border-radius:12px;overflow:hidden;padding:0;background:#fff;cursor:pointer;transition:border-color .2s,transform .2s}
 .sg__thumbs button:hover{transform:translateY(-2px)}
 .sg__thumbs button[aria-current="true"]{border-color:var(--tc)}
@@ -837,7 +837,7 @@ section{position:relative}
 .sg__main figcaption{padding:6px 8px 6px 16px}.sg__cap{font-size:14px}.sg__tool{padding:7px 13px;font-size:11px}.sg__nav{gap:7px}.sg__nav button{width:28px;height:28px;font-size:13px}
 @media (min-width:901px){:is(#sg,#rs,#wb) .sg__panel{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:14px;align-items:start;padding:14px}
 :is(#sg,#rs,#wb) .sg__view img{aspect-ratio:16/7.08}#wb .sg__view img{aspect-ratio:16/8.18}
-:is(#sg,#rs,#wb) .sg__thumbs{flex-direction:column;margin:0;overflow-x:hidden;overflow-y:auto;scroll-snap-type:y mandatory;padding:0 2px 0 0;max-height:var(--sgh,440px);scrollbar-width:thin}
+:is(#sg,#rs,#wb) .sg__thumbs{flex-direction:column;margin:0;overflow-x:hidden;overflow-y:auto;scroll-snap-type:none;overscroll-behavior:contain;padding:3px 3px 3px 0;max-height:var(--sgh,440px);scrollbar-width:thin}
 :is(#sg,#rs,#wb) .sg__thumbs button,:is(#sg,#rs,#wb)[data-cat] .sg__thumbs button{width:100%!important}
 :is(#sg,#rs,#wb) .fx{width:min(640px,90%);margin-top:34px}:is(#sg,#rs,#wb) .fx__t{padding:10px}:is(#sg,#rs,#wb) .fx__t tbody{padding:2px 20px}:is(#sg,#rs,#wb) .fx__t tr{padding:8px 0;grid-template-columns:150px 1fr;gap:14px}:is(#sg,#rs,#wb) .fx__t td{font-size:14.5px}:is(#sg,#rs,#wb) .sg__ficha{padding:0 0 10px}}
 @media (max-width:640px){.sg__panel{padding:12px}.sg__thumbs button{width:110px}.sg__main figcaption{flex-direction:column;align-items:flex-start}}
@@ -1253,7 +1253,7 @@ let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(mod
 if(tools)tools.addEventListener('click',e=>{const b=e.target.closest('.sg__tool');if(!b)return;mode=mode===b.dataset.mode?'pieza':b.dataset.mode;render()});
 const pick=i=>{ci=(i+cur.length)%cur.length;const cap=cur[ci][2];mode='pieza';render();
   q('.sg__count').textContent=`${String(ci+1).padStart(2,'0')} / ${String(cur.length).padStart(2,'0')}`;
-  thumbs.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',k===ci));
+  thumbs.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',k===ci));{const a=thumbs.children[ci];if(a){const v=thumbs.scrollHeight>thumbs.clientHeight+2,tr=thumbs.getBoundingClientRect(),ar=a.getBoundingClientRect(),z=tr.height/thumbs.clientHeight||1;if(v)thumbs.scrollBy({top:(ar.top-tr.top-(tr.height-ar.height)/2)/z,behavior:'smooth'});else if(thumbs.scrollWidth>thumbs.clientWidth+2)thumbs.scrollBy({left:(ar.left-tr.left-(tr.width-ar.width)/2)/z,behavior:'smooth'})}}
   const ds=cur.length>1;q('.sg__prev').hidden=!ds;q('.sg__next').hidden=!ds;thumbs.hidden=!ds;};
 const showCat=k=>{const c=cats.find(x=>x[0]===k);cur=items.filter(x=>x[1]===k);
   tabs.querySelectorAll('.sg__tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.k===k));
