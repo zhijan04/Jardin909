@@ -1459,11 +1459,10 @@ function fit(){if(busy)return;busy=true;const sy=scrollY;
  secs.forEach(s=>{const c=s.getBoundingClientRect().height/z;
   const avail=s===hero?H-top0:s===last?H-fh:H;
   const p=Math.max(0,(avail-c)/2);
-  if(s===hero){const t=Math.min(25,2*p);s.style.paddingTop=t+'px';s.style.paddingBottom=Math.max(0,2*p-t)+'px'}else{s.style.paddingTop=s.style.paddingBottom=p+'px'}s.style.minHeight=avail+'px'});
+  if(s===hero){const t=Math.min(25,2*p);s.style.paddingTop=t+'px';s.style.paddingBottom=Math.max(0,2*p-t)+'px'}else{s.style.paddingTop=p+'px';s.style.paddingBottom='0px'}s.style.minHeight=avail+'px'});
  if(Math.abs(scrollY-sy)>1)scrollTo({top:sy,behavior:'instant'});busy=false}
 let t;const go=()=>{clearTimeout(t);t=setTimeout(fit,60)};
 addEventListener('resize',go);mq.addEventListener?.('change',go);
-const ro=new ResizeObserver(go);secs.forEach(s=>[...s.children].forEach(c=>ro.observe(c)));
 if(document.fonts)document.fonts.ready.then(go);addEventListener('load',go);fit();
 })();
 
