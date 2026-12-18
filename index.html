@@ -1449,7 +1449,7 @@ document.querySelectorAll('#marca .tgrid .tab-card').forEach(card=>{const p=card
 (()=>{const de=document.documentElement,mq=matchMedia('(min-width:901px)');
 const secs=[...document.querySelectorAll('main.surface>section')];
 let busy=false;
-function fit(){if(busy)return;busy=true;
+function fit(){if(busy)return;busy=true;const sy=scrollY;
  if(!mq.matches){de.classList.remove('snap');secs.forEach(s=>{s.style.paddingTop=s.style.paddingBottom=s.style.minHeight=''});busy=false;return}
  de.classList.add('snap');
  const z=parseFloat(getComputedStyle(de).zoom)||1, H=innerHeight/z;
@@ -1460,7 +1460,7 @@ function fit(){if(busy)return;busy=true;
   const avail=s===hero?H-top0:s===last?H-fh:H;
   const p=Math.max(0,(avail-c)/2);
   if(s===hero){const t=Math.min(25,2*p);s.style.paddingTop=t+'px';s.style.paddingBottom=Math.max(0,2*p-t)+'px'}else{s.style.paddingTop=s.style.paddingBottom=p+'px'}s.style.minHeight=avail+'px'});
- busy=false}
+ if(Math.abs(scrollY-sy)>1)scrollTo({top:sy,behavior:'instant'});busy=false}
 let t;const go=()=>{clearTimeout(t);t=setTimeout(fit,60)};
 addEventListener('resize',go);mq.addEventListener?.('change',go);
 const ro=new ResizeObserver(go);secs.forEach(s=>[...s.children].forEach(c=>ro.observe(c)));
