@@ -1459,7 +1459,7 @@ function fit(){if(busy)return;busy=true;
  secs.forEach(s=>{const c=s.getBoundingClientRect().height/z;
   const avail=s===hero?H-top0:s===last?H-fh:H;
   const p=Math.max(0,(avail-c)/2);
-  s.style.paddingTop=(s===hero?0:p)+'px';s.style.paddingBottom=(s===hero?2*p:p)+'px';s.style.minHeight=avail+'px'});
+  if(s===hero){const t=Math.max(18,p);s.style.paddingTop=t+'px';s.style.paddingBottom=Math.max(0,2*p-t)+'px'}else{s.style.paddingTop=s.style.paddingBottom=p+'px'}s.style.minHeight=avail+'px'});
  busy=false}
 let t;const go=()=>{clearTimeout(t);t=setTimeout(fit,60)};
 addEventListener('resize',go);mq.addEventListener?.('change',go);
