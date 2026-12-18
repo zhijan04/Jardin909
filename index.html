@@ -22,6 +22,8 @@
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
+/* pantallas completas + imantado */
+@media (min-width:901px){html.snap{scroll-snap-type:y mandatory;scroll-padding-top:0}html.snap .board{scroll-snap-align:start}html.snap main.surface>section{display:flow-root;box-sizing:border-box;scroll-snap-align:start;scroll-snap-stop:normal}}
 /* escala general: la página se veía chica al 100 %, se agranda como un zoom de 110–120 % en pantallas de escritorio */
 @media (min-width:1280px){html{zoom:1.1}}
 @media (min-width:1400px){html{zoom:1.2}}
@@ -1441,6 +1443,28 @@ document.querySelectorAll('#marca .tgrid .tab-card').forEach(card=>{const p=card
  go.addEventListener('click',()=>{const cs=getComputedStyle(card);box.style.setProperty('--c',cs.getPropertyValue('--c').trim());box.style.setProperty('--t',cs.backgroundColor);
   const im=d.querySelector('.refpop__img'),ci=card.querySelector('img');im.src=ci.src;im.alt=ci.alt;im.hidden=false;d.querySelector('.refpop__area').hidden=true;d.querySelector('.refpop__sub').hidden=true;d.querySelector('h3').textContent=name;d.querySelector('p').textContent=txt;d.showModal()})})}}
 </script>
-<script>['sg','rs','wb'].forEach(id=>{const r=document.getElementById(id),m=r&&r.querySelector('.sg__main');if(m&&window.ResizeObserver)new ResizeObserver(()=>r.style.setProperty('--sgh',m.offsetHeight+'px')).observe(m)});</script>
+<script>['sg','rs','wb'].forEach(id=>{const r=document.getElementById(id),m=r&&r.querySelector('.sg__main');if(m&&window.ResizeObserver)new ResizeObserver(()=>r.style.setProperty('--sgh',m.offsetHeight+'px')).observe(m)});
+/* cada sección ocupa exactamente una pantalla (≥901px): se centra su contenido sin tocar espaciados internos */
+(()=>{const de=document.documentElement,mq=matchMedia('(min-width:901px)');
+const secs=[...document.querySelectorAll('main.surface>section')];
+let busy=false;
+function fit(){if(busy)return;busy=true;
+ if(!mq.matches){de.classList.remove('snap');secs.forEach(s=>{s.style.paddingTop=s.style.paddingBottom=s.style.minHeight=''});busy=false;return}
+ de.classList.add('snap');
+ const z=parseFloat(getComputedStyle(de).zoom)||1, H=innerHeight/z;
+ const hero=secs[0], last=secs[secs.length-1], foot=document.querySelector('.footer');
+ secs.forEach(s=>{s.style.paddingTop=s.style.paddingBottom='0px';s.style.minHeight='0px'});
+ const top0=(hero.getBoundingClientRect().top+scrollY)/z, fh=foot?foot.getBoundingClientRect().height/z:0;
+ secs.forEach(s=>{const c=s.getBoundingClientRect().height/z;
+  const avail=s===hero?H-top0:s===last?H-fh:H;
+  const p=Math.max(0,(avail-c)/2);
+  s.style.paddingTop=(s===hero?0:p)+'px';s.style.paddingBottom=(s===hero?2*p:p)+'px';s.style.minHeight=avail+'px'});
+ busy=false}
+let t;const go=()=>{clearTimeout(t);t=setTimeout(fit,60)};
+addEventListener('resize',go);mq.addEventListener?.('change',go);
+const ro=new ResizeObserver(go);secs.forEach(s=>[...s.children].forEach(c=>ro.observe(c)));
+if(document.fonts)document.fonts.ready.then(go);addEventListener('load',go);fit();
+})();
+</script>
 </body>
 </html>
