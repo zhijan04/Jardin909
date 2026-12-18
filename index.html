@@ -62,10 +62,8 @@ section{position:relative}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* botón + reproductor del video de piezas (Señalética) */
-#senaletica .head{position:relative}
-.sen-vid{min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}
-@media (min-width:901px){.sen-vid{position:absolute;right:0;bottom:0}}
-@media (max-width:900px){.sen-vid{margin-top:16px}}
+#sg{position:relative}.sen-vid{gap:8px}
+@media (min-width:901px){#sg .sen-vid{top:3px;z-index:3}}
 .vidpop{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);overflow:visible}
 .vidpop::backdrop{background:rgba(14,38,66,.82)}
 .vidpop__box{position:relative;background:#fff;border-radius:16px;overflow:hidden}
@@ -922,9 +920,9 @@ section{position:relative}
           <span class="eyebrow"><b>9</b>Señalética</span>
           <h2 class="h2" id="sen-title">Señalética<br><span class="accent">y recursos didácticos</span></h2>
           <p class="lead">Identificación por salas: puertas de ingreso y espacios comunes (preceptoría, baños, biblioteca y salas de colores), mapas, territorios y murales a la escala de las infancias.</p>
-          <button type="button" class="btn sen-vid" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Ver video</button>
         </div>
         <div class="sg" id="sg">
+          <button type="button" class="btn sg__live sen-vid" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Ver video</button>
           <div class="sg__tabs" role="tablist" aria-label="Categorías de piezas"></div>
           <div class="sg__panel" role="tabpanel">
             <figure class="sg__main">
