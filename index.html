@@ -1053,19 +1053,16 @@ section{position:relative}
 .ty2__ctl{margin-top:auto!important}
 .ty2__msg{margin-bottom:22px}
 .ty2__folder{transition:background .3s}
-.ty2__folder.is-cred{background:rgba(213,170,240,.2)}
-.ty2__folder.is-conc{background:rgba(122,208,190,.2)}
-.ty2__tab[data-p=conc]{background:rgba(122,208,190,.1);color:#6fa79a}
-.ty2__tab[data-p=conc][aria-selected=true]{background:rgba(122,208,190,.2);color:var(--verde-d,#569184)}
-.ty2__tab[data-p=conc]:not([aria-selected=true]):hover{background:rgba(122,208,190,.16);color:#569184}
+.ty2__folder.is-agr{background:rgba(213,170,240,.2)}.ty2__folder.is-cred{background:rgba(122,208,190,.2)}
+
 .ty2__list.ty2__conc{padding:22px 28px 20px}
-.ty2__conc h3{font:800 12.5px/1.4 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#569184;margin:0 0 10px}
+.ty2__conc h3{font:800 12.5px/1.4 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
 .ty2__conc p{font:500 15px/1.55 var(--font);color:var(--ink);text-align:justify;hyphens:auto}
-.ty2__tab[data-p=cred]{background:rgba(213,170,240,.1);color:#a593c8}
-.ty2__tab[data-p=cred][aria-selected=true]{background:rgba(213,170,240,.2);color:var(--lila-d)}
-.ty2__tab[data-p=cred]:not([aria-selected=true]):hover{background:rgba(213,170,240,.16);color:var(--lila-d)}
-.ty2__list.ty2__cred dt{color:var(--lila-d)}
-.ty2__list.ty2__cred>div+div{border-top-color:rgba(213,170,240,.8)}
+.ty2__tab[data-p=agr]{background:rgba(213,170,240,.1);color:#a593c8}.ty2__tab[data-p=agr][aria-selected=true]{background:rgba(213,170,240,.2);color:var(--lila-d)}.ty2__tab[data-p=agr]:not([aria-selected=true]):hover{background:rgba(213,170,240,.16);color:var(--lila-d)}.ty2__tab[data-p=cred]{background:rgba(122,208,190,.1);color:#6fa79a}
+.ty2__tab[data-p=cred][aria-selected=true]{background:rgba(122,208,190,.2);color:#569184}
+.ty2__tab[data-p=cred]:not([aria-selected=true]):hover{background:rgba(122,208,190,.16);color:#569184}
+.ty2__list.ty2__cred dt{color:#569184}
+.ty2__list.ty2__cred>div+div{border-top-color:rgba(122,208,190,.8)}
 .ty2__cred{padding:10px 30px;align-self:stretch}
 .ty2__cred>div{display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:baseline;padding:10px 0}
 .ty2__cred>div+div{border-top:1.5px dashed rgba(129,201,239,.7)}
@@ -1115,7 +1112,7 @@ section{position:relative}
 </style>
     <section class="ty2" id="equipo" aria-labelledby="eq-title">
       <div class="wrap">
-        <div class="ty2__folder is-conc">
+        <div class="ty2__folder">
           <div class="ty2__tabs" role="tablist"><button type="button" class="ty2__tab" role="tab" aria-selected="true" data-p="conc">Conclusión</button><button type="button" class="ty2__tab" role="tab" aria-selected="false" data-p="agr">Agradecimientos</button><button type="button" class="ty2__tab" role="tab" aria-selected="false" data-p="cred">Créditos</button></div>
           <div class="ty2__left">
             <h2 class="h2" id="eq-title">¡Muchas<br><span class="accent">gracias!</span></h2>
@@ -1424,7 +1421,7 @@ c.querySelectorAll('.ty2__arw').forEach(b=>b.onclick=()=>{go(i+ +b.dataset.d);st
 ol.addEventListener('scroll',()=>{clearTimeout(ol._t);ol._t=setTimeout(()=>{i=Math.round(ol.scrollLeft/ol.clientWidth);mark()},80)});
 const start=()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(()=>go(i+1),7000)},stop=()=>clearInterval(t);
 c.addEventListener('mouseenter',stop);c.addEventListener('mouseleave',()=>{stop();start()});mark();start()}}
-{const tabs=[...document.querySelectorAll('.ty2__tab')];tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===t));t.closest('.ty2__folder').classList.toggle('is-cred',t.dataset.p==='cred');t.closest('.ty2__folder').classList.toggle('is-conc',t.dataset.p==='conc');document.querySelectorAll('[data-panel]').forEach(p=>{const off=p.dataset.panel!==t.dataset.p;p.classList.toggle('is-off',off);p.setAttribute('aria-hidden',off)})}))}
+{const tabs=[...document.querySelectorAll('.ty2__tab')];tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===t));t.closest('.ty2__folder').classList.toggle('is-cred',t.dataset.p==='cred');t.closest('.ty2__folder').classList.toggle('is-agr',t.dataset.p==='agr');document.querySelectorAll('[data-panel]').forEach(p=>{const off=p.dataset.panel!==t.dataset.p;p.classList.toggle('is-off',off);p.setAttribute('aria-hidden',off)})}))}
 {const d=document.getElementById('refpop');if(d){const box=d.querySelector('.refpop__box');
 document.querySelectorAll('#marco .tcol .refs li').forEach(li=>{const b=document.createElement('button');b.type='button';b.className='ref-go';b.textContent='→';b.setAttribute('aria-label','Ver aporte de '+li.querySelector('b').textContent);li.append(b);
  b.addEventListener('click',()=>{const col=li.closest('.tcol'),c=getComputedStyle(col).getPropertyValue('--c').trim();box.style.setProperty('--c',c);box.style.setProperty('--t',col.style.background||'#eef5fa');
