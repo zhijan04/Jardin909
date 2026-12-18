@@ -792,6 +792,11 @@ section{position:relative}
     </section>
 
 <style>
+.sg__groups{display:flex;gap:8px;margin:0 0 8px 4px}
+.sg__groups button{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:800 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
+.sg__groups button i{font:800 10.5px/1 var(--font);font-style:normal;background:rgba(24,93,159,.12);border-radius:999px;padding:3px 7px}
+.sg__groups button[aria-selected="true"]{background:var(--blue);color:#fff}.sg__groups button[aria-selected="true"] i{background:rgba(255,255,255,.25)}
+.sg__tab[hidden]{display:none}
 .sg__tabs{display:flex;gap:6px;padding-left:4px;overflow-x:auto;scrollbar-width:none;margin-bottom:5px}
 .sg__tab{flex:none;display:flex;align-items:center;gap:8px;border:0;cursor:pointer;background:var(--tb);color:var(--ink);font:800 13px var(--display);padding:7px 16px;border-radius:13px 13px 0 0;opacity:.55;transition:opacity .25s}
 .sg__tab:hover{opacity:.85}
@@ -836,7 +841,7 @@ section{position:relative}
 #rs .sg__view,#wb .sg__view{background:#fff}#sg[data-cat=afi] .sg__view,#sg[data-cat=mapas] .sg__view,#sg[data-cat=senal] .sg__view,#sg[data-cat=celeste] .sg__view,#sg[data-cat=verde] .sg__view,#sg[data-cat=lila] .sg__view{background:#fff}#sg[data-cat=celeste] .sg__view img,#sg[data-cat=verde] .sg__view img,#sg[data-cat=lila] .sg__view img{padding:18px 0}#sg[data-cat=celeste] .sg__thumbs img,#sg[data-cat=verde] .sg__thumbs img,#sg[data-cat=lila] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=senal] .sg__view img{padding:18px 0}#sg[data-cat=senal] .sg__thumbs img{object-fit:contain;background:#fff;padding:4px}#sg[data-cat=afi] .sg__view img,#sg[data-cat=mapas] .sg__view img{object-fit:contain;padding:18px 0}#sg[data-cat=mapas] .sg__thumbs button{width:84px}#sg[data-cat=mapas] .sg__thumbs img{aspect-ratio:3/4}#sg[data-cat=afi] .sg__thumbs button{width:84px}#sg[data-cat=afi] .sg__thumbs img{aspect-ratio:3/4;object-position:top}#rs[data-cat=his] .sg__thumbs button{width:78px}#rs[data-cat=his] .sg__thumbs img{aspect-ratio:9/16}#wb{position:relative}.sg__live{position:absolute;right:0;top:0;min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}@media (max-width:560px){.sg__live{position:static;width:100%;margin-bottom:12px}}#wb .sg__view{background:#fff}#wb .sg__view img{object-position:top}#wb[data-cat=mob] .sg__view img{padding:18px 0}#wb .sg__thumbs img{object-position:top}#wb[data-cat=mob] .sg__thumbs button{width:96px}#wb[data-cat=mob] .sg__thumbs img{aspect-ratio:3/5}#rs .sg__view img{aspect-ratio:16/9;padding:18px 0;mix-blend-mode:multiply}
 .sg__main figcaption{padding:6px 8px 6px 16px}.sg__cap{font-size:14px}.sg__tool{padding:7px 13px;font-size:11px}.sg__nav{gap:7px}.sg__nav button{width:28px;height:28px;font-size:13px}
 @media (min-width:901px){:is(#sg,#rs,#wb) .sg__panel{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:14px;align-items:start;padding:14px}
-:is(#sg,#rs,#wb) .sg__view img{aspect-ratio:16/7.08}#wb .sg__view img{aspect-ratio:16/8.18}
+:is(#sg,#rs,#wb) .sg__view img{aspect-ratio:16/7.08}#wb .sg__view img{aspect-ratio:16/8.18}#sg .sg__view img{aspect-ratio:16/6.25}
 :is(#sg,#rs,#wb) .sg__thumbs{flex-direction:column;margin:0;overflow-x:hidden;overflow-y:auto;scroll-snap-type:none;overscroll-behavior:contain;padding:3px 3px 3px 0;max-height:var(--sgh,440px);scrollbar-width:thin}
 :is(#sg,#rs,#wb) .sg__thumbs button,:is(#sg,#rs,#wb)[data-cat] .sg__thumbs button{width:100%!important}
 :is(#sg,#rs,#wb) .fx{width:min(640px,90%);margin-top:34px}:is(#sg,#rs,#wb) .fx__t{padding:10px}:is(#sg,#rs,#wb) .fx__t tbody{padding:2px 20px}:is(#sg,#rs,#wb) .fx__t tr{padding:8px 0;grid-template-columns:150px 1fr;gap:14px}:is(#sg,#rs,#wb) .fx__t td{font-size:14.5px}:is(#sg,#rs,#wb) .sg__ficha{padding:0 0 10px}}
@@ -1270,6 +1275,12 @@ const rc=f=>/-mapa-/.test(f)?'senal':/-(barco|cal|tangram|coral|colores)-p$/.tes
 sen.forEach((it,n)=>{it[1]=rc(it[0]);const sa=SALA[it[0].slice(0,2)],ty=sa?it[0].slice(3).replace(/-p$/,''):it[0];if(!(ty in TY))TY[ty]=n;it._k=[CI[it[1]],TY[ty],sa?sa[1]:0];if(sa&&!it[2].includes(sa[0]))it[2]+=' · '+sa[0]});
 sen.sort((a,b)=>a._k[0]-b._k[0]||(a[1]==='info'?(/caballito|delfin|estrella/.test(a[0])?0:1)-(/caballito|delfin|estrella/.test(b[0])?0:1)||a._k[2]-b._k[2]:a._k[1]-b._k[1]||a._k[2]-b._k[2]))}
 viewer($('#sg'),sen,cats,f=>/^(af|se|sc|sv|sl)-/.test(f)?`assets/${f}.jpg`:`assets/s-${f}.jpg`);
+{const r=$('#sg'),tb=r.querySelector('.sg__tabs'),G=[['Señalética',['senal','cart']],['Recursos didácticos',['info','inter']]];
+const g=document.createElement('div');g.className='sg__groups';g.setAttribute('role','tablist');g.setAttribute('aria-label','Categorías principales');
+g.innerHTML=G.map(([n,ks],i)=>`<button type="button" role="tab" aria-selected="${i===0}" data-g="${i}">${n}<i>${sen.filter(x=>ks.includes(x[1])).length}</i></button>`).join('');
+tb.before(g);
+const sel=i=>{g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.g==i));tb.querySelectorAll('.sg__tab').forEach(t=>t.hidden=!G[i][1].includes(t.dataset.k));const a=tb.querySelector('.sg__tab:not([hidden])');a&&a.click()};
+g.addEventListener('click',e=>{const b=e.target.closest('button');if(b)sel(+b.dataset.g)});sel(0)}
 
 
 // redes
