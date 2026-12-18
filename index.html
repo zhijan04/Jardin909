@@ -60,6 +60,18 @@ section{position:relative}
 .btn:hover{--bg:var(--blue-d);transform:translateY(-1px);box-shadow:0 8px 18px rgba(24,93,159,.25)}
 .btn:focus-visible{outline-color:var(--dash)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* botón + reproductor del video de piezas (Señalética) */
+#senaletica .head{position:relative}
+.sen-vid{min-height:40px;padding:0 22px;font-size:12px;text-transform:none;letter-spacing:.01em}
+@media (min-width:901px){.sen-vid{position:absolute;right:0;bottom:0}}
+@media (max-width:900px){.sen-vid{margin-top:16px}}
+.vidpop{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);overflow:visible}
+.vidpop::backdrop{background:rgba(14,38,66,.82)}
+.vidpop__box{position:relative;background:#fff;border-radius:16px;overflow:hidden}
+.vidpop video{display:block;width:min(1100px,94vw,calc(80vh * 16 / 9));aspect-ratio:16/9;background:#000}
+.vidpop__cap{padding:12px 18px;font:700 14px var(--font);color:var(--ink)}
+.vidpop .lb-close{position:absolute;right:10px;top:10px;z-index:2}
 </style>
 </head>
 <body>
@@ -910,6 +922,7 @@ section{position:relative}
           <span class="eyebrow"><b>9</b>Señalética</span>
           <h2 class="h2" id="sen-title">Señalética<br><span class="accent">y recursos didácticos</span></h2>
           <p class="lead">Identificación por salas: puertas de ingreso y espacios comunes (preceptoría, baños, biblioteca y salas de colores), mapas, territorios y murales a la escala de las infancias.</p>
+          <button type="button" class="btn sen-vid" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Ver video</button>
         </div>
         <div class="sg" id="sg">
           <div class="sg__tabs" role="tablist" aria-label="Categorías de piezas"></div>
@@ -1175,6 +1188,7 @@ section{position:relative}
 @media (max-width:640px){.lb-prev{left:4px}.lb-next{right:4px}.lb-close{right:4px;top:4px}}
 </style>
 <dialog class="refpop" id="refpop" aria-labelledby="refpop-t"><div class="refpop__box"><button type="button" class="refpop__x" aria-label="Cerrar">✕</button><img class="refpop__img" alt="" hidden><span class="refpop__area"></span><h3 id="refpop-t"></h3><div class="refpop__sub"></div><p></p></div></dialog>
+<dialog class="vidpop" id="vidpop" aria-label="Video de las piezas"><div class="vidpop__box"><button class="lb-btn lb-close" type="button" aria-label="Cerrar">✕</button><video controls playsinline preload="none" src="assets/video-piezas.mp4"></video><div class="vidpop__cap">Recorrido · Piezas en el espacio del jardín</div></div></dialog>
 <dialog class="lightbox" id="lb" aria-label="Imagen ampliada">
   <figure><img id="lb-img" src="" alt=""><figcaption><span id="lb-cap"></span><span id="lb-count" style="color:#7a838c;font-weight:600;white-space:nowrap"></span></figcaption></figure>
   <button class="lb-btn lb-close" type="button" aria-label="Cerrar">✕</button>
@@ -1476,18 +1490,24 @@ function target(dir){const y=scrollY,P=pts(),H=innerHeight;
  if(dir>0){const n=P.find(p=>p>y+2);if(n==null)return null;if(n-y>H+2)return 'free';return n}
  const pr=[...P].reverse().find(p=>p<y-2);if(pr==null)return null;if(y-pr>H+2)return 'free';return pr}
 function inner(el,dy){for(;el&&el!==document.body;el=el.parentElement){const cs=getComputedStyle(el);if(/(auto|scroll)/.test(cs.overflowY)&&el.scrollHeight>el.clientHeight+1){if(dy>0?el.scrollTop+el.clientHeight<el.scrollHeight-1:el.scrollTop>0)return true}}return false}
-addEventListener('wheel',e=>{if(!de.classList.contains('snap')||e.ctrlKey||Math.abs(e.deltaY)<Math.abs(e.deltaX))return;
+addEventListener('wheel',e=>{if(!de.classList.contains('snap')||document.querySelector('dialog[open]')||e.ctrlKey||Math.abs(e.deltaY)<Math.abs(e.deltaX))return;
  if(inner(e.target,e.deltaY))return;
  const now=performance.now(),gap=now-lastT,ad=Math.abs(e.deltaY),fading=gap<90&&ad<=lastD;lastT=now;lastD=ad;
  const dir=Math.sign(e.deltaY),t=target(dir);if(t==='free'||t==null)return;
  e.preventDefault();
  if(anim||now-endT<350||(fading&&now-endT<1200)){acc=0;return}
  acc+=e.deltaY;if(Math.abs(acc)<25)return;acc=0;go(t)},{passive:false});
-addEventListener('keydown',e=>{if(!de.classList.contains('snap')||e.altKey||e.ctrlKey||e.metaKey)return;const tg=e.target;if(tg.closest&&tg.closest('input,textarea,select,[contenteditable]'))return;
+addEventListener('keydown',e=>{if(!de.classList.contains('snap')||document.querySelector('dialog[open]')||e.altKey||e.ctrlKey||e.metaKey)return;const tg=e.target;if(tg.closest&&tg.closest('input,textarea,select,[contenteditable]'))return;
  const m={ArrowDown:1,PageDown:1,' ':e.shiftKey?-1:1,ArrowUp:-1,PageUp:-1}[e.key];if(!m)return;const t=target(m);if(t==='free'||t==null)return;e.preventDefault();if(!anim)go(t)});
 })();
 
 document.querySelectorAll('a[data-cred]').forEach(a=>a.addEventListener('click',()=>{const t=document.querySelector('.ty2__tab[data-p="cred"]');if(t)t.click()}));
+
+{const d=document.getElementById('vidpop'),v=d.querySelector('video');
+document.querySelector('.sen-vid').addEventListener('click',()=>{d.showModal();v.currentTime=0;v.play().catch(()=>{})});
+d.querySelector('.lb-close').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+d.addEventListener('close',()=>v.pause());}
 </script>
 </body>
 </html>
