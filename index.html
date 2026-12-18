@@ -23,7 +23,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 /* pantallas completas + imantado */
-@media (min-width:901px){html.snap{scroll-snap-type:y mandatory;scroll-padding-top:0}html.snap .board{scroll-snap-align:start}html.snap main.surface>section{display:flow-root;box-sizing:border-box;scroll-snap-align:start;scroll-snap-stop:normal}}
+@media (min-width:901px){html.snap{scroll-padding-top:0}html.snap main.surface>section{display:flow-root;box-sizing:border-box}}
 /* escala general: la página se veía chica al 100 %, se agranda como un zoom de 110–120 % en pantallas de escritorio */
 @media (min-width:1280px){html{zoom:1.1}}
 @media (min-width:1400px){html{zoom:1.2}}
@@ -1464,6 +1464,27 @@ let t;const go=()=>{clearTimeout(t);t=setTimeout(fit,60)};
 addEventListener('resize',go);mq.addEventListener?.('change',go);
 const ro=new ResizeObserver(go);secs.forEach(s=>[...s.children].forEach(c=>ro.observe(c)));
 if(document.fonts)document.fonts.ready.then(go);addEventListener('load',go);fit();
+})();
+
+/* imantado: la rueda del mouse / trackpad / teclado avanza de a una sección, con desplazamiento suave */
+(()=>{const de=document.documentElement;let anim=false,endT=0,lastT=0,lastD=0,acc=0;
+const pts=()=>{const y=scrollY,a=[0];document.querySelectorAll('main.surface>section').forEach((s,i)=>{if(i)a.push(Math.round(s.getBoundingClientRect().top+y))});a.push(de.scrollHeight-innerHeight);return [...new Set(a)].sort((p,q)=>p-q)};
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function go(to){const from=scrollY,d=to-from;if(Math.abs(d)<2)return;anim=true;const t0=performance.now(),D=Math.min(900,Math.max(550,Math.abs(d)*.6));
+ (function step(n){const k=Math.min(1,(n-t0)/D);scrollTo({top:from+d*ease(k),behavior:'instant'});if(k<1)requestAnimationFrame(step);else{anim=false;endT=performance.now()}})(t0)}
+function target(dir){const y=scrollY,P=pts(),H=innerHeight;
+ if(dir>0){const n=P.find(p=>p>y+2);if(n==null)return null;if(n-y>H+2)return 'free';return n}
+ const pr=[...P].reverse().find(p=>p<y-2);if(pr==null)return null;if(y-pr>H+2)return 'free';return pr}
+function inner(el,dy){for(;el&&el!==document.body;el=el.parentElement){const cs=getComputedStyle(el);if(/(auto|scroll)/.test(cs.overflowY)&&el.scrollHeight>el.clientHeight+1){if(dy>0?el.scrollTop+el.clientHeight<el.scrollHeight-1:el.scrollTop>0)return true}}return false}
+addEventListener('wheel',e=>{if(!de.classList.contains('snap')||e.ctrlKey||Math.abs(e.deltaY)<Math.abs(e.deltaX))return;
+ if(inner(e.target,e.deltaY))return;
+ const now=performance.now(),gap=now-lastT,ad=Math.abs(e.deltaY),fading=gap<90&&ad<=lastD;lastT=now;lastD=ad;
+ const dir=Math.sign(e.deltaY),t=target(dir);if(t==='free'||t==null)return;
+ e.preventDefault();
+ if(anim||now-endT<350||(fading&&now-endT<1200)){acc=0;return}
+ acc+=e.deltaY;if(Math.abs(acc)<25)return;acc=0;go(t)},{passive:false});
+addEventListener('keydown',e=>{if(!de.classList.contains('snap')||e.altKey||e.ctrlKey||e.metaKey)return;const tg=e.target;if(tg.closest&&tg.closest('input,textarea,select,[contenteditable]'))return;
+ const m={ArrowDown:1,PageDown:1,' ':e.shiftKey?-1:1,ArrowUp:-1,PageUp:-1}[e.key];if(!m)return;const t=target(m);if(t==='free'||t==null)return;e.preventDefault();if(!anim)go(t)});
 })();
 </script>
 </body>
