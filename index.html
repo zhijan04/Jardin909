@@ -1307,7 +1307,7 @@ thumbs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick
 q('.sg__prev').addEventListener('click',()=>pick(ci-1));q('.sg__next').addEventListener('click',()=>pick(ci+1));
 showCat(cats[0][0]);};
 sen.push(...[['insc','Inscripciones 2027','Lona','Impresión digital sobre lona'],['menu','Menú semanal','Lona','Impresión digital sobre lona'],['3r','Las 3 «R»','Vinilo autoadhesivo + laminado mate','Impresión látex / ecosolvente']]
-  .map(([k,n,sop,met],i,a)=>[`af-${k}-p`,'afi',`Afiche ${i+1}/${a.length} · ${n}${k==='insc'?' (comunicación externa)':''}`,{m:`af-${k}-m${k==='menu'?'':'2'}`,rows:[['Pieza',`Afiche «${n}»`],['Medidas','29,7 × 42 cm (A3)'],['Soporte',sop],['Método de impresión',met],['Escala','1:1']]}]));
+  .map(([k,n,sop,met],i,a)=>[`af-${k}-p`,'afi',`Afiche ${i+1}/${a.length} · ${n}${k==='insc'?' (comunicación externa)':''}`,{m:`af-${k}-m${k==='menu'?'':k==='insc'?'3':'2'}`,rows:[['Pieza',`Afiche «${n}»`],['Medidas','29,7 × 42 cm (A3)'],['Soporte',sop],['Método de impresión',met],['Escala','1:1']]}]));
 {const SALA={sl:['Sala lila',0],sv:['Sala verde',1],sc:['Sala celeste',2]},CI=Object.fromEntries(cats.map((c,i)=>[c[0],i])),TY={};
 const rc=f=>/-mapa-/.test(f)?'senal':/-colores-p$/.test(f)?'info':/-(barco|cal|tangram|coral)-p$/.test(f)?'inter':/^(sc-estrella|sc-ciclo|sv-delfin|sv-normas|sl-caballito|sl-formas)-p$/.test(f)?'info':/^af-|^se-cartelera/.test(f)?'cart':'senal';
 sen.forEach((it,n)=>{it[1]=rc(it[0]);const sa=SALA[it[0].slice(0,2)],ty=sa?it[0].slice(3).replace(/-p$/,''):it[0];if(!(ty in TY))TY[ty]=n;it._k=[CI[it[1]],TY[ty],sa?sa[1]:0];if(sa&&!it[2].includes(sa[0]))it[2]+=' · '+sa[0]});
